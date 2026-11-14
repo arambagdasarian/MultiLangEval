@@ -1,0 +1,35 @@
+[project]
+name = "multilangeval"
+version = "0.1.0"
+description = "Does round-trip translation defeat AI-text detectors? STAT 236 course project."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic",
+    "deep-translator",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "pangram-sdk",
+    "python-dotenv",
+    "pyyaml",
+    "requests",
+    "scikit-learn",
+    "scipy",
+]
+
+[dependency-groups]
+dev = ["ipykernel", "pytest", "ruff"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/multilangeval"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

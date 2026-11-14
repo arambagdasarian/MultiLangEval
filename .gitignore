@@ -1,0 +1,26 @@
+# Course materials (slides, project instructions) stay local. Never commit.
+course_materials/
+*.pptx
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Large or licensed source corpora; document how to fetch them in data/README.md
+data/raw/*
+!data/raw/.gitkeep
