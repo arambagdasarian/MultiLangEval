@@ -108,9 +108,6 @@ webpage/                    demonstration page (10% of grade)
 tests/
 ```
 
-Course slides and the project instructions live in `course_materials/`, which is
-gitignored and must stay out of the repository.
-
 ## Working together
 
 - Pull before running anything that calls an API and push the cache files afterwards, so credits are shared.
