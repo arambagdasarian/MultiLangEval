@@ -13,6 +13,7 @@ dependencies = [
     "pangram-sdk",
     "python-dotenv",
     "pyyaml",
+    "rdata>=1.1.0",
     "requests",
     "scikit-learn",
     "scipy",

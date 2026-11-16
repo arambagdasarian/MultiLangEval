@@ -15,10 +15,16 @@ methods:
     effort: low
 
 # Corpus. n_docs is per source (human and AI each).
+# Human side: MADStat abstracts (scripts/build_corpus.py). Years start at 2000
+# so the human abstracts are written in roughly the same style a modern LLM
+# imitates; older abstracts would add an era difference on top of human vs. AI.
 corpus:
   n_docs: 100
   min_words: 150
   max_words: 600
+  min_year: 2000
+  max_year: 2015
+  seed: 236
 
 # Stages scored by the detector for each (doc, method, language).
 stages: [original, forward, roundtrip]

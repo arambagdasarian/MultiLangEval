@@ -69,3 +69,30 @@ def test_cache_roundtrip(tmp_path):
     k = JsonlCache.key("mt", "en", "yo", "hello")
     c.put(k, {"text": "bawo"})
     assert JsonlCache(path)[k] == {"text": "bawo"}
+
+
+def test_clean_abstract_strips_scrape_artifacts():
+    from multilangeval.corpus import clean_abstract
+
+    raw = (
+        "Abstract   We study   the \\& and 20\\% case. ``Robust'' methods help. "
+        "(C) 2011 Elsevier B.V. All rights reserved."
+    )
+    assert clean_abstract(raw) == 'We study the & and 20% case. "Robust" methods help.'
+    assert clean_abstract("P>We review models. Published in 2008 by John Wiley & Sons, Ltd.") == (
+        "We review models."
+    )
+    # "(c)" as a list item is real text and must stay
+    assert clean_abstract("We show (a) x, (b) y and (c) z.") == "We show (a) x, (b) y and (c) z."
+
+
+def test_is_prose_rejects_math_french_and_cut_starts():
+    from multilangeval.corpus import is_prose
+
+    assert is_prose("We propose a test. Simulations with n = 500 show good power.")
+    assert is_prose("The Cramér-von Mises statistic is used.")
+    assert not is_prose("Let X be iid with mean μ and variance σ.")
+    assert not is_prose("We estimate P=Pr{Y<X} when X and Y are normal.")
+    assert not is_prose("The estimator (N) over cap is unbiased.")
+    assert not is_prose("this article, we propose a method.")
+    assert not is_prose("We study X. Les auteurs proposent une méthode dans des cas.")
