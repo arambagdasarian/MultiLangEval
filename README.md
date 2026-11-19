@@ -85,7 +85,7 @@ uv run pytest             # offline tests, no credits spent
 uv run python scripts/smoke_test.py   # one text end to end, about 5 credits
 ```
 
-Keys go in `.env`, which is gitignored: `PANGRAM_API_KEY`, `ANTHROPIC_API_KEY`,
+Keys go in `.env`, which is gitignored: `PANGRAM_API_KEY`, `OPENROUTER_API_KEY`,
 and `GOOGLE_TRANSLATE_API_KEY` (Google Cloud Translation). Without the Google
 key the code falls back to the unofficial web endpoint, which is unversioned and
 frequently rate limited, so the Cloud key is the one to use for real runs.

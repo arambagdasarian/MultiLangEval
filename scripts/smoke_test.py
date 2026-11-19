@@ -1,6 +1,6 @@
 """End-to-end check on one short text: translate both ways, then detect.
 
-Costs at most 5 Pangram credits and two short Claude calls. Results are cached,
+Costs at most 5 Pangram credits and two short LLM calls. Results are cached,
 so re-running is free.
 
     uv run python scripts/smoke_test.py [pivot_language_code]
@@ -10,7 +10,7 @@ import sys
 
 from multilangeval.detect import Detector
 from multilangeval.features import paired_tfidf_similarity
-from multilangeval.translate import ClaudeTranslator, GoogleTranslator
+from multilangeval.translate import LLMTranslator, GoogleTranslator
 
 TEXT = (
     "In the realm of modern statistics, it is important to note that sparse signals "
@@ -24,7 +24,7 @@ TEXT = (
 pivot = sys.argv[1] if len(sys.argv) > 1 else "yo"
 detector = Detector()
 versions = {"original": TEXT}
-for translator in (GoogleTranslator(), ClaudeTranslator()):
+for translator in (GoogleTranslator(), LLMTranslator()):
     forward, back = translator.roundtrip(TEXT, pivot)
     versions[f"{translator.method} forward ({pivot})"] = forward
     versions[f"{translator.method} roundtrip"] = back

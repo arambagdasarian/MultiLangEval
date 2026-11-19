@@ -1,4 +1,4 @@
-"""Append-only JSONL cache so paid API calls (Pangram, Claude, Google) never repeat.
+"""Append-only JSONL cache so paid API calls (Pangram, OpenRouter, Google) never repeat.
 
 Cache files live under data/ and are committed, so both of us share results
 instead of each spending credits on the same text.

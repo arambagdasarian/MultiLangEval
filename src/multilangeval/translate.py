@@ -11,6 +11,7 @@ import requests
 
 from . import DATA
 from .cache import JsonlCache
+from .llm import chat
 
 CACHE_PATH = DATA / "translated" / "translation_cache.jsonl"
 CHUNK_CHARS = 4500  # under the 5,000-character limit of the Google web endpoint
@@ -99,37 +100,21 @@ class GoogleTranslator(Translator):
         return {"text": "".join(out), "engine": engine}
 
 
-class ClaudeTranslator(Translator):
-    """LLM translation with a fixed, minimal prompt."""
+class LLMTranslator(Translator):
+    """LLM translation through OpenRouter with a fixed, minimal prompt."""
 
     method = "llm"
 
-    def __init__(self, model: str = "claude-opus-5-5", effort: str = "low", **kwargs):
+    def __init__(self, model: str = "anthropic/claude-haiku-5.5", effort: str = "low", **kwargs):
         super().__init__(**kwargs)
         self.model = model
         self.effort = effort
-        self._client = None
 
     def _cache_id(self) -> str:
         return f"llm:{self.model}:{self.effort}"
 
     def _translate(self, text: str, src: str, tgt: str) -> dict:
-        if self._client is None:
-            import anthropic
-
-            self._client = anthropic.Anthropic()
         prompt = LLM_PROMPT.format(
             src=LANGUAGE_NAMES.get(src, src), tgt=LANGUAGE_NAMES.get(tgt, tgt), text=text
         )
-        # No refusal fallback on purpose: a fallback would silently swap in a
-        # different translator model, which confounds the experiment.
-        response = self._client.messages.create(
-            model=self.model,
-            max_tokens=16000,
-            output_config={"effort": self.effort},
-            messages=[{"role": "user", "content": prompt}],
-        )
-        if response.stop_reason != "end_turn":
-            raise RuntimeError(f"Translation stopped early: {response.stop_reason}")
-        translated = "".join(b.text for b in response.content if b.type == "text")
-        return {"text": translated.strip(), "engine": response.model}
+        return chat(self.model, prompt, self.effort)

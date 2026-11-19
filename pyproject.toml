@@ -5,7 +5,6 @@ description = "Does round-trip translation defeat AI-text detectors? STAT 236 co
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "anthropic",
     "deep-translator",
     "matplotlib",
     "numpy",
