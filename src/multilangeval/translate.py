@@ -22,6 +22,8 @@ LANGUAGE_NAMES = {
     "yo": "Yoruba",
     "sw": "Swahili",
     "am": "Amharic",
+    "ar": "Arabic",
+    "ru": "Russian",
 }
 
 LLM_PROMPT = (

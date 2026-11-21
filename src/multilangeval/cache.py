@@ -6,7 +6,10 @@ instead of each spending credits on the same text.
 
 import hashlib
 import json
+import threading
 from pathlib import Path
+
+_LOCK = threading.Lock()
 
 
 class JsonlCache:
@@ -34,7 +37,9 @@ class JsonlCache:
         return len(self._store)
 
     def put(self, key: str, value) -> None:
-        self._store[key] = value
-        self.path.parent.mkdir(parents=True, exist_ok=True)
-        with self.path.open("a") as f:
-            f.write(json.dumps({"key": key, "value": value}, ensure_ascii=False) + "\n")
+        # Lock so translations run in threads never interleave lines in the file.
+        with _LOCK:
+            self._store[key] = value
+            self.path.parent.mkdir(parents=True, exist_ok=True)
+            with self.path.open("a") as f:
+                f.write(json.dumps({"key": key, "value": value}, ensure_ascii=False) + "\n")

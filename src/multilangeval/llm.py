@@ -8,7 +8,7 @@ URL = "https://openrouter.ai/api/v1/chat/completions"
 
 
 def chat(
-    model: str, prompt: str, effort: str | None = "low", max_tokens: int = 16000, tries: int = 3
+    model: str, prompt: str, effort: str | None = "low", max_tokens: int = 16000, tries: int = 6
 ) -> dict:
     """Return {"text", "engine", "cost_usd", "tries"}. Raises if the reply was cut off.
 

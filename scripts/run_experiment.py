@@ -37,17 +37,28 @@ docs = load("human.jsonl") + load("ai.jsonl")
 llm = cfg["methods"]["llm"]
 translators = [GoogleTranslator(), LLMTranslator(model=llm["model"], effort=llm["effort"])]
 
-versions = []
-for d in docs:
-    versions.append({**d, "method": "none", "lang": "en", "stage": "original", "version": d["text"]})
+versions, failed = [], {}
 for t in translators:
     for lang in args.langs:
         print(f"translating: {t.method} via {lang}", flush=True)
         for d in docs:
-            forward, back = t.roundtrip(d["text"], lang)
+            try:
+                forward, back = t.roundtrip(d["text"], lang)
+            except RuntimeError as e:  # e.g. a provider filter that keeps firing
+                failed[d["doc_id"]] = f"{t.method} via {lang}: {e}"
+                continue
             base = {**d, "method": t.method, "lang": lang}
             versions.append({**base, "stage": "forward", "version": forward})
             versions.append({**base, "stage": "roundtrip", "version": back})
+# Drop a document everywhere if any of its translations failed, so every
+# comparison stays within the same set of documents.
+for doc_id, why in failed.items():
+    print(f"dropped {doc_id}: {why}")
+versions = [v for v in versions if v["doc_id"] not in failed]
+versions = [
+    {**d, "method": "none", "lang": "en", "stage": "original", "version": d["text"]}
+    for d in docs if d["doc_id"] not in failed
+] + versions
 
 detector = Detector()
 texts = [v["version"] for v in versions]
