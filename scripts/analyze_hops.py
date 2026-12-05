@@ -42,7 +42,9 @@ from sklearn.metrics import roc_auc_score
 
 from multilangeval import DATA, ROOT
 from multilangeval.features import TOKEN
-from multilangeval.hc import hc_select, hc_statistic, word_tests
+from multilangeval.hc import hc_select, hc_statistic
+from multilangeval.scoring import HCScorer, bh, madstat_pairs
+from multilangeval.scoring import boot_ci as _boot_ci
 
 OUT = DATA / "results" / "analysis"
 FIG = ROOT / "report" / "figures"
@@ -53,21 +55,10 @@ BROKEN_SIM = 0.3
 rng = np.random.default_rng(236)
 
 
-def bh(p):
-    """Benjamini-Hochberg adjusted p-values."""
-    p = np.asarray(p, dtype=float)
-    order = np.argsort(p)
-    adj = p[order] * len(p) / np.arange(1, len(p) + 1)
-    adj = np.minimum.accumulate(adj[::-1])[::-1]
-    out = np.empty_like(adj)
-    out[order] = np.minimum(adj, 1)
-    return out
-
-
 def boot_ci(x):
-    x = np.asarray(x, dtype=float)
-    means = rng.choice(x, size=(N_BOOT, len(x)), replace=True).mean(axis=1)
-    return np.percentile(means, [2.5, 97.5])
+    return _boot_ci(x, rng, N_BOOT)
+
+
 
 
 def load_results():
@@ -95,15 +86,6 @@ def load_results():
     print(f"left out {broken.sum()} broken translations of {(df['hops'] > 0).sum()}:")
     print(df[broken].groupby(["corpus", "method", "hops"]).size().to_string())
     return df[~broken]
-
-
-def corpus_pairs():
-    """MADStat (human, AI) pairs sharing a paper_id, in file order."""
-    def read(name):
-        return {json.loads(l)["paper_id"]: json.loads(l)
-                for l in (DATA / "corpus" / name).open()}
-    human, ai = read("human.jsonl"), read("ai.jsonl")
-    return [(pid, human[pid]["text"], ai[pid]["text"]) for pid in ai if pid in human]
 
 
 def detector_curve(df):
@@ -142,31 +124,10 @@ def detector_curve(df):
     return out.sort_values(["corpus", "method", "hops"]).reset_index(drop=True)
 
 
-class HCScorer:
-    """Lecture 5 HC classifier trained on (human, AI) word frequencies."""
-
-    def __init__(self, vec, human_texts, ai_texts):
-        self.vec = vec
-        H, A = self.freq(human_texts), self.freq(ai_texts)
-        z, p = word_tests(A, H)  # z > 0: word used more by AI
-        sel = hc_select(p)
-        self.ai_words = sel[z[sel] > 0]
-        self.human_words = sel[z[sel] < 0]
-        self.center = np.vstack([H, A]).mean(axis=0)
-
-    def freq(self, texts):
-        C = self.vec.transform(texts).toarray().astype(float)
-        return 1000 * C / np.maximum(C.sum(axis=1, keepdims=True), 1)
-
-    def score(self, texts):
-        u = self.freq(texts) - self.center
-        return u[:, self.ai_words].sum(axis=1) - u[:, self.human_words].sum(axis=1)
-
-
 def hc_scores(df, pairs, vec):
     pid_of = {f"human-{pid}": pid for pid, _, _ in pairs} | {f"ai-{pid}": pid for pid, _, _ in pairs}
     pids = np.array([pid for pid, _, _ in pairs])
-    fold_of = dict(zip(pids, rng.permutation(len(pids)) % N_FOLDS))
+    fold_of = dict(zip(pids, np.random.default_rng(236).permutation(len(pids)) % N_FOLDS))
     df = df.copy()
     df["hc_score"] = np.nan
     heldout = []  # (true label, score) on originals, as a check that the score works
@@ -284,7 +245,7 @@ def plot(curve, hc_curve):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     df = load_results()
-    pairs = corpus_pairs()
+    pairs = madstat_pairs()
     vec = CountVectorizer(lowercase=True, min_df=3, token_pattern=TOKEN)
     vec.fit([t for _, h, a in pairs for t in (h, a)] + df["text"].tolist())
 

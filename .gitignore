@@ -24,3 +24,6 @@ __pycache__/
 # Large or licensed source corpora; document how to fetch them in data/README.md
 data/raw/*
 !data/raw/.gitkeep
+
+# Run logs
+logs/

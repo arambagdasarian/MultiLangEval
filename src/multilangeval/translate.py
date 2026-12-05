@@ -6,6 +6,7 @@ produced the translation, since that is an experimental variable.
 
 import os
 import re
+import threading
 
 import requests
 
@@ -74,11 +75,32 @@ class Translator:
         return forward, self.translate(forward, pivot, src)
 
 
+class BudgetExceeded(RuntimeError):
+    pass
+
+
 class GoogleTranslator(Translator):
     """Standard MT. Uses the Cloud Translation API when a key is set, otherwise
-    the unofficial web endpoint through deep-translator."""
+    the unofficial web endpoint through deep-translator.
+
+    Cloud Translation bills per character sent. Set GoogleTranslator.char_budget
+    to stop before sending more than that many characters in this process;
+    GoogleTranslator.chars_sent counts what was billed so far (cache hits are free).
+    """
 
     method = "mt"
+    char_budget: int | None = None
+    chars_sent = 0
+    _meter = threading.Lock()
+
+    @classmethod
+    def _charge(cls, n: int) -> None:
+        with cls._meter:
+            if cls.char_budget is not None and cls.chars_sent + n > cls.char_budget:
+                raise BudgetExceeded(
+                    f"Google character budget reached: {cls.chars_sent:,} of {cls.char_budget:,}"
+                )
+            cls.chars_sent += n
 
     def _translate(self, text: str, src: str, tgt: str) -> dict:
         api_key = os.environ.get("GOOGLE_TRANSLATE_API_KEY")
@@ -87,6 +109,7 @@ class GoogleTranslator(Translator):
             if not chunk.strip():
                 out.append(chunk)
             elif api_key:
+                self._charge(len(chunk))
                 r = requests.post(
                     "https://translation.googleapis.com/language/translate/v2",
                     params={"key": api_key},
