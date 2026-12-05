@@ -10,6 +10,7 @@ dependencies = [
     "numpy",
     "pandas",
     "pangram-sdk",
+    "pyarrow>=26.0.1",
     "python-dotenv",
     "pyyaml",
     "rdata>=1.1.0",
