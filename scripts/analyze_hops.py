@@ -48,6 +48,8 @@ OUT = DATA / "results" / "analysis"
 FIG = ROOT / "report" / "figures"
 N_FOLDS = 5
 N_BOOT = 2000
+BROKEN_LENGTH = 0.6
+BROKEN_SIM = 0.3
 rng = np.random.default_rng(236)
 
 
@@ -80,7 +82,19 @@ def load_results():
     df = pd.concat(frames, ignore_index=True)
     df.loc[df["source"] == "ai", "corpus"] = "madstat-ai"
     # hops.csv comes last, so its rows win for documents in both runs.
-    return df.drop_duplicates(["doc_id", "method", "hops"], keep="last")
+    df = df.drop_duplicates(["doc_id", "method", "hops"], keep="last")
+    # A broken translation (Google returning 12 words for a 181-word abstract,
+    # an LLM looping on one syllable) is a translation failure, not a detector
+    # result. Same rule as demo.md: under 60% of the original length or TF-IDF
+    # similarity under 0.3. Broken versions are left out of their own cell only.
+    orig_words = df[df["hops"] == 0].set_index("doc_id")["n_words"]
+    broken = (df["hops"] > 0) & (
+        (df["n_words"] < BROKEN_LENGTH * df["doc_id"].map(orig_words))
+        | (df["tfidf_sim"] < BROKEN_SIM)
+    )
+    print(f"left out {broken.sum()} broken translations of {(df['hops'] > 0).sum()}:")
+    print(df[broken].groupby(["corpus", "method", "hops"]).size().to_string())
+    return df[~broken]
 
 
 def corpus_pairs():
