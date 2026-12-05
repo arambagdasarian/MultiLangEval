@@ -51,3 +51,19 @@ def build(n: int, min_words: int, max_words: int, seed: int) -> pd.DataFrame:
         "text": df["text"],
         "n_words": df["n_words"],
     })
+
+
+EXCERPT_FILE = DATA / "corpus" / "news_excerpts.jsonl"
+_SENTENCE_END = re.compile(r"(?:(?<=[.!?])|(?<=[.!?]['\"]))\s+(?=[A-Z'\"])")
+
+
+def excerpt(text: str, target_words: int = 200) -> str:
+    """Opening sentences of an article, stopping at the first sentence end
+    at or after target_words words."""
+    out, n = [], 0
+    for sentence in _SENTENCE_END.split(text):
+        out.append(sentence)
+        n += len(sentence.split())
+        if n >= target_words:
+            break
+    return " ".join(out)
