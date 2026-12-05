@@ -18,6 +18,8 @@ CHUNK_CHARS = 4500  # under the 5,000-character limit of the Google web endpoint
 
 LANGUAGE_NAMES = {
     "en": "English",
+    "fr": "French",
+    "zh-CN": "Simplified Chinese",
     "es": "Spanish",
     "yo": "Yoruba",
     "sw": "Swahili",
@@ -61,8 +63,11 @@ class Translator:
     def _cache_id(self) -> str:
         return self.method
 
+    def cache_key(self, text: str, src: str, tgt: str) -> str:
+        return JsonlCache.key(self._cache_id(), src, tgt, text)
+
     def translate(self, text: str, src: str, tgt: str) -> str:
-        key = JsonlCache.key(self._cache_id(), src, tgt, text)
+        key = self.cache_key(text, src, tgt)
         if key not in self.cache:
             self.cache.put(key, self._translate(text, src, tgt))
         return self.cache[key]["text"]

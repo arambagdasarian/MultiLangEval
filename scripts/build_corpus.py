@@ -1,7 +1,7 @@
 """Build the human half of the corpus from MADStat abstracts.
 
 Downloads the raw MADStat file on first run (35 MB, about a minute to parse),
-then writes data/corpus/human.jsonl. No API calls, no credits.
+then writes data/corpus/human_en.jsonl. No API calls, no credits.
 
     uv run python scripts/build_corpus.py
 
@@ -21,7 +21,7 @@ eligible = eligible_abstracts(
 )
 human = sample_human(eligible, cfg["n_docs"], cfg["seed"])
 
-out = DATA / "corpus" / "human.jsonl"
+out = DATA / "corpus" / "human_en.jsonl"
 out.parent.mkdir(parents=True, exist_ok=True)
 cols = ["doc_id", "source", "paper_id", "doi", "year", "journal", "title", "n_words", "text"]
 human[cols].to_json(out, orient="records", lines=True, force_ascii=False)

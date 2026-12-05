@@ -17,7 +17,7 @@ class JsonlCache:
         self.path = Path(path)
         self._store: dict[str, object] = {}
         if self.path.exists():
-            with self.path.open() as f:
+            with self.path.open(encoding="utf-8") as f:
                 for line in f:
                     if line.strip():
                         row = json.loads(line)
@@ -41,5 +41,5 @@ class JsonlCache:
         with _LOCK:
             self._store[key] = value
             self.path.parent.mkdir(parents=True, exist_ok=True)
-            with self.path.open("a") as f:
+            with self.path.open("a", encoding="utf-8") as f:
                 f.write(json.dumps({"key": key, "value": value}, ensure_ascii=False) + "\n")

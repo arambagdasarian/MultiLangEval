@@ -33,7 +33,7 @@ parser.add_argument("--effort", default=cfg["generation"]["effort"])
 args = parser.parse_args()
 
 cache = JsonlCache(DATA / "corpus" / "generation_cache.jsonl")
-human = [json.loads(line) for line in (DATA / "corpus" / "human.jsonl").open()][: args.n]
+human = [json.loads(line) for line in (DATA / "corpus" / "human_en.jsonl").open()][: args.n]
 
 rows, spent = [], 0.0
 for h in human:

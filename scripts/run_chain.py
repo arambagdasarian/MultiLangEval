@@ -40,7 +40,7 @@ def load(name):
     return [json.loads(line) for line in (DATA / "corpus" / name).open()][: args.n]
 
 
-docs = load("human.jsonl") + load("ai.jsonl")
+docs = load("human_en.jsonl") + load("ai.jsonl")
 llm = cfg["methods"]["llm"]
 translators = [GoogleTranslator(), LLMTranslator(model=llm["model"], effort=llm["effort"])]
 
