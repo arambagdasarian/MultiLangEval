@@ -1,4 +1,4 @@
-"""Translate the French, Simplified Chinese and Russian human abstracts directly to English.
+"""Translate the native human abstracts selected for each study arm directly to English.
 
     uv run python scripts/translate_direct.py --arm google --workers 3
     uv run python scripts/translate_direct.py --arm llm --workers 3
@@ -27,13 +27,19 @@ import requests
 import yaml
 
 from multilangeval import DATA, ROOT
+from multilangeval.corpus import DIRECT_SOURCES
 from multilangeval.translate import CACHE_PATH, GoogleTranslator, LLMTranslator
 
-SOURCES = {"fr": "human_fr.jsonl", "zh-CN": "human_ch.jsonl", "ru": "human_ru.jsonl"}
 NATIVE = {
     "fr": re.compile(r"\b(?:de|des|la|le|les|du|une|un|dans|pour|et|nous)\b", re.IGNORECASE),
     "zh-CN": re.compile("[\u3400-\u9fff]"),
     "ru": re.compile("[\u0400-\u052f]"),
+    "ja": re.compile("[\u3040-\u30ff\u3400-\u9fff]"),
+    "ko": re.compile("[\uac00-\ud7af]"),
+    "ar": re.compile("[\u0620-\u064a]"),
+    "es": re.compile(r"\b(?:de|el|la|los|las|en|que|para)\b", re.IGNORECASE),
+    "it": re.compile(r"\b(?:di|il|la|che|per|con|una|della)\b", re.IGNORECASE),
+    "de": re.compile(r"\b(?:der|die|das|den|dem|und|für|mit|von)\b", re.IGNORECASE),
 }
 ENGLISH = re.compile(
     r"\b(?:the|of|we|an|are|with|for|is|this|from|and|which|using)\b", re.IGNORECASE
@@ -71,10 +77,10 @@ def file_lock(cache_path, scope, timeout):
         yield
 
 
-def load_sources():
+def load_sources(arm):
     docs = []
     seen = set()
-    for lang, filename in SOURCES.items():
+    for lang, filename in DIRECT_SOURCES[arm].items():
         with (DATA / "corpus" / filename).open(encoding="utf-8") as source:
             for line in source:
                 if not line.strip():
@@ -104,7 +110,9 @@ def validate(result, lang, row):
         or len(words) < max(5, 0.2 * row["n_words"])
     ):
         raise ValueError("translation failed English or minimum length check")
-    if lang != "fr" and len(NATIVE[lang].findall(text)) > max(14, 0.05 * len(text)):
+    if lang in {"zh-CN", "ru", "ja", "ko", "ar"} and len(NATIVE[lang].findall(text)) > max(
+        14, 0.05 * len(text)
+    ):
         raise ValueError("translation retained substantial source script")
 
 
@@ -142,7 +150,7 @@ def fetch(translator, lang, row):
 def run(arm, workers, cache_path):
     started = time.monotonic()
     print(f"start_utc={utc()} arm={arm} workers={workers}", flush=True)
-    docs = load_sources()
+    docs = load_sources(arm)
     with file_lock(cache_path, "cache", 30):
         if arm == "google":
             translator = GoogleTranslator(cache_path)

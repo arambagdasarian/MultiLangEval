@@ -14,12 +14,12 @@ from contextlib import contextmanager
 
 from multilangeval import DATA
 from multilangeval.cache import JsonlCache
+from multilangeval.corpus import DIRECT_SOURCES
 from multilangeval.detect import Detector
 from multilangeval.translate import GoogleTranslator, LLMTranslator
 
 VERSION = "4.1"
 MODEL = "anthropic/claude-haiku-5.5"
-LANGUAGES = {"fr": "human_fr.jsonl", "zh-CN": "human_ch.jsonl", "ru": "human_ru.jsonl"}
 FILES = {"google": "google_translate.csv", "llm": "claude-haiku-5.5_translation.csv"}
 FIELDS = [
     "doc_id", "source", "title", "method", "engine", "original_language", "target_language",
@@ -62,10 +62,10 @@ def atomic_write(path, write):
     temporary.replace(path)
 
 
-def read_corpus():
+def read_corpus(arm):
     docs = []
     ids = set()
-    for lang, name in LANGUAGES.items():
+    for lang, name in DIRECT_SOURCES[arm].items():
         path = DATA / "corpus" / name
         rows = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line]
         if len(rows) != 100:
@@ -88,6 +88,8 @@ def assemble(arm, docs, missing_status):
             if reader.fieldnames != FIELDS:
                 raise ValueError(f"Unexpected columns in existing result {path}")
             previous = {r["doc_id"]: r for r in reader}
+    if previous.keys() - {doc["doc_id"] for _, doc in docs}:
+        raise ValueError(f"Export would omit existing documents in {path}")
     rows = []
     for lang, doc in docs:
         row = dict.fromkeys(FIELDS, "")
@@ -223,8 +225,10 @@ def collect_job(detector, state):
 
 def run(args):
     arms = list(FILES) if args.arm == "both" else [args.arm]
-    docs = read_corpus()
-    grouped = {arm: assemble(arm, docs, getattr(args, arm + "_missing_status")) for arm in arms}
+    grouped = {
+        arm: assemble(arm, read_corpus(arm), getattr(args, arm + "_missing_status"))
+        for arm in arms
+    }
     rows = [r for group in grouped.values() for r in group]
     detector = Detector()
     state = (json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists()
