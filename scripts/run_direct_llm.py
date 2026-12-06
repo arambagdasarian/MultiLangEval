@@ -1,5 +1,5 @@
-"""Translate the French, Chinese and Russian human abstracts straight into English
-with one LLM, score the English with Pangram, and write one CSV.
+"""Translate the non-English human abstracts (the 9 languages in
+corpus.DIRECT_SOURCES["google"]) straight into English with one LLM, score the English with Pangram, and write one CSV.
 
 This is the LLM arm of Leo's direct-translation study (the Google arm is
 data/results/direct_translation/google_translate.csv). The output uses the same
@@ -14,10 +14,12 @@ import json
 from concurrent.futures import ThreadPoolExecutor
 
 from multilangeval import DATA, ROOT
+from multilangeval.corpus import DIRECT_SOURCES
 from multilangeval.detect import Detector
 from multilangeval.translate import LLMTranslator
 
-LANGUAGES = {"fr": "human_fr.jsonl", "zh-CN": "human_ch.jsonl", "ru": "human_ru.jsonl"}
+# Same languages and files as Leo's Google arm, so the two arms line up.
+LANGUAGES = DIRECT_SOURCES["google"]
 FIELDS = [
     "doc_id", "source", "title", "method", "engine", "original_language", "target_language",
     "stage", "original_n_words", "n_words", "text", "fraction_ai", "fraction_ai_assisted",
@@ -28,7 +30,7 @@ MIN_WORDS = 50
 parser = argparse.ArgumentParser()
 parser.add_argument("--model", default="openai/gpt-6.1-terra")
 parser.add_argument("--effort", default="low")
-parser.add_argument("--max-credits", type=int, default=400)
+parser.add_argument("--max-credits", type=int, default=700)
 parser.add_argument("--workers", type=int, default=16)
 args = parser.parse_args()
 

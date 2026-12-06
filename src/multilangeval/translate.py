@@ -29,6 +29,9 @@ LANGUAGE_NAMES = {
     "ru": "Russian",
     "ko": "Korean",
     "hy": "Armenian",
+    "ja": "Japanese",
+    "it": "Italian",
+    "de": "German",
 }
 
 LLM_PROMPT = (

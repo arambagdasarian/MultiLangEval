@@ -2,7 +2,7 @@
 
 One place for every experiment the team has run: who ran it, where the files are, and the main numbers. Check that your work is listed and correct. Each section names the branch and files, so numbers in the report can be traced back.
 
-Last updated: 2026-12-05. Pangram version for every result: **4.1** (the API default; Pangram 4 was released July 29, 2026, and 4.1 has no public model card yet).
+Last updated: 2026-12-06. Pangram version for every result: **4.1** (the API default; Pangram 4 was released July 29, 2026, and 4.1 has no public model card yet).
 
 "Flagged" means Pangram did not label the text "Human" (it said "Mixed" or "AI"). "Mixed" can come from an AI-written share or an AI-assisted share; where it matters, the section says which.
 
@@ -89,37 +89,43 @@ Coming: Japanese and Korean abstracts (Leo).
 - **Files:** `data/results/generators.csv`, `scripts/run_generators.py`.
 - **Result:** Pangram caught all 179 (AI score 1.00 each): GPT-5 mini, GPT-6.2 Sol, GPT-6.1 Terra, GPT-6 Luna, Claude Haiku 5.5, Gemini 4 Hydrogen, Grok 4.7, Qwen 4 Max, DeepSeek V4 Pro (19/19; one generation ran out of length). So the OpenAI effect in section 5 comes from how GPT models translate, not from Pangram being better at OpenAI text.
 
-## 7. Non-English human abstracts translated into English (Leo: Google; Zhijin: GPT and Claude)
+## 7. Non-English human abstracts translated into English (Leo: corpora, native baseline, Google; Zhijin: GPT and Claude)
 
-- **Setup:** Leo's 300 French, Chinese and Russian abstracts, translated straight into English once. Translations under 50 words not scored.
-- **Files:** `data/results/direct_translation/google_translate.csv`; `gpt-6.1-terra_translation.csv`, `claude-haiku-5.5_translation.csv`, `scripts/run_direct_llm.py`.
-- **Results:** human abstracts flagged after translation:
+- **Setup:** Leo's 900 statistics abstracts in 9 languages (100 each), translated straight into English once. Translations under 50 words not scored. Leo also scored every abstract in its original language.
+- **Files:** `data/corpus/human_{fr,ch,ru,ja,ko,ar,es,it,de}.jsonl`; `data/results/direct_translation/native_baseline.csv`, `google_translate.csv`, `gpt-6.1-terra_translation.csv`, `claude-haiku-5.5_translation.csv`; `scripts/run_direct_llm.py`.
+- **Results:** human abstracts flagged:
 
-  | Original language | Google | GPT-6.1 Terra | Claude Haiku 5.5 |
-  |---|---|---|---|
-  | French | 0/99 | 4/99 | 0/99 |
-  | Russian | 14/97 | 45/97 | 1/99 |
-  | Chinese | 18/100 | 70/100 | 14/99 |
-  | All | 32/296 (11%) | 119/296 (40%) | 15/297 (5%) |
+  | Original language | Native (no translation) | Google | GPT-6.1 Terra | Claude Haiku 5.5 |
+  |---|---|---|---|---|
+  | Chinese | 0/100 | 18/100 | 70/100 | 14/99 |
+  | Japanese | 0/100 | 21/100 | 58/100 | 11/100 |
+  | Korean | 0/100 | 15/100 | 47/100 | 3/100 |
+  | Russian | 0/100 | 14/97 | 45/97 | 1/99 |
+  | Arabic | 0/100 | 17/99 | 27/99 | 2/99 |
+  | German | 0/100 | 11/100 | 9/100 | 1/100 |
+  | Italian | 0/100 | 2/100 | 5/100 | 0/100 |
+  | French | 0/100 | 0/99 | 4/99 | 0/99 |
+  | Spanish | 0/100 | 2/87 | 2/86 | 0/89 |
+  | All | 0/900 | 100/882 (11%) | 267/881 (30%) | 32/885 (4%) |
 
-  - GPT-6.1 Terra flags 4 times as many as Google: per abstract, 96 flagged only by Terra and 9 only by Google (p < 10⁻¹⁸). Against Haiku: 104 Terra-only, 0 Haiku-only.
-  - Haiku flags fewer than Google (7 Haiku-only, 24 Google-only, p = 0.003).
-  - Order by distance from English holds for every translator: French < Russian < Chinese.
-  - Almost all flags are "AI-assisted" (Terra: 117 of 119).
-  - One Chinese abstract was blocked by Haiku's content filter 6 times and left out.
+  - Pangram flagged none of the 900 abstracts in their original language, so every flag comes from the translation.
+  - GPT-6.1 Terra flags far more than Google: per abstract, 201 flagged only after Terra and 34 only after Google (p = 5e-30). Against Haiku: 239 Terra-only, 4 Haiku-only.
+  - Haiku flags fewer than Google (17 Haiku-only, 85 Google-only, p = 5e-12).
+  - East Asian languages and Russian are hit hardest; Romance languages barely. German is the one language where Terra is not above Google.
+  - Terra's flags are almost all "AI-assisted" (1 "AI-written" of 267). Google has more "AI-written" labels (17 of 100).
+  - Spanish has many short translations left out (13 of 100 under 50 words with Google). One Chinese abstract was blocked by Haiku's content filter 6 times and left out.
 
 ## What the results say together
 
 1. **Translation is not a loophole for AI text.** Pangram catches AI abstracts after one round trip, after three hops, and from every model tested, as long as the translation is not broken.
 2. **The risk is to human writers.** Translated human text gets flagged, depending on two things:
-   - **the translator:** OpenAI models (GPT-6.1 Terra: 40% of non-English abstracts) far more than Google (11%) or Claude Haiku (5%);
+   - **the translator:** OpenAI models (GPT-6.1 Terra: 30% of non-English abstracts in 9 languages) far more than Google (11%) or Claude Haiku (4%); none are flagged in their original language;
    - **the language:** Korean and Chinese far more than French; most of 40 languages not at all.
 3. **Pangram is not reading word frequencies.** Translation removes most of the AI word fingerprint, and Pangram still detects AI text.
 4. **Pangram does not work in Yoruba**, so scores on text in low-resource languages say nothing about the original.
 
 ## Open items
 
-- Japanese and Korean native abstracts (Leo, in progress).
 - Direct translation with GPT-6.2 Sol, the strongest OpenAI effect in section 5.
 - AI text through Korean and Chinese: only human text has been tested there.
 - Russian abstracts are short (median 68 words); check whether short texts drive the Russian rates.
