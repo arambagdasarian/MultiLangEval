@@ -26,6 +26,7 @@ LANGUAGE_NAMES = {
     "am": "Amharic",
     "ar": "Arabic",
     "ru": "Russian",
+    "ko": "Korean",
 }
 
 LLM_PROMPT = (
