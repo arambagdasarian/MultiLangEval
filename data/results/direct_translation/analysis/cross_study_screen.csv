@@ -1,0 +1,8 @@
+language_code,direct_n,direct_flagged,language,screen_n,screen_flagged,direct_rate,screen_rate
+fr,99,0,French,50,6,0.0,0.12
+it,100,2,Italian,50,4,0.02,0.08
+es,87,2,Spanish,50,0,0.022988505747126436,0.0
+de,100,11,German,50,4,0.11,0.08
+zh-CN,100,18,Chinese (Simplified),50,21,0.18,0.42
+ja,100,21,Japanese,50,8,0.21,0.16
+ko,100,15,Korean,50,33,0.15,0.66

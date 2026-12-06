@@ -1,0 +1,4 @@
+method,median_cutoff_all_native_ru,short_n_le_cutoff,short_flagged,short_rate,long_n_gt_cutoff,long_flagged,long_rate,short_minus_long,p_fisher_two_sided,q_bh
+Google Translate,68.0,45,12,0.26666666666666666,50,2,0.04,0.22666666666666666,0.0027375297580549862,0.00821258927416496
+Claude Haiku 5.5,68.0,45,0,0.0,50,1,0.02,-0.02,1.0,1.0
+GPT-6.1 Terra,68.0,45,17,0.37777777777777777,50,28,0.56,-0.18222222222222229,0.10021680745489256,0.15032521118233882

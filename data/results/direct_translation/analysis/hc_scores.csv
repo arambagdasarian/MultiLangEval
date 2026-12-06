@@ -1,0 +1,2635 @@
+doc_id,language,translator,label,hc_score
+human-1000001,fr,Google Translate,Human,-236.4333996359259
+human-1000001,fr,Claude Haiku 5.5,Human,-280.5439754291451
+human-1000001,fr,GPT-6.1 Terra,Human,-222.09833691731086
+human-1000002,fr,Google Translate,Human,-225.56063607724886
+human-1000002,fr,Claude Haiku 5.5,Human,-254.399820084212
+human-1000002,fr,GPT-6.1 Terra,Human,-262.48443056634187
+human-1000003,fr,Google Translate,Human,-220.85983465190486
+human-1000003,fr,Claude Haiku 5.5,Human,-230.61716800631672
+human-1000003,fr,GPT-6.1 Terra,Mixed,-121.18582243734627
+human-1000004,fr,Google Translate,Human,-187.47096873580904
+human-1000004,fr,Claude Haiku 5.5,Human,-232.5218475517202
+human-1000004,fr,GPT-6.1 Terra,Human,-259.78055862171715
+human-1000005,fr,Google Translate,Human,-89.51927666107147
+human-1000005,fr,Claude Haiku 5.5,Human,-77.11186925366405
+human-1000005,fr,GPT-6.1 Terra,Human,-67.26543745601275
+human-1000006,fr,Google Translate,Human,-227.97475353956935
+human-1000006,fr,Claude Haiku 5.5,Human,-238.7218763623035
+human-1000006,fr,GPT-6.1 Terra,Human,-208.8175951754691
+human-1000007,fr,Google Translate,Human,-162.40139792733908
+human-1000007,fr,Claude Haiku 5.5,Human,-167.9120043006215
+human-1000007,fr,GPT-6.1 Terra,Human,-179.67191862527912
+human-1000008,fr,Google Translate,Human,-115.08039408410295
+human-1000008,fr,Claude Haiku 5.5,Human,-177.98304988194184
+human-1000008,fr,GPT-6.1 Terra,Human,-121.35902168759442
+human-1000009,fr,Google Translate,Human,-105.03693449391548
+human-1000009,fr,Claude Haiku 5.5,Human,-107.90675024571337
+human-1000009,fr,GPT-6.1 Terra,Human,-83.04668181012295
+human-1000010,fr,Google Translate,Human,-125.49405775507353
+human-1000010,fr,Claude Haiku 5.5,Human,-215.9003564970838
+human-1000010,fr,GPT-6.1 Terra,Human,-151.6727119039376
+human-1000011,fr,Google Translate,Human,-252.29595215461796
+human-1000011,fr,Claude Haiku 5.5,Human,-275.56408332369654
+human-1000011,fr,GPT-6.1 Terra,Human,-219.52347482581627
+human-1000012,fr,Google Translate,Human,-301.89916367510483
+human-1000012,fr,Claude Haiku 5.5,Human,-284.0776466536875
+human-1000012,fr,GPT-6.1 Terra,Human,-242.42509990900567
+human-1000013,fr,Google Translate,Human,-189.75269443781076
+human-1000013,fr,Claude Haiku 5.5,Human,-203.71264476706233
+human-1000013,fr,GPT-6.1 Terra,Human,-168.86661284718463
+human-1000014,fr,Google Translate,Human,-188.82771993211472
+human-1000014,fr,Claude Haiku 5.5,Human,-171.17773249341369
+human-1000014,fr,GPT-6.1 Terra,Human,-166.78709056701211
+human-1000015,fr,Google Translate,Human,-122.333068819793
+human-1000015,fr,Claude Haiku 5.5,Human,-150.57975586762225
+human-1000015,fr,GPT-6.1 Terra,Human,-100.38954031064276
+human-1000016,fr,Google Translate,Human,-222.5712786126066
+human-1000016,fr,Claude Haiku 5.5,Human,-265.55769883364
+human-1000016,fr,GPT-6.1 Terra,Human,-235.27711365710047
+human-1000017,fr,Google Translate,Human,-116.56602186936027
+human-1000017,fr,Claude Haiku 5.5,Human,-125.61747782445346
+human-1000017,fr,GPT-6.1 Terra,Human,-125.06788708067032
+human-1000018,fr,Google Translate,Human,-323.3820331457792
+human-1000018,fr,Claude Haiku 5.5,Human,-286.888945917431
+human-1000018,fr,GPT-6.1 Terra,Human,-276.4428335448616
+human-1000019,fr,Google Translate,Human,-181.21041785478008
+human-1000019,fr,Claude Haiku 5.5,Human,-238.22682250276367
+human-1000019,fr,GPT-6.1 Terra,Human,-170.5415556998498
+human-1000020,fr,Google Translate,Human,-20.425338272707986
+human-1000020,fr,Claude Haiku 5.5,Human,-64.6746339505751
+human-1000020,fr,GPT-6.1 Terra,Human,-47.12409024573566
+human-1000021,fr,Google Translate,Human,-142.74543805911506
+human-1000021,fr,Claude Haiku 5.5,Human,-152.83480711074827
+human-1000021,fr,GPT-6.1 Terra,Human,-149.70461921585448
+human-1000022,fr,Google Translate,Human,-160.25178335751175
+human-1000022,fr,Claude Haiku 5.5,Human,-147.92425273210876
+human-1000022,fr,GPT-6.1 Terra,Human,-235.2426498127086
+human-1000023,fr,Google Translate,Human,-222.0776069291063
+human-1000023,fr,Claude Haiku 5.5,Human,-291.0722653482065
+human-1000023,fr,GPT-6.1 Terra,Human,-226.1921151648519
+human-1000024,fr,Google Translate,Human,-194.2708764879941
+human-1000024,fr,Claude Haiku 5.5,Human,-246.12392539986655
+human-1000024,fr,GPT-6.1 Terra,Human,-261.0375831706672
+human-1000025,fr,Google Translate,Human,-45.636744574359085
+human-1000025,fr,Claude Haiku 5.5,Human,-153.83102960562087
+human-1000025,fr,GPT-6.1 Terra,Human,-65.19628599707049
+human-1000026,fr,Google Translate,Human,-205.7352612366493
+human-1000026,fr,Claude Haiku 5.5,Human,-259.92661246659605
+human-1000026,fr,GPT-6.1 Terra,Human,-219.81106747317588
+human-1000027,fr,Google Translate,Human,-181.14672292266403
+human-1000027,fr,Claude Haiku 5.5,Human,-201.41646842176738
+human-1000027,fr,GPT-6.1 Terra,Human,-153.88840514454432
+human-1000028,fr,Google Translate,Human,-99.15488590451126
+human-1000028,fr,Claude Haiku 5.5,Human,-149.67012395267693
+human-1000028,fr,GPT-6.1 Terra,Human,-117.72306310426741
+human-1000029,fr,Google Translate,Human,-134.10768077492628
+human-1000029,fr,Claude Haiku 5.5,Human,-98.61587994661562
+human-1000029,fr,GPT-6.1 Terra,Human,-73.43471944453157
+human-1000030,fr,Google Translate,Human,-186.0507700436923
+human-1000030,fr,Claude Haiku 5.5,Human,-235.73536659025507
+human-1000030,fr,GPT-6.1 Terra,Human,-165.0783994971978
+human-1000031,fr,Google Translate,Human,-143.02417235560742
+human-1000031,fr,Claude Haiku 5.5,Human,-124.99171867102118
+human-1000031,fr,GPT-6.1 Terra,Human,-142.3296386916113
+human-1000032,fr,Google Translate,Human,-241.99688920255164
+human-1000032,fr,Claude Haiku 5.5,Human,-249.79944130310525
+human-1000032,fr,GPT-6.1 Terra,Human,-210.61135845642778
+human-1000033,fr,Google Translate,Human,-29.78628011485285
+human-1000033,fr,Claude Haiku 5.5,Human,-106.51631781757544
+human-1000033,fr,GPT-6.1 Terra,Human,-37.251897579104146
+human-1000034,fr,Google Translate,Human,-185.57426551392481
+human-1000034,fr,Claude Haiku 5.5,Human,-181.7191644874952
+human-1000034,fr,GPT-6.1 Terra,Human,-161.89533101093187
+human-1000035,fr,Google Translate,Human,-133.48258119115548
+human-1000035,fr,Claude Haiku 5.5,Human,-164.27336264635406
+human-1000035,fr,GPT-6.1 Terra,Human,-131.94995510522938
+human-1000036,fr,Google Translate,Human,-173.36023961250135
+human-1000036,fr,Claude Haiku 5.5,Human,-166.9782026410541
+human-1000036,fr,GPT-6.1 Terra,Human,-139.3088048924347
+human-1000037,fr,Google Translate,Human,-224.75202342748173
+human-1000037,fr,Claude Haiku 5.5,Human,-209.94862578857897
+human-1000037,fr,GPT-6.1 Terra,Human,-160.51996280104441
+human-1000038,fr,Google Translate,Human,-197.59150097269207
+human-1000038,fr,Claude Haiku 5.5,Human,-199.69836956204938
+human-1000038,fr,GPT-6.1 Terra,Human,-196.38891413106685
+human-1000039,fr,Google Translate,Human,-173.20988433183143
+human-1000039,fr,Claude Haiku 5.5,Human,-235.90621374287454
+human-1000039,fr,GPT-6.1 Terra,Human,-214.990835575188
+human-1000040,fr,Google Translate,Human,-190.95358713093674
+human-1000040,fr,Claude Haiku 5.5,Human,-216.4205562228132
+human-1000040,fr,GPT-6.1 Terra,Human,-188.25263999433457
+human-1000041,fr,Google Translate,Human,-261.1414526754583
+human-1000041,fr,Claude Haiku 5.5,Human,-278.62619661710335
+human-1000041,fr,GPT-6.1 Terra,Human,-229.54150139488263
+human-1000042,fr,Google Translate,Human,-120.10525584611878
+human-1000042,fr,Claude Haiku 5.5,Human,-125.6137226642501
+human-1000042,fr,GPT-6.1 Terra,Human,-125.89467092701977
+human-1000043,fr,Google Translate,Human,-183.77481589758943
+human-1000043,fr,Claude Haiku 5.5,Human,-236.1533098203484
+human-1000043,fr,GPT-6.1 Terra,Human,-161.36112693199448
+human-1000044,fr,Google Translate,Human,-169.25892048608114
+human-1000044,fr,Claude Haiku 5.5,Human,-245.89472602781
+human-1000044,fr,GPT-6.1 Terra,Human,-168.1487997503223
+human-1000045,fr,Google Translate,Human,-226.19002283061423
+human-1000045,fr,Claude Haiku 5.5,Human,-201.0388579312376
+human-1000045,fr,GPT-6.1 Terra,Human,-149.01807268556203
+human-1000046,fr,Google Translate,Human,-84.53772790941373
+human-1000046,fr,Claude Haiku 5.5,Human,-23.848142176878344
+human-1000046,fr,GPT-6.1 Terra,Human,-43.84222676723623
+human-1000047,fr,Google Translate,Human,-245.68006818181578
+human-1000047,fr,Claude Haiku 5.5,Human,-269.15021343863975
+human-1000047,fr,GPT-6.1 Terra,Human,-238.6860872842662
+human-1000048,fr,Google Translate,Human,-236.61772827218604
+human-1000048,fr,Claude Haiku 5.5,Human,-260.7255057297888
+human-1000048,fr,GPT-6.1 Terra,Human,-221.15694120037125
+human-1000049,fr,Google Translate,Human,-165.25822795031817
+human-1000049,fr,Claude Haiku 5.5,Human,-244.28114553821877
+human-1000049,fr,GPT-6.1 Terra,Human,-177.3101328094782
+human-1000050,fr,Google Translate,Human,-247.5357080616492
+human-1000050,fr,Claude Haiku 5.5,Human,-297.6955850119425
+human-1000050,fr,GPT-6.1 Terra,Human,-252.98667049790578
+human-1000051,fr,Google Translate,Human,-170.1336138228632
+human-1000051,fr,Claude Haiku 5.5,Human,-153.03514374283367
+human-1000051,fr,GPT-6.1 Terra,Human,-126.69491704858318
+human-1000052,fr,Google Translate,Human,-104.34119082975306
+human-1000052,fr,Claude Haiku 5.5,Human,-86.87689363767095
+human-1000052,fr,GPT-6.1 Terra,Human,-90.4778037713189
+human-1000053,fr,Google Translate,Human,-238.79037197355134
+human-1000053,fr,Claude Haiku 5.5,Human,-233.94098587312368
+human-1000053,fr,GPT-6.1 Terra,Human,-230.96781769541627
+human-1000054,fr,Google Translate,Human,-274.3761432072776
+human-1000054,fr,Claude Haiku 5.5,Human,-271.5978883738295
+human-1000054,fr,GPT-6.1 Terra,Human,-243.78889360843417
+human-1000055,fr,Google Translate,Human,-234.18440702666499
+human-1000055,fr,Claude Haiku 5.5,Human,-251.0312258845862
+human-1000055,fr,GPT-6.1 Terra,Human,-228.89317872777093
+human-1000056,fr,Google Translate,Human,-139.75392913961423
+human-1000056,fr,Claude Haiku 5.5,Human,-173.55974590499397
+human-1000056,fr,GPT-6.1 Terra,Human,-184.789217347229
+human-1000057,fr,Google Translate,Human,-146.02695209776505
+human-1000057,fr,Claude Haiku 5.5,Human,-187.16728588059613
+human-1000057,fr,GPT-6.1 Terra,Human,-158.63909687805202
+human-1000058,fr,Google Translate,Human,-158.9831260471439
+human-1000058,fr,Claude Haiku 5.5,Human,-130.72493485552718
+human-1000058,fr,GPT-6.1 Terra,Human,-95.40751832232546
+human-1000059,fr,Google Translate,Human,-15.310584098178966
+human-1000059,fr,Claude Haiku 5.5,Human,-18.779664037847137
+human-1000059,fr,GPT-6.1 Terra,Human,-0.5341818101229485
+human-1000060,fr,Google Translate,Human,-167.72595082542142
+human-1000060,fr,Claude Haiku 5.5,Human,-215.39466245097745
+human-1000060,fr,GPT-6.1 Terra,Mixed,-173.9686845084219
+human-1000061,fr,Google Translate,Human,-159.4977572637072
+human-1000061,fr,Claude Haiku 5.5,Human,-157.74163590849486
+human-1000061,fr,GPT-6.1 Terra,Human,-151.51062041234306
+human-1000062,fr,Google Translate,Human,-114.1654559413971
+human-1000062,fr,Claude Haiku 5.5,Human,-168.73627240245744
+human-1000062,fr,GPT-6.1 Terra,Mixed,-96.43616978978082
+human-1000063,fr,Google Translate,Human,-277.32392083779195
+human-1000063,fr,Claude Haiku 5.5,Human,-290.2897240841361
+human-1000063,fr,GPT-6.1 Terra,Human,-312.47991460539345
+human-1000064,fr,Google Translate,Human,-194.26641591303064
+human-1000064,fr,Claude Haiku 5.5,Human,-210.49028517486417
+human-1000064,fr,GPT-6.1 Terra,Human,-202.16847878862495
+human-1000065,fr,Google Translate,Human,-186.03378080660886
+human-1000065,fr,Claude Haiku 5.5,Human,-194.67120371349688
+human-1000065,fr,GPT-6.1 Terra,Human,-133.6552972524977
+human-1000067,fr,Google Translate,Human,-105.74382210188321
+human-1000067,fr,Claude Haiku 5.5,Human,-149.8099555998013
+human-1000067,fr,GPT-6.1 Terra,Human,-127.89133050350559
+human-1000068,fr,Google Translate,Human,-141.10661133783702
+human-1000068,fr,Claude Haiku 5.5,Human,-134.19097604345382
+human-1000068,fr,GPT-6.1 Terra,Human,-89.27549956409895
+human-1000069,fr,Google Translate,Human,-222.83492509199834
+human-1000069,fr,Claude Haiku 5.5,Human,-195.44345039997233
+human-1000069,fr,GPT-6.1 Terra,Human,-213.23993806843987
+human-1000070,fr,Google Translate,Human,-143.9247915784979
+human-1000070,fr,Claude Haiku 5.5,Human,-175.90817329732198
+human-1000070,fr,GPT-6.1 Terra,Human,-167.43447988803436
+human-1000071,fr,Google Translate,Human,-199.14636709319433
+human-1000071,fr,Claude Haiku 5.5,Human,-241.54268367939022
+human-1000071,fr,GPT-6.1 Terra,Human,-134.4496863557645
+human-1000072,fr,Google Translate,Human,-229.71887296741684
+human-1000072,fr,Claude Haiku 5.5,Human,-249.5692584474726
+human-1000072,fr,GPT-6.1 Terra,Human,-225.28447301334236
+human-1000073,fr,Google Translate,Human,-249.7940141763383
+human-1000073,fr,Claude Haiku 5.5,Human,-243.00667515528707
+human-1000073,fr,GPT-6.1 Terra,Human,-222.2472844424802
+human-1000074,fr,Google Translate,Human,-147.02198526088222
+human-1000074,fr,Claude Haiku 5.5,Human,-214.86364114579942
+human-1000074,fr,GPT-6.1 Terra,Human,-133.1022164490331
+human-1000075,fr,Google Translate,Human,-213.74804170554302
+human-1000075,fr,Claude Haiku 5.5,Human,-261.80556422009715
+human-1000075,fr,GPT-6.1 Terra,Human,-185.58194302295414
+human-1000076,fr,Google Translate,Human,-192.03617852142202
+human-1000076,fr,Claude Haiku 5.5,Human,-223.69697250779737
+human-1000076,fr,GPT-6.1 Terra,Human,-164.07889725727742
+human-1000077,fr,Google Translate,Human,-208.84288960397927
+human-1000077,fr,Claude Haiku 5.5,Human,-197.52309403232738
+human-1000077,fr,GPT-6.1 Terra,Human,-159.8515127436732
+human-1000078,fr,Google Translate,Human,-143.00015088354507
+human-1000078,fr,Claude Haiku 5.5,Human,-227.8323822080249
+human-1000078,fr,GPT-6.1 Terra,Human,-202.43326373935344
+human-1000079,fr,Google Translate,Human,-189.33978024585414
+human-1000079,fr,Claude Haiku 5.5,Human,-211.63959987586935
+human-1000079,fr,GPT-6.1 Terra,Human,-173.8925792188058
+human-1000080,fr,Google Translate,Human,-194.64801678912647
+human-1000080,fr,Claude Haiku 5.5,Human,-207.71401833638305
+human-1000080,fr,GPT-6.1 Terra,Human,-178.14881806992048
+human-1000081,fr,Google Translate,Human,-173.22207135229505
+human-1000081,fr,Claude Haiku 5.5,Human,-145.46450967897542
+human-1000081,fr,GPT-6.1 Terra,Human,-193.04700232294346
+human-1000082,fr,Google Translate,Human,-260.692615814306
+human-1000082,fr,Claude Haiku 5.5,Human,-301.29816958709847
+human-1000082,fr,GPT-6.1 Terra,Human,-283.5161765980879
+human-1000083,fr,Google Translate,Human,-107.08224655962557
+human-1000083,fr,Claude Haiku 5.5,Human,-214.06494455769985
+human-1000083,fr,GPT-6.1 Terra,Human,-118.18722762701265
+human-1000084,fr,Google Translate,Human,-129.07739168666618
+human-1000084,fr,Claude Haiku 5.5,Human,-182.28003203283154
+human-1000084,fr,GPT-6.1 Terra,Human,-123.25734167885244
+human-1000085,fr,Google Translate,Human,-118.08957536070496
+human-1000085,fr,Claude Haiku 5.5,Human,-137.5331510227391
+human-1000085,fr,GPT-6.1 Terra,Human,-140.2250846200831
+human-1000086,fr,Google Translate,Human,-64.73883705825646
+human-1000086,fr,Claude Haiku 5.5,Human,-116.85050834073519
+human-1000086,fr,GPT-6.1 Terra,Mixed,-61.40868073087533
+human-1000087,fr,Google Translate,Human,-181.77639792733908
+human-1000087,fr,Claude Haiku 5.5,Human,-158.6760568573391
+human-1000087,fr,GPT-6.1 Terra,Human,-134.8968191727603
+human-1000088,fr,Google Translate,Human,-144.79136181916866
+human-1000088,fr,Claude Haiku 5.5,Human,-173.04623919718034
+human-1000088,fr,GPT-6.1 Terra,Human,-151.600737145335
+human-1000089,fr,Google Translate,Human,-151.11994929944765
+human-1000089,fr,Claude Haiku 5.5,Human,-194.49458606875743
+human-1000089,fr,GPT-6.1 Terra,Human,-142.18652802960986
+human-1000090,fr,Google Translate,Human,-149.37914864330864
+human-1000090,fr,Claude Haiku 5.5,Human,-145.8520095154555
+human-1000090,fr,GPT-6.1 Terra,Human,-135.69936100297014
+human-1000091,fr,Google Translate,Human,-150.906974209464
+human-1000091,fr,Claude Haiku 5.5,Human,-181.4212690222351
+human-1000091,fr,GPT-6.1 Terra,Human,-173.380248170208
+human-1000092,fr,Google Translate,Human,-315.0374912608968
+human-1000092,fr,Claude Haiku 5.5,Human,-327.33411697140923
+human-1000092,fr,GPT-6.1 Terra,Human,-274.1994337874671
+human-1000093,fr,Google Translate,Human,-192.363475323627
+human-1000093,fr,Claude Haiku 5.5,Human,-246.1371651721425
+human-1000093,fr,GPT-6.1 Terra,Human,-184.6770389529801
+human-1000094,fr,Google Translate,Human,-146.1858900189714
+human-1000094,fr,Claude Haiku 5.5,Human,-181.16733949042361
+human-1000094,fr,GPT-6.1 Terra,Human,-169.25868847740134
+human-1000095,fr,Google Translate,Human,-110.98653039208268
+human-1000095,fr,Claude Haiku 5.5,Human,-129.60338667673292
+human-1000095,fr,GPT-6.1 Terra,Human,-123.97676510736675
+human-1000096,fr,Google Translate,Human,-178.65406735295534
+human-1000096,fr,Claude Haiku 5.5,Human,-192.1796193019972
+human-1000096,fr,GPT-6.1 Terra,Human,-163.84490528197176
+human-1000097,fr,Google Translate,Human,-219.93594374077756
+human-1000097,fr,Claude Haiku 5.5,Human,-233.58556104316256
+human-1000097,fr,GPT-6.1 Terra,Human,-190.19667854179184
+human-1000098,fr,Google Translate,Human,-201.32645234152392
+human-1000098,fr,Claude Haiku 5.5,Human,-190.89372544256204
+human-1000098,fr,GPT-6.1 Terra,Human,-176.88200789707946
+human-1000099,fr,Google Translate,Human,-160.24994894448386
+human-1000099,fr,Claude Haiku 5.5,Human,-216.46994077825934
+human-1000099,fr,GPT-6.1 Terra,Human,-162.103049622101
+human-1000100,fr,Google Translate,Human,-131.58601640534718
+human-1000100,fr,Claude Haiku 5.5,Human,-191.04740013985503
+human-1000100,fr,GPT-6.1 Terra,Human,-142.9331511188185
+human-8000001,it,Google Translate,AI,-239.44757394383595
+human-8000001,it,Claude Haiku 5.5,Human,-303.20911242154136
+human-8000001,it,GPT-6.1 Terra,Human,-194.5161057394254
+human-8000002,it,Google Translate,Human,-291.27153132902396
+human-8000002,it,Claude Haiku 5.5,Human,-327.74230984364567
+human-8000002,it,GPT-6.1 Terra,Human,-302.3271424726488
+human-8000003,it,Google Translate,Human,-222.5594748023451
+human-8000003,it,Claude Haiku 5.5,Human,-268.1040327727434
+human-8000003,it,GPT-6.1 Terra,Human,-225.80404648743036
+human-8000004,it,Google Translate,Human,-166.7192038195094
+human-8000004,it,Claude Haiku 5.5,Human,-187.92292899190292
+human-8000004,it,GPT-6.1 Terra,Human,-116.78210109714715
+human-8000005,it,Google Translate,Mixed,-118.68676813488354
+human-8000005,it,Claude Haiku 5.5,Human,-199.66685981488274
+human-8000005,it,GPT-6.1 Terra,Mixed,-135.48922610735337
+human-8000006,it,Google Translate,Human,-233.53092308662997
+human-8000006,it,Claude Haiku 5.5,Human,-251.5969396985152
+human-8000006,it,GPT-6.1 Terra,Human,-257.7174585723471
+human-8000007,it,Google Translate,Human,-286.43734173774163
+human-8000007,it,Claude Haiku 5.5,Human,-265.79704539241135
+human-8000007,it,GPT-6.1 Terra,Human,-208.4936232480857
+human-8000008,it,Google Translate,Human,-262.002414555023
+human-8000008,it,Claude Haiku 5.5,Human,-334.1704951983545
+human-8000008,it,GPT-6.1 Terra,Mixed,-253.09873957214006
+human-8000009,it,Google Translate,Human,-195.74544985828047
+human-8000009,it,Claude Haiku 5.5,Human,-250.6743863734589
+human-8000009,it,GPT-6.1 Terra,Human,-215.6347884505526
+human-8000010,it,Google Translate,Human,-364.6375785999699
+human-8000010,it,Claude Haiku 5.5,Human,-377.728606565732
+human-8000010,it,GPT-6.1 Terra,Human,-321.11371089527006
+human-8000011,it,Google Translate,Human,-205.54779036614838
+human-8000011,it,Claude Haiku 5.5,Human,-193.28000250879617
+human-8000011,it,GPT-6.1 Terra,Human,-176.20472910965225
+human-8000012,it,Google Translate,Human,-245.30680120726527
+human-8000012,it,Claude Haiku 5.5,Human,-257.61697069572875
+human-8000012,it,GPT-6.1 Terra,Human,-200.58147802535808
+human-8000013,it,Google Translate,Human,-146.90175693241505
+human-8000013,it,Claude Haiku 5.5,Human,-152.2940857717076
+human-8000013,it,GPT-6.1 Terra,Human,-179.0528373759571
+human-8000014,it,Google Translate,Human,-270.2149314402397
+human-8000014,it,Claude Haiku 5.5,Human,-300.466548176976
+human-8000014,it,GPT-6.1 Terra,Human,-210.16259905497856
+human-8000015,it,Google Translate,Human,-244.082488575821
+human-8000015,it,Claude Haiku 5.5,Human,-223.41251746689406
+human-8000015,it,GPT-6.1 Terra,Human,-257.5827973999183
+human-8000016,it,Google Translate,Human,-97.27087971137784
+human-8000016,it,Claude Haiku 5.5,Human,-171.1566307897148
+human-8000016,it,GPT-6.1 Terra,Human,-118.24916857774129
+human-8000017,it,Google Translate,Human,-34.590383662006815
+human-8000017,it,Claude Haiku 5.5,Human,-159.3744784279562
+human-8000017,it,GPT-6.1 Terra,Human,-76.89520780036243
+human-8000018,it,Google Translate,Human,-256.0975654876016
+human-8000018,it,Claude Haiku 5.5,Human,-296.3459236250997
+human-8000018,it,GPT-6.1 Terra,Human,-207.85021453849788
+human-8000019,it,Google Translate,Human,-254.22737202635676
+human-8000019,it,Claude Haiku 5.5,Human,-321.2572541173537
+human-8000019,it,GPT-6.1 Terra,Human,-250.13564099844945
+human-8000020,it,Google Translate,Human,-280.6210765290748
+human-8000020,it,Claude Haiku 5.5,Human,-297.42912616034846
+human-8000020,it,GPT-6.1 Terra,Human,-195.4994304415654
+human-8000021,it,Google Translate,Human,-179.01443989273744
+human-8000021,it,Claude Haiku 5.5,Human,-208.9010874469401
+human-8000021,it,GPT-6.1 Terra,Human,-178.24929415516672
+human-8000022,it,Google Translate,Human,-206.98830919457822
+human-8000022,it,Claude Haiku 5.5,Human,-244.2346851303446
+human-8000022,it,GPT-6.1 Terra,Mixed,-219.5978708092958
+human-8000023,it,Google Translate,Human,-212.08222495845504
+human-8000023,it,Claude Haiku 5.5,Human,-190.72888414424307
+human-8000023,it,GPT-6.1 Terra,Human,-121.07385702281184
+human-8000024,it,Google Translate,Human,-217.23456914208919
+human-8000024,it,Claude Haiku 5.5,Human,-200.9051091284187
+human-8000024,it,GPT-6.1 Terra,Human,-229.46357425675683
+human-8000025,it,Google Translate,Human,-212.8876111294644
+human-8000025,it,Claude Haiku 5.5,Human,-291.2453485026354
+human-8000025,it,GPT-6.1 Terra,Human,-282.05223759400155
+human-8000026,it,Google Translate,Human,-135.37530593138817
+human-8000026,it,Claude Haiku 5.5,Human,-191.56114404768903
+human-8000026,it,GPT-6.1 Terra,Human,-139.0572856487563
+human-8000027,it,Google Translate,Human,-225.5155511559596
+human-8000027,it,Claude Haiku 5.5,Human,-278.90832075306923
+human-8000027,it,GPT-6.1 Terra,Human,-200.36525882665205
+human-8000028,it,Google Translate,Human,-200.3924631007813
+human-8000028,it,Claude Haiku 5.5,Human,-240.94309923346768
+human-8000028,it,GPT-6.1 Terra,Human,-234.77814305269
+human-8000029,it,Google Translate,Human,-211.86427669277847
+human-8000029,it,Claude Haiku 5.5,Human,-220.82645598475008
+human-8000029,it,GPT-6.1 Terra,Human,-210.68073923050088
+human-8000030,it,Google Translate,Human,-178.08807624152087
+human-8000030,it,Claude Haiku 5.5,Human,-164.49773357679325
+human-8000030,it,GPT-6.1 Terra,Human,-137.30219906471095
+human-8000031,it,Google Translate,Human,-210.64513486844447
+human-8000031,it,Claude Haiku 5.5,Human,-317.7321164056479
+human-8000031,it,GPT-6.1 Terra,Human,-186.76924499255455
+human-8000032,it,Google Translate,Human,-240.96127696130927
+human-8000032,it,Claude Haiku 5.5,Human,-245.95396834178052
+human-8000032,it,GPT-6.1 Terra,Human,-174.54950517118496
+human-8000033,it,Google Translate,Human,-139.08325002585784
+human-8000033,it,Claude Haiku 5.5,Human,-192.58658882882207
+human-8000033,it,GPT-6.1 Terra,Human,-178.82610910116867
+human-8000034,it,Google Translate,Human,-66.85221671639317
+human-8000034,it,Claude Haiku 5.5,Human,-88.8752909346202
+human-8000034,it,GPT-6.1 Terra,Human,-119.35803671865528
+human-8000035,it,Google Translate,Human,-236.27401920849695
+human-8000035,it,Claude Haiku 5.5,Human,-236.19974105707752
+human-8000035,it,GPT-6.1 Terra,Human,-217.10645958646182
+human-8000036,it,Google Translate,Human,-295.66909809293355
+human-8000036,it,Claude Haiku 5.5,Human,-273.06277557552005
+human-8000036,it,GPT-6.1 Terra,Human,-209.6569876164716
+human-8000037,it,Google Translate,Human,-127.56792000175585
+human-8000037,it,Claude Haiku 5.5,Human,-73.76225198556155
+human-8000037,it,GPT-6.1 Terra,Human,-115.70878498472612
+human-8000038,it,Google Translate,Human,-111.30723283762754
+human-8000038,it,Claude Haiku 5.5,Human,-220.0019572778985
+human-8000038,it,GPT-6.1 Terra,Human,-151.3659881175944
+human-8000039,it,Google Translate,Human,-254.805863252073
+human-8000039,it,Claude Haiku 5.5,Human,-309.4176343506346
+human-8000039,it,GPT-6.1 Terra,Human,-219.8306724965488
+human-8000040,it,Google Translate,Human,-190.88512772348832
+human-8000040,it,Claude Haiku 5.5,Human,-192.6464104336298
+human-8000040,it,GPT-6.1 Terra,Human,-191.19639814675787
+human-8000041,it,Google Translate,Human,-32.49255231265046
+human-8000041,it,Claude Haiku 5.5,Human,-112.19367328583144
+human-8000041,it,GPT-6.1 Terra,Human,-83.06812286759654
+human-8000042,it,Google Translate,Human,-281.20289137770897
+human-8000042,it,Claude Haiku 5.5,Human,-292.98868274067445
+human-8000042,it,GPT-6.1 Terra,Human,-251.02999454102525
+human-8000043,it,Google Translate,Human,-157.91376954265183
+human-8000043,it,Claude Haiku 5.5,Human,-218.09287787192812
+human-8000043,it,GPT-6.1 Terra,Human,-157.2162223412201
+human-8000044,it,Google Translate,Human,-98.28061582203264
+human-8000044,it,Claude Haiku 5.5,Human,-117.93748334561543
+human-8000044,it,GPT-6.1 Terra,Human,-171.8823566675295
+human-8000045,it,Google Translate,Human,-171.3639001611179
+human-8000045,it,Claude Haiku 5.5,Human,-219.03983834714933
+human-8000045,it,GPT-6.1 Terra,Human,-161.71565950979186
+human-8000046,it,Google Translate,Human,-252.17367750280934
+human-8000046,it,Claude Haiku 5.5,Human,-230.34712310378603
+human-8000046,it,GPT-6.1 Terra,Human,-208.0175572410468
+human-8000047,it,Google Translate,Human,-198.96275323869438
+human-8000047,it,Claude Haiku 5.5,Human,-226.6366466442951
+human-8000047,it,GPT-6.1 Terra,Human,-227.5915030101983
+human-8000048,it,Google Translate,Human,-115.26839576483856
+human-8000048,it,Claude Haiku 5.5,Human,-133.86518792207806
+human-8000048,it,GPT-6.1 Terra,Human,-129.20819328923187
+human-8000049,it,Google Translate,Human,-253.99982081671823
+human-8000049,it,Claude Haiku 5.5,Human,-311.1298923525156
+human-8000049,it,GPT-6.1 Terra,Human,-252.55610081938374
+human-8000050,it,Google Translate,Human,-273.2732466668349
+human-8000050,it,Claude Haiku 5.5,Human,-236.33866672199355
+human-8000050,it,GPT-6.1 Terra,Human,-272.07024323297685
+human-8000051,it,Google Translate,Human,-167.31928066849898
+human-8000051,it,Claude Haiku 5.5,Human,-239.99846023429114
+human-8000051,it,GPT-6.1 Terra,Human,-206.86683977449448
+human-8000052,it,Google Translate,Human,-236.58515431179967
+human-8000052,it,Claude Haiku 5.5,Human,-305.0860159409044
+human-8000052,it,GPT-6.1 Terra,Human,-221.00433618018954
+human-8000053,it,Google Translate,Human,-204.24367297366024
+human-8000053,it,Claude Haiku 5.5,Human,-257.3316866207831
+human-8000053,it,GPT-6.1 Terra,Human,-192.24699654717173
+human-8000054,it,Google Translate,Human,-173.65775648334073
+human-8000054,it,Claude Haiku 5.5,Human,-230.2974892039532
+human-8000054,it,GPT-6.1 Terra,Human,-205.33585583941846
+human-8000055,it,Google Translate,Human,-175.00014821496882
+human-8000055,it,Claude Haiku 5.5,Human,-227.24321373369546
+human-8000055,it,GPT-6.1 Terra,Mixed,-169.71699063631218
+human-8000056,it,Google Translate,Human,-174.43180847828228
+human-8000056,it,Claude Haiku 5.5,Human,-176.40761850874605
+human-8000056,it,GPT-6.1 Terra,Human,-120.45084847678962
+human-8000057,it,Google Translate,Human,-252.5495941677513
+human-8000057,it,Claude Haiku 5.5,Human,-180.21502581791634
+human-8000057,it,GPT-6.1 Terra,Human,-145.08181350332427
+human-8000058,it,Google Translate,Human,-242.12129720368998
+human-8000058,it,Claude Haiku 5.5,Human,-189.08545911482489
+human-8000058,it,GPT-6.1 Terra,Mixed,-247.50210878364697
+human-8000059,it,Google Translate,Human,-165.68453733620512
+human-8000059,it,Claude Haiku 5.5,Human,-153.73566724690102
+human-8000059,it,GPT-6.1 Terra,Human,-109.39616884246158
+human-8000060,it,Google Translate,Human,-220.46019159061458
+human-8000060,it,Claude Haiku 5.5,Human,-311.60846325842454
+human-8000060,it,GPT-6.1 Terra,Human,-252.56820935939527
+human-8000061,it,Google Translate,Human,-113.11762159438243
+human-8000061,it,Claude Haiku 5.5,Human,-202.95670543349553
+human-8000061,it,GPT-6.1 Terra,Human,-149.79156494985904
+human-8000062,it,Google Translate,Human,-251.9136117926385
+human-8000062,it,Claude Haiku 5.5,Human,-272.1348513462301
+human-8000062,it,GPT-6.1 Terra,Human,-232.02434077396612
+human-8000063,it,Google Translate,Human,-114.08389619446143
+human-8000063,it,Claude Haiku 5.5,Human,-158.2988876924759
+human-8000063,it,GPT-6.1 Terra,Human,-64.68409182520152
+human-8000064,it,Google Translate,Human,-105.48474002383907
+human-8000064,it,Claude Haiku 5.5,Human,-208.61324163918277
+human-8000064,it,GPT-6.1 Terra,Human,-192.0002712762124
+human-8000065,it,Google Translate,Human,-216.30725536640387
+human-8000065,it,Claude Haiku 5.5,Human,-246.75909358215065
+human-8000065,it,GPT-6.1 Terra,Human,-221.6491915357824
+human-8000066,it,Google Translate,Human,-115.79012538634436
+human-8000066,it,Claude Haiku 5.5,Human,-145.21032037774037
+human-8000066,it,GPT-6.1 Terra,Human,-89.48558995871421
+human-8000067,it,Google Translate,Human,-220.2611046782249
+human-8000067,it,Claude Haiku 5.5,Human,-319.25947041041155
+human-8000067,it,GPT-6.1 Terra,Human,-217.15583597331644
+human-8000068,it,Google Translate,Human,-217.96835547959074
+human-8000068,it,Claude Haiku 5.5,Human,-240.81252490807753
+human-8000068,it,GPT-6.1 Terra,Human,-204.92138682890695
+human-8000069,it,Google Translate,Human,-237.55194559090484
+human-8000069,it,Claude Haiku 5.5,Human,-258.1201832879817
+human-8000069,it,GPT-6.1 Terra,Human,-191.74367825463332
+human-8000070,it,Google Translate,Human,-237.75891811025375
+human-8000070,it,Claude Haiku 5.5,Human,-331.9293431004455
+human-8000070,it,GPT-6.1 Terra,Human,-242.7333118573988
+human-8000071,it,Google Translate,Human,-143.56092293969613
+human-8000071,it,Claude Haiku 5.5,Human,-156.23063408276633
+human-8000071,it,GPT-6.1 Terra,Human,-106.79780478140833
+human-8000072,it,Google Translate,Human,-242.3832335520318
+human-8000072,it,Claude Haiku 5.5,Human,-247.29131965983026
+human-8000072,it,GPT-6.1 Terra,Human,-189.55611471111524
+human-8000073,it,Google Translate,Human,-167.81628634456393
+human-8000073,it,Claude Haiku 5.5,Human,-245.79202732120874
+human-8000073,it,GPT-6.1 Terra,Human,-158.33271256263015
+human-8000074,it,Google Translate,Human,-125.04859843374456
+human-8000074,it,Claude Haiku 5.5,Human,-119.83183803769683
+human-8000074,it,GPT-6.1 Terra,Human,-111.94447467439394
+human-8000075,it,Google Translate,Human,-280.90562133503715
+human-8000075,it,Claude Haiku 5.5,Human,-299.955401750173
+human-8000075,it,GPT-6.1 Terra,Human,-324.3376983458737
+human-8000076,it,Google Translate,Human,-158.32100015387599
+human-8000076,it,Claude Haiku 5.5,Human,-221.2889993846348
+human-8000076,it,GPT-6.1 Terra,Human,-149.98379971786545
+human-8000077,it,Google Translate,Human,-172.4856341446221
+human-8000077,it,Claude Haiku 5.5,Human,-175.43898344674204
+human-8000077,it,GPT-6.1 Terra,Human,-144.80465463325422
+human-8000078,it,Google Translate,Human,-16.438876771518945
+human-8000078,it,Claude Haiku 5.5,Human,-9.787666763273137
+human-8000078,it,GPT-6.1 Terra,Human,100.83314013792047
+human-8000079,it,Google Translate,Human,-134.8694963348873
+human-8000079,it,Claude Haiku 5.5,Human,-194.80841816863858
+human-8000079,it,GPT-6.1 Terra,Human,-124.53454933954382
+human-8000080,it,Google Translate,Human,-120.24391973209208
+human-8000080,it,Claude Haiku 5.5,Human,-148.70602635939215
+human-8000080,it,GPT-6.1 Terra,Human,-137.6429264111012
+human-8000081,it,Google Translate,Human,-84.8836754335288
+human-8000081,it,Claude Haiku 5.5,Human,-115.80365504954041
+human-8000081,it,GPT-6.1 Terra,Human,-108.6469610956386
+human-8000082,it,Google Translate,Human,-2.722209444878523
+human-8000082,it,Claude Haiku 5.5,Human,-67.8405994564525
+human-8000082,it,GPT-6.1 Terra,Human,41.93471873834995
+human-8000083,it,Google Translate,Human,-88.12601854481682
+human-8000083,it,Claude Haiku 5.5,Human,-99.1096368612477
+human-8000083,it,GPT-6.1 Terra,Human,-78.31211950648472
+human-8000084,it,Google Translate,Human,-270.9355217439185
+human-8000084,it,Claude Haiku 5.5,Human,-283.0237032364601
+human-8000084,it,GPT-6.1 Terra,Human,-192.6270479214853
+human-8000085,it,Google Translate,Human,-194.16115055746997
+human-8000085,it,Claude Haiku 5.5,Human,-241.8589687416652
+human-8000085,it,GPT-6.1 Terra,Human,-215.9611581315927
+human-8000086,it,Google Translate,Human,-234.73445882814664
+human-8000086,it,Claude Haiku 5.5,Human,-252.66533264729483
+human-8000086,it,GPT-6.1 Terra,Human,-213.86045474353875
+human-8000087,it,Google Translate,Human,-159.33919055902936
+human-8000087,it,Claude Haiku 5.5,Human,-226.7803175758171
+human-8000087,it,GPT-6.1 Terra,Human,-168.79444931602384
+human-8000088,it,Google Translate,Human,-226.31833590595397
+human-8000088,it,Claude Haiku 5.5,Human,-277.54483812159225
+human-8000088,it,GPT-6.1 Terra,Human,-271.94313108749327
+human-8000089,it,Google Translate,Human,-197.90621228972853
+human-8000089,it,Claude Haiku 5.5,Human,-203.93581088280467
+human-8000089,it,GPT-6.1 Terra,Human,-107.50680775049085
+human-8000090,it,Google Translate,Human,-147.5885842214182
+human-8000090,it,Claude Haiku 5.5,Human,-194.4670087278093
+human-8000090,it,GPT-6.1 Terra,Human,-144.44137947179632
+human-8000091,it,Google Translate,Human,-211.90729789574988
+human-8000091,it,Claude Haiku 5.5,Human,-205.7352655236192
+human-8000091,it,GPT-6.1 Terra,Human,-171.0181263480867
+human-8000092,it,Google Translate,Human,-22.29775157369272
+human-8000092,it,Claude Haiku 5.5,Human,-29.612514498211755
+human-8000092,it,GPT-6.1 Terra,Human,-306.2761305670268
+human-8000093,it,Google Translate,Human,-69.52540763855808
+human-8000093,it,Claude Haiku 5.5,Human,-104.719804514206
+human-8000093,it,GPT-6.1 Terra,Human,-11.061029485348502
+human-8000094,it,Google Translate,Human,-209.53256189178458
+human-8000094,it,Claude Haiku 5.5,Human,-167.86839331415916
+human-8000094,it,GPT-6.1 Terra,Human,-152.61909408177345
+human-8000095,it,Google Translate,Human,-183.06748068606868
+human-8000095,it,Claude Haiku 5.5,Human,-259.6454081649114
+human-8000095,it,GPT-6.1 Terra,Human,-153.4609115230523
+human-8000096,it,Google Translate,Human,-124.99844956850836
+human-8000096,it,Claude Haiku 5.5,Human,-145.90119044862317
+human-8000096,it,GPT-6.1 Terra,Human,-153.8371515334317
+human-8000097,it,Google Translate,Human,-18.33751148304866
+human-8000097,it,Claude Haiku 5.5,Human,-90.57652673336281
+human-8000097,it,GPT-6.1 Terra,Human,-71.38783955228958
+human-8000098,it,Google Translate,Human,-32.67765085434371
+human-8000098,it,Claude Haiku 5.5,Human,-23.661287052209115
+human-8000098,it,GPT-6.1 Terra,Human,-12.978746710301385
+human-8000099,it,Google Translate,Human,-97.4372025820995
+human-8000099,it,Claude Haiku 5.5,Human,-168.22398904310225
+human-8000099,it,GPT-6.1 Terra,Human,-65.61438243086424
+human-8000100,it,Google Translate,Human,-123.27976530697465
+human-8000100,it,Claude Haiku 5.5,Human,-128.7405070061321
+human-8000100,it,GPT-6.1 Terra,Human,-135.1879700245215
+human-6000001,es,Google Translate,Human,-50.59690618863681
+human-6000001,es,Claude Haiku 5.5,Human,-119.47118101926594
+human-6000001,es,GPT-6.1 Terra,Human,-144.1203572024601
+human-6000003,es,Google Translate,Human,-223.40446095626416
+human-6000003,es,Claude Haiku 5.5,Human,-223.40446095626416
+human-6000003,es,GPT-6.1 Terra,Human,-214.95168273707884
+human-6000004,es,Google Translate,Human,-65.77979584521066
+human-6000004,es,Claude Haiku 5.5,Human,-65.77979584521066
+human-6000004,es,GPT-6.1 Terra,Human,-47.14990425193235
+human-6000007,es,Google Translate,Human,-66.52479213876144
+human-6000007,es,Claude Haiku 5.5,Human,-149.43044799500703
+human-6000007,es,GPT-6.1 Terra,Human,-67.25538574606739
+human-6000009,es,Google Translate,Human,-178.6410543780673
+human-6000009,es,Claude Haiku 5.5,Human,-216.6334215060013
+human-6000009,es,GPT-6.1 Terra,Human,-187.7970556923308
+human-6000010,es,Google Translate,Human,-221.42307069901184
+human-6000010,es,Claude Haiku 5.5,Human,-203.58623053659028
+human-6000010,es,GPT-6.1 Terra,Human,-170.54543884577024
+human-6000011,es,Google Translate,Human,-146.04257566970207
+human-6000011,es,Claude Haiku 5.5,Human,-171.27518308537083
+human-6000011,es,GPT-6.1 Terra,Human,-107.4482105674353
+human-6000014,es,Google Translate,Human,-263.0261189401495
+human-6000014,es,Claude Haiku 5.5,Human,-281.29219411530875
+human-6000014,es,GPT-6.1 Terra,Human,-234.8503007459602
+human-6000015,es,Google Translate,Human,-68.71022798616914
+human-6000015,es,Claude Haiku 5.5,Human,-187.26840107922592
+human-6000015,es,GPT-6.1 Terra,Human,-87.76821283362767
+human-6000017,es,Google Translate,Human,-219.45292506644867
+human-6000017,es,Claude Haiku 5.5,Human,-287.27808919553974
+human-6000017,es,GPT-6.1 Terra,Human,-296.57898467398536
+human-6000018,es,Google Translate,Human,-161.31849553561315
+human-6000018,es,Claude Haiku 5.5,Human,-232.84674136796554
+human-6000018,es,GPT-6.1 Terra,Human,-182.34120218318105
+human-6000019,es,Google Translate,Human,-110.21774256385916
+human-6000019,es,Claude Haiku 5.5,Human,-167.871564844056
+human-6000019,es,GPT-6.1 Terra,Human,-157.34597252699746
+human-6000020,es,Google Translate,Human,-32.33950819599645
+human-6000020,es,Claude Haiku 5.5,Human,-88.27007326289282
+human-6000020,es,GPT-6.1 Terra,Human,-31.7098520782302
+human-6000021,es,Google Translate,Human,-177.20838864716984
+human-6000021,es,Claude Haiku 5.5,Human,-190.0328590156622
+human-6000021,es,GPT-6.1 Terra,Human,-150.1752452444165
+human-6000022,es,Google Translate,Human,-216.0960097671122
+human-6000022,es,Claude Haiku 5.5,Human,-235.24524376915815
+human-6000022,es,GPT-6.1 Terra,Human,-199.60256659427674
+human-6000023,es,Google Translate,Human,-158.6558496160013
+human-6000023,es,Claude Haiku 5.5,Human,-179.79494901688105
+human-6000023,es,GPT-6.1 Terra,Human,-134.13740475137408
+human-6000024,es,Google Translate,Human,-83.91981726563996
+human-6000024,es,Claude Haiku 5.5,Human,-331.3551630701286
+human-6000024,es,GPT-6.1 Terra,Human,-100.6224171042406
+human-6000025,es,Google Translate,Human,-207.54397464276812
+human-6000025,es,Claude Haiku 5.5,Human,-208.01524580742776
+human-6000025,es,GPT-6.1 Terra,Human,-210.9005072036136
+human-6000026,es,Google Translate,Human,-198.60450219590976
+human-6000026,es,Claude Haiku 5.5,Human,-218.60355138411853
+human-6000026,es,GPT-6.1 Terra,Human,-187.32740041798797
+human-6000029,es,Google Translate,Human,-47.107825220975656
+human-6000029,es,Claude Haiku 5.5,Human,19.3564945434491
+human-6000029,es,GPT-6.1 Terra,Human,25.496121220180076
+human-6000030,es,Google Translate,Human,-116.56201777344279
+human-6000030,es,Claude Haiku 5.5,Human,-196.7559786837502
+human-6000030,es,GPT-6.1 Terra,Human,-57.88914171267224
+human-6000031,es,Google Translate,Human,-160.5121273997865
+human-6000031,es,Claude Haiku 5.5,Human,-210.0819613489375
+human-6000031,es,GPT-6.1 Terra,Human,-185.8762297404062
+human-6000032,es,Google Translate,Mixed,-173.38870614919367
+human-6000032,es,Claude Haiku 5.5,Human,-275.1709445680467
+human-6000032,es,GPT-6.1 Terra,Mixed,-189.4709052174346
+human-6000033,es,Google Translate,Human,-206.06570968586004
+human-6000033,es,Claude Haiku 5.5,Human,-214.22207874488976
+human-6000033,es,GPT-6.1 Terra,Human,-214.80458229190555
+human-6000035,es,Google Translate,Human,-121.69639214880387
+human-6000035,es,Claude Haiku 5.5,Human,-162.5863392307014
+human-6000035,es,GPT-6.1 Terra,Human,-144.57899973729383
+human-6000036,es,Google Translate,Human,-110.94250304863289
+human-6000036,es,Claude Haiku 5.5,Human,-180.0205206079372
+human-6000036,es,GPT-6.1 Terra,Human,-69.20084847678963
+human-6000037,es,Google Translate,Human,-243.1918454025692
+human-6000037,es,Claude Haiku 5.5,Human,-237.83683151436088
+human-6000037,es,GPT-6.1 Terra,Human,-247.31774230372798
+human-6000038,es,Google Translate,Human,-277.21219865231893
+human-6000038,es,Claude Haiku 5.5,Human,-308.9970546118895
+human-6000038,es,GPT-6.1 Terra,Human,-246.35631757435283
+human-6000040,es,Google Translate,Human,-203.39971774297837
+human-6000040,es,Claude Haiku 5.5,Human,-240.99572027166138
+human-6000040,es,GPT-6.1 Terra,Human,-185.86751514345627
+human-6000041,es,Google Translate,Human,-280.3027088940987
+human-6000041,es,Claude Haiku 5.5,Human,-228.7525402324592
+human-6000041,es,GPT-6.1 Terra,Human,-254.34128943118407
+human-6000043,es,Google Translate,Human,-131.65824123516637
+human-6000043,es,Claude Haiku 5.5,Human,-129.04905284554195
+human-6000043,es,GPT-6.1 Terra,Human,-108.40169737913108
+human-6000045,es,Google Translate,Human,-118.43066653013707
+human-6000045,es,Claude Haiku 5.5,Human,-188.90395239041985
+human-6000045,es,GPT-6.1 Terra,Human,-148.00315727909842
+human-6000046,es,Google Translate,Human,-165.9873952633364
+human-6000046,es,Claude Haiku 5.5,Human,-242.85476419391745
+human-6000046,es,GPT-6.1 Terra,Human,-193.4109267879915
+human-6000047,es,Google Translate,Human,34.19484313318771
+human-6000047,es,Claude Haiku 5.5,Human,35.16294921620062
+human-6000047,es,GPT-6.1 Terra,Human,17.07635579342478
+human-6000048,es,Google Translate,Human,-182.43345464097752
+human-6000048,es,Claude Haiku 5.5,Human,-174.36871645358025
+human-6000048,es,GPT-6.1 Terra,Human,-152.23995212922097
+human-6000049,es,Google Translate,Human,-232.29152972536562
+human-6000049,es,Claude Haiku 5.5,Human,-258.5276136656238
+human-6000049,es,GPT-6.1 Terra,Human,-196.31294690467752
+human-6000050,es,Google Translate,Human,-143.40712893631837
+human-6000050,es,Claude Haiku 5.5,Human,-181.16503290268705
+human-6000050,es,GPT-6.1 Terra,Human,-154.95589213833733
+human-6000051,es,Google Translate,Human,-136.8657608627357
+human-6000051,es,Claude Haiku 5.5,Human,-199.1271772752002
+human-6000051,es,GPT-6.1 Terra,Human,-95.13702522332989
+human-6000052,es,Google Translate,Human,-178.4108142080113
+human-6000052,es,Claude Haiku 5.5,Human,-204.00147571693302
+human-6000052,es,GPT-6.1 Terra,Human,-161.7969399836897
+human-6000053,es,Google Translate,Human,-81.77200029272544
+human-6000053,es,Claude Haiku 5.5,Human,-73.37611023643956
+human-6000053,es,GPT-6.1 Terra,Human,-79.40014352768618
+human-6000054,es,Google Translate,Human,-192.3576826092335
+human-6000054,es,Claude Haiku 5.5,Human,-228.11004344899408
+human-6000054,es,GPT-6.1 Terra,Human,-178.5201443204757
+human-6000056,es,Google Translate,Human,-150.912667256107
+human-6000056,es,Claude Haiku 5.5,Human,-152.69256001728166
+human-6000056,es,GPT-6.1 Terra,Human,-157.1758910179127
+human-6000057,es,Google Translate,Human,-280.8581601857336
+human-6000057,es,Claude Haiku 5.5,Human,-268.87805047466674
+human-6000057,es,GPT-6.1 Terra,Human,-278.4342182540529
+human-6000058,es,Google Translate,Human,-112.58520523182722
+human-6000058,es,Claude Haiku 5.5,Human,-169.48904906475045
+human-6000058,es,GPT-6.1 Terra,Human,-217.42058931007625
+human-6000059,es,Google Translate,Human,-177.37326859842045
+human-6000059,es,Claude Haiku 5.5,Human,-169.23178256115114
+human-6000059,es,GPT-6.1 Terra,Human,-131.72034981400867
+human-6000060,es,Google Translate,Human,-156.1900957886176
+human-6000060,es,Claude Haiku 5.5,Human,-165.40986487023224
+human-6000060,es,GPT-6.1 Terra,Human,-161.9963618503876
+human-6000061,es,Google Translate,Human,-183.39208558748405
+human-6000061,es,Claude Haiku 5.5,Human,-211.939803162014
+human-6000061,es,GPT-6.1 Terra,Human,-219.009460916981
+human-6000062,es,Google Translate,Human,-135.46610234639923
+human-6000062,es,Claude Haiku 5.5,Human,-257.5752327132428
+human-6000062,es,GPT-6.1 Terra,Human,-198.24044060335035
+human-6000063,es,Google Translate,Human,-139.42426476638238
+human-6000063,es,Claude Haiku 5.5,Human,-127.26715862437892
+human-6000063,es,GPT-6.1 Terra,Human,-123.61912549780638
+human-6000064,es,Google Translate,Human,-143.30286137497214
+human-6000064,es,Claude Haiku 5.5,Human,-202.4068983954006
+human-6000064,es,GPT-6.1 Terra,Human,-156.71760941571046
+human-6000065,es,Google Translate,Human,-169.49721361477506
+human-6000065,es,Claude Haiku 5.5,Human,-184.4564433151478
+human-6000065,es,GPT-6.1 Terra,Human,-146.4015972603402
+human-6000066,es,Google Translate,Human,-183.29368768288663
+human-6000066,es,Claude Haiku 5.5,Human,-242.48225061895127
+human-6000066,es,GPT-6.1 Terra,Human,-211.49547368280724
+human-6000067,es,Google Translate,Human,-281.53473817525867
+human-6000067,es,Claude Haiku 5.5,Human,-300.6144089203125
+human-6000067,es,GPT-6.1 Terra,Human,-260.6387565104423
+human-6000068,es,Google Translate,Human,-192.944708477824
+human-6000068,es,Claude Haiku 5.5,Human,-191.06402289888877
+human-6000068,es,GPT-6.1 Terra,Human,-135.19330513315666
+human-6000069,es,Google Translate,Human,-182.38617263772355
+human-6000069,es,Claude Haiku 5.5,Human,-190.4893638829521
+human-6000069,es,GPT-6.1 Terra,Human,-181.64556404793495
+human-6000070,es,Google Translate,Human,-195.86751514345627
+human-6000070,es,Claude Haiku 5.5,Human,-265.26173066098863
+human-6000070,es,GPT-6.1 Terra,Human,-199.5058383982179
+human-6000071,es,Google Translate,Human,-335.982261470272
+human-6000071,es,Claude Haiku 5.5,Human,-370.063683359239
+human-6000071,es,GPT-6.1 Terra,Human,-315.6154692313586
+human-6000072,es,Google Translate,Human,-226.64375040245014
+human-6000072,es,Claude Haiku 5.5,Human,-179.5827335179868
+human-6000072,es,GPT-6.1 Terra,Human,-204.02497823804347
+human-6000073,es,Google Translate,Human,-102.48498226581403
+human-6000073,es,Claude Haiku 5.5,Human,-179.83671585382496
+human-6000073,es,GPT-6.1 Terra,Human,-124.53201354941719
+human-6000074,es,Google Translate,Human,-211.7141067445236
+human-6000074,es,Claude Haiku 5.5,Human,-212.5484141531224
+human-6000074,es,GPT-6.1 Terra,Human,-180.80392549994863
+human-6000075,es,Google Translate,Human,-154.4119118534783
+human-6000075,es,Claude Haiku 5.5,Human,-168.11391560767856
+human-6000075,es,GPT-6.1 Terra,Human,-174.8942245632565
+human-6000076,es,Google Translate,Human,-211.72185688015097
+human-6000076,es,Claude Haiku 5.5,Human,-201.56215715388777
+human-6000076,es,GPT-6.1 Terra,Human,-199.03342077511533
+human-6000077,es,Google Translate,Human,-184.3971115835005
+human-6000077,es,Claude Haiku 5.5,Human,-195.28243151184063
+human-6000077,es,GPT-6.1 Terra,Human,-148.33696773387663
+human-6000078,es,Google Translate,Human,-259.44839206888594
+human-6000078,es,Claude Haiku 5.5,Human,-267.7715967077446
+human-6000078,es,GPT-6.1 Terra,Human,-253.97422042850343
+human-6000079,es,Google Translate,Human,-193.2087524846936
+human-6000079,es,Claude Haiku 5.5,Human,-209.8636297776706
+human-6000079,es,GPT-6.1 Terra,Human,-194.59770952307582
+human-6000080,es,Google Translate,Human,-119.97906592544234
+human-6000080,es,Claude Haiku 5.5,Human,-149.5340519234522
+human-6000080,es,GPT-6.1 Terra,Human,-132.7985691005056
+human-6000081,es,Google Translate,Human,-200.6538399297811
+human-6000081,es,Claude Haiku 5.5,Human,-202.47444223417267
+human-6000081,es,GPT-6.1 Terra,Human,-145.8650282561349
+human-6000082,es,Google Translate,Human,-67.83816503863447
+human-6000082,es,Claude Haiku 5.5,Human,-92.15910619003824
+human-6000082,es,GPT-6.1 Terra,Human,-117.70734198328311
+human-6000083,es,Google Translate,Human,-213.95419053678165
+human-6000083,es,Claude Haiku 5.5,Human,-185.08393135474955
+human-6000083,es,GPT-6.1 Terra,Human,-162.50844178438294
+human-6000084,es,Google Translate,Human,-245.16510471629556
+human-6000084,es,Claude Haiku 5.5,Human,-308.3887053187439
+human-6000084,es,GPT-6.1 Terra,Human,-250.45418838717723
+human-6000085,es,Google Translate,Human,-75.53902761096376
+human-6000085,es,Claude Haiku 5.5,Human,-170.1833782891668
+human-6000085,es,GPT-6.1 Terra,Human,-57.73619714981039
+human-6000086,es,Google Translate,Human,-121.36004548892782
+human-6000086,es,Claude Haiku 5.5,Human,-110.19108154518293
+human-6000086,es,GPT-6.1 Terra,Human,-97.29059206653321
+human-6000087,es,Google Translate,Human,-178.3155644211772
+human-6000087,es,Claude Haiku 5.5,Human,-204.2889360185945
+human-6000087,es,GPT-6.1 Terra,Human,-135.57752885753504
+human-6000088,es,Google Translate,Human,-90.21535216116291
+human-6000088,es,Claude Haiku 5.5,Human,-120.05926432047792
+human-6000088,es,GPT-6.1 Terra,Human,-140.04855984552395
+human-6000089,es,Google Translate,Human,-270.7280606204401
+human-6000089,es,Claude Haiku 5.5,Human,-314.4583164710997
+human-6000089,es,GPT-6.1 Terra,Human,-296.9928348365509
+human-6000090,es,Google Translate,Human,-225.13067303819312
+human-6000090,es,Claude Haiku 5.5,Human,-212.871734552739
+human-6000090,es,GPT-6.1 Terra,Human,-205.0026502785914
+human-6000091,es,Google Translate,Human,-198.07765037062762
+human-6000091,es,Claude Haiku 5.5,Human,-242.23808582821016
+human-6000091,es,GPT-6.1 Terra,Human,-188.80025739727353
+human-6000092,es,Google Translate,Mixed,-80.69536807785609
+human-6000092,es,Claude Haiku 5.5,Human,-159.39408519176547
+human-6000092,es,GPT-6.1 Terra,Mixed,-38.93313136696725
+human-6000093,es,Google Translate,Human,-200.47024923528008
+human-6000093,es,Claude Haiku 5.5,Human,-233.8224064763604
+human-6000093,es,GPT-6.1 Terra,Human,-205.37773253875557
+human-6000094,es,Google Translate,Human,-228.9530229859974
+human-6000094,es,Claude Haiku 5.5,Human,-252.74992999228905
+human-6000094,es,GPT-6.1 Terra,Human,-245.1018755542873
+human-6000095,es,Google Translate,Human,-110.4363190186136
+human-6000095,es,Claude Haiku 5.5,Human,-107.66509850067268
+human-6000095,es,GPT-6.1 Terra,Human,-82.24305723370009
+human-6000096,es,Google Translate,Human,-271.0327684593945
+human-6000096,es,Claude Haiku 5.5,Human,-255.18946867593615
+human-6000096,es,GPT-6.1 Terra,Human,-203.34339349141646
+human-6000097,es,Google Translate,Human,-91.8929872558849
+human-6000097,es,Claude Haiku 5.5,Human,-95.35105485955413
+human-6000097,es,GPT-6.1 Terra,Human,-109.8021435739219
+human-6000098,es,Google Translate,Human,-176.38894586743763
+human-6000098,es,Claude Haiku 5.5,Human,-234.96732202707923
+human-6000098,es,GPT-6.1 Terra,Human,-180.79532919597278
+human-6000099,es,Google Translate,Human,-77.36075561713642
+human-6000099,es,Claude Haiku 5.5,Human,-117.01322288186631
+human-6000099,es,GPT-6.1 Terra,Human,-81.78142151056825
+human-6000100,es,Google Translate,Human,-190.59491457164881
+human-6000100,es,Claude Haiku 5.5,Human,-191.96216162839815
+human-6000100,es,GPT-6.1 Terra,Human,-153.84574029976363
+human-9000001,de,Google Translate,Human,-120.52022824922922
+human-9000001,de,Claude Haiku 5.5,Human,-149.300509393788
+human-9000001,de,GPT-6.1 Terra,Human,-178.80753026367165
+human-9000002,de,Google Translate,Mixed,-179.29129505677832
+human-9000002,de,Claude Haiku 5.5,Human,-184.0146008407428
+human-9000002,de,GPT-6.1 Terra,Mixed,-125.93653662376808
+human-9000003,de,Google Translate,Human,-241.62344399721127
+human-9000003,de,Claude Haiku 5.5,Human,-264.4360585032707
+human-9000003,de,GPT-6.1 Terra,Human,-301.87817115411224
+human-9000004,de,Google Translate,Human,-236.89431430033673
+human-9000004,de,Claude Haiku 5.5,Human,-308.94240730469386
+human-9000004,de,GPT-6.1 Terra,Mixed,-223.60881422760698
+human-9000005,de,Google Translate,Human,-243.54926775960985
+human-9000005,de,Claude Haiku 5.5,Human,-302.44760172354285
+human-9000005,de,GPT-6.1 Terra,Human,-295.49122476716593
+human-9000006,de,Google Translate,Human,-287.7008002747266
+human-9000006,de,Claude Haiku 5.5,Human,-347.7182354261528
+human-9000006,de,GPT-6.1 Terra,Human,-294.24266299228833
+human-9000007,de,Google Translate,Human,-180.2432819482704
+human-9000007,de,Claude Haiku 5.5,Human,-194.88979111310067
+human-9000007,de,GPT-6.1 Terra,Human,-169.29084263599793
+human-9000008,de,Google Translate,Human,-311.95854455269335
+human-9000008,de,Claude Haiku 5.5,Human,-421.74288008858866
+human-9000008,de,GPT-6.1 Terra,Human,-287.8122521988003
+human-9000009,de,Google Translate,Human,-245.03270355392772
+human-9000009,de,Claude Haiku 5.5,Human,-250.4126541356513
+human-9000009,de,GPT-6.1 Terra,Human,-275.31354933525324
+human-9000010,de,Google Translate,Human,-276.5577189713762
+human-9000010,de,Claude Haiku 5.5,Human,-314.2916546711612
+human-9000010,de,GPT-6.1 Terra,Human,-284.1507874267286
+human-9000011,de,Google Translate,Human,-107.54568555621465
+human-9000011,de,Claude Haiku 5.5,Human,-181.30404208683254
+human-9000011,de,GPT-6.1 Terra,Human,-115.02674572301851
+human-9000012,de,Google Translate,Human,-239.55629659210882
+human-9000012,de,Claude Haiku 5.5,Human,-281.17392462708096
+human-9000012,de,GPT-6.1 Terra,Human,-232.33626716028988
+human-9000013,de,Google Translate,Mixed,-190.99879197284633
+human-9000013,de,Claude Haiku 5.5,Human,-243.3066938984245
+human-9000013,de,GPT-6.1 Terra,Human,-193.04958797258791
+human-9000014,de,Google Translate,Human,-68.28138220708743
+human-9000014,de,Claude Haiku 5.5,Human,-144.94419745957524
+human-9000014,de,GPT-6.1 Terra,Human,-115.77671932376022
+human-9000015,de,Google Translate,Human,-217.46166509513802
+human-9000015,de,Claude Haiku 5.5,Human,-218.79682116713616
+human-9000015,de,GPT-6.1 Terra,Human,-212.65647028994323
+human-9000016,de,Google Translate,Human,-141.06563416904987
+human-9000016,de,Claude Haiku 5.5,Human,-181.9997721247699
+human-9000016,de,GPT-6.1 Terra,Human,-204.04137072019756
+human-9000017,de,Google Translate,Human,-94.54101068827978
+human-9000017,de,Claude Haiku 5.5,Human,-128.91897781533177
+human-9000017,de,GPT-6.1 Terra,Human,-106.55301846015027
+human-9000018,de,Google Translate,Human,-40.632026249151494
+human-9000018,de,Claude Haiku 5.5,Human,-12.620364808710043
+human-9000018,de,GPT-6.1 Terra,Human,-37.34512299068661
+human-9000019,de,Google Translate,Human,-228.01489620095342
+human-9000019,de,Claude Haiku 5.5,Human,-209.46439847006457
+human-9000019,de,GPT-6.1 Terra,Human,-237.92677173390348
+human-9000020,de,Google Translate,AI,-263.4418494849139
+human-9000020,de,Claude Haiku 5.5,AI,-273.6865160146659
+human-9000020,de,GPT-6.1 Terra,Human,-323.8869956629368
+human-9000021,de,Google Translate,Human,-284.6127487248369
+human-9000021,de,Claude Haiku 5.5,Human,-355.6500708961613
+human-9000021,de,GPT-6.1 Terra,Human,-365.45331020094943
+human-9000022,de,Google Translate,Human,-179.36571442316819
+human-9000022,de,Claude Haiku 5.5,Human,-183.28728305061915
+human-9000022,de,GPT-6.1 Terra,Human,-212.1593084565262
+human-9000023,de,Google Translate,Human,-118.67761498984646
+human-9000023,de,Claude Haiku 5.5,Human,-137.42302431090576
+human-9000023,de,GPT-6.1 Terra,Human,-109.23872726466843
+human-9000024,de,Google Translate,Human,-253.48429518880778
+human-9000024,de,Claude Haiku 5.5,Human,-247.40093118325098
+human-9000024,de,GPT-6.1 Terra,Human,-164.84993882523244
+human-9000025,de,Google Translate,Human,-211.1640745914884
+human-9000025,de,Claude Haiku 5.5,Human,-203.93850446269244
+human-9000025,de,GPT-6.1 Terra,Human,-166.967002397715
+human-9000026,de,Google Translate,Mixed,-93.59377523813744
+human-9000026,de,Claude Haiku 5.5,Human,-113.80064990862806
+human-9000026,de,GPT-6.1 Terra,Mixed,-95.2031770290446
+human-9000027,de,Google Translate,Human,-179.5737635230259
+human-9000027,de,Claude Haiku 5.5,Human,-231.50243577837693
+human-9000027,de,GPT-6.1 Terra,Human,-199.0556579141762
+human-9000028,de,Google Translate,Human,-175.77192464083527
+human-9000028,de,Claude Haiku 5.5,Human,-150.36517681092928
+human-9000028,de,GPT-6.1 Terra,Human,-142.80630743186012
+human-9000029,de,Google Translate,Human,-53.166783184980325
+human-9000029,de,Claude Haiku 5.5,Human,-119.14823253033548
+human-9000029,de,GPT-6.1 Terra,Human,-51.637755980964926
+human-9000030,de,Google Translate,Mixed,-58.72827805150965
+human-9000030,de,Claude Haiku 5.5,Human,-101.60568275092481
+human-9000030,de,GPT-6.1 Terra,Human,-84.00402543572731
+human-9000031,de,Google Translate,Human,-186.44568350608353
+human-9000031,de,Claude Haiku 5.5,Human,-188.3946735196713
+human-9000031,de,GPT-6.1 Terra,Human,-167.02693543331134
+human-9000032,de,Google Translate,Human,-111.42901246965951
+human-9000032,de,Claude Haiku 5.5,Human,-140.98222499500827
+human-9000032,de,GPT-6.1 Terra,Human,-128.24846752440868
+human-9000033,de,Google Translate,Human,-221.30229775215196
+human-9000033,de,Claude Haiku 5.5,Human,-289.4549536334609
+human-9000033,de,GPT-6.1 Terra,Human,-270.224616656645
+human-9000034,de,Google Translate,Human,-222.15982930685306
+human-9000034,de,Claude Haiku 5.5,Human,-298.3962507756402
+human-9000034,de,GPT-6.1 Terra,Human,-278.6532571039367
+human-9000035,de,Google Translate,Human,-226.17907779464161
+human-9000035,de,Claude Haiku 5.5,Human,-358.04052731646846
+human-9000035,de,GPT-6.1 Terra,Human,-193.75303079955472
+human-9000036,de,Google Translate,Human,-244.04881251697998
+human-9000036,de,Claude Haiku 5.5,Human,-264.4990037749449
+human-9000036,de,GPT-6.1 Terra,Human,-257.0930571847043
+human-9000037,de,Google Translate,Human,-333.7743511991127
+human-9000037,de,Claude Haiku 5.5,Human,-343.90698246912126
+human-9000037,de,GPT-6.1 Terra,Human,-307.3447925396293
+human-9000038,de,Google Translate,Human,-181.5675862166617
+human-9000038,de,Claude Haiku 5.5,Human,-226.58730241651696
+human-9000038,de,GPT-6.1 Terra,Human,-157.36928232564486
+human-9000039,de,Google Translate,Human,-188.69237390051842
+human-9000039,de,Claude Haiku 5.5,Human,-173.8174147062591
+human-9000039,de,GPT-6.1 Terra,Human,-101.35469463063578
+human-9000040,de,Google Translate,Human,-246.88696517699083
+human-9000040,de,Claude Haiku 5.5,Human,-261.6315942910971
+human-9000040,de,GPT-6.1 Terra,Mixed,-179.91411929236222
+human-9000041,de,Google Translate,Human,-303.12840931436745
+human-9000041,de,Claude Haiku 5.5,Human,-312.7351600964621
+human-9000041,de,GPT-6.1 Terra,Human,-272.16695017170485
+human-9000042,de,Google Translate,Human,-212.93925251375327
+human-9000042,de,Claude Haiku 5.5,Human,-225.14279275888586
+human-9000042,de,GPT-6.1 Terra,Human,-213.00864382723466
+human-9000043,de,Google Translate,Human,-294.81060457435063
+human-9000043,de,Claude Haiku 5.5,Human,-297.39233783849176
+human-9000043,de,GPT-6.1 Terra,Human,-211.09274036868152
+human-9000044,de,Google Translate,Human,-188.57495187193337
+human-9000044,de,Claude Haiku 5.5,Human,-208.98306767560922
+human-9000044,de,GPT-6.1 Terra,Human,-175.5270087049462
+human-9000045,de,Google Translate,Human,-288.0930283278736
+human-9000045,de,Claude Haiku 5.5,Human,-323.2929200880428
+human-9000045,de,GPT-6.1 Terra,Mixed,-296.6370113477351
+human-9000046,de,Google Translate,Mixed,-123.55741241664205
+human-9000046,de,Claude Haiku 5.5,Human,-144.10890338484455
+human-9000046,de,GPT-6.1 Terra,Mixed,-123.77107908475608
+human-9000047,de,Google Translate,Human,-150.7152789129033
+human-9000047,de,Claude Haiku 5.5,Human,-262.3295034475498
+human-9000047,de,GPT-6.1 Terra,Human,-190.2714500504319
+human-9000048,de,Google Translate,Human,-153.38924406053403
+human-9000048,de,Claude Haiku 5.5,Human,-220.8174951354531
+human-9000048,de,GPT-6.1 Terra,Human,-139.03844740782057
+human-9000049,de,Google Translate,Human,-116.32219362271773
+human-9000049,de,Claude Haiku 5.5,Human,-117.49813211208907
+human-9000049,de,GPT-6.1 Terra,Human,-189.26016097531271
+human-9000050,de,Google Translate,Human,-159.94158921753038
+human-9000050,de,Claude Haiku 5.5,Human,-168.37922648627568
+human-9000050,de,GPT-6.1 Terra,Human,-212.92006029944974
+human-9000051,de,Google Translate,Human,-305.97172704098125
+human-9000051,de,Claude Haiku 5.5,Human,-373.9017031776443
+human-9000051,de,GPT-6.1 Terra,Human,-270.83311864564513
+human-9000052,de,Google Translate,Human,-256.1227418278462
+human-9000052,de,Claude Haiku 5.5,Human,-251.54409346709343
+human-9000052,de,GPT-6.1 Terra,Human,-265.9748895866611
+human-9000053,de,Google Translate,Human,-199.50832576539898
+human-9000053,de,Claude Haiku 5.5,Human,-242.04856606134933
+human-9000053,de,GPT-6.1 Terra,Human,-223.17134698098084
+human-9000054,de,Google Translate,AI,-151.7791071624147
+human-9000054,de,Claude Haiku 5.5,Human,-193.81630166328935
+human-9000054,de,GPT-6.1 Terra,Human,-170.06797040024958
+human-9000055,de,Google Translate,Human,-126.84035355418291
+human-9000055,de,Claude Haiku 5.5,Human,-90.42727808089927
+human-9000055,de,GPT-6.1 Terra,Human,-102.7483144878675
+human-9000056,de,Google Translate,Human,-88.02814270105084
+human-9000056,de,Claude Haiku 5.5,Human,-107.02882603040369
+human-9000056,de,GPT-6.1 Terra,Human,-42.60761026409571
+human-9000057,de,Google Translate,Human,-259.6616460929867
+human-9000057,de,Claude Haiku 5.5,Human,-331.00971471603555
+human-9000057,de,GPT-6.1 Terra,Human,-275.14309209026607
+human-9000058,de,Google Translate,Human,26.752399315432246
+human-9000058,de,Claude Haiku 5.5,Human,-25.470679254156092
+human-9000058,de,GPT-6.1 Terra,Human,12.990903598621887
+human-9000059,de,Google Translate,Human,-173.6274132036446
+human-9000059,de,Claude Haiku 5.5,Human,-160.1406726823339
+human-9000059,de,GPT-6.1 Terra,Human,-94.51259334817786
+human-9000060,de,Google Translate,Human,-45.12512083159315
+human-9000060,de,Claude Haiku 5.5,Human,-71.46937367105382
+human-9000060,de,GPT-6.1 Terra,Human,-58.104752380693526
+human-9000061,de,Google Translate,Human,-136.47633448911773
+human-9000061,de,Claude Haiku 5.5,Human,-163.66541364558014
+human-9000061,de,GPT-6.1 Terra,Human,-110.79496891301531
+human-9000062,de,Google Translate,Human,-61.62379733703037
+human-9000062,de,Claude Haiku 5.5,Human,-52.18124063365238
+human-9000062,de,GPT-6.1 Terra,Human,-58.154737160326945
+human-9000063,de,Google Translate,Human,-275.2757781237818
+human-9000063,de,Claude Haiku 5.5,Human,-215.8730457820078
+human-9000063,de,GPT-6.1 Terra,Human,-185.60565698112626
+human-9000064,de,Google Translate,Human,-315.2156639100738
+human-9000064,de,Claude Haiku 5.5,Human,-347.08812484740906
+human-9000064,de,GPT-6.1 Terra,Human,-348.5492586872688
+human-9000065,de,Google Translate,Human,-111.54827595352744
+human-9000065,de,Claude Haiku 5.5,Human,-146.60197842029245
+human-9000065,de,GPT-6.1 Terra,Human,-197.0364554927245
+human-9000066,de,Google Translate,Human,-242.2035222735811
+human-9000066,de,Claude Haiku 5.5,Human,-259.4351240051828
+human-9000066,de,GPT-6.1 Terra,Human,-185.05414631766513
+human-9000067,de,Google Translate,Human,-265.4460777408868
+human-9000067,de,Claude Haiku 5.5,Human,-288.7511130270542
+human-9000067,de,GPT-6.1 Terra,Human,-244.8961727603492
+human-9000068,de,Google Translate,Human,-127.19660112567527
+human-9000068,de,Claude Haiku 5.5,Human,-157.6756365994651
+human-9000068,de,GPT-6.1 Terra,Human,-117.04490369820635
+human-9000069,de,Google Translate,Mixed,-392.56662439528475
+human-9000069,de,Claude Haiku 5.5,Human,-405.6219190820999
+human-9000069,de,GPT-6.1 Terra,Human,-316.81944889228237
+human-9000070,de,Google Translate,AI,-322.50171871553573
+human-9000070,de,Claude Haiku 5.5,Human,-347.1210695955402
+human-9000070,de,GPT-6.1 Terra,Human,-266.2281389251327
+human-9000071,de,Google Translate,Human,-326.1600384096638
+human-9000071,de,Claude Haiku 5.5,Human,-306.10244687838804
+human-9000071,de,GPT-6.1 Terra,Human,-327.8467706137603
+human-9000072,de,Google Translate,Human,-348.4151341910753
+human-9000072,de,Claude Haiku 5.5,Human,-318.47621079563027
+human-9000072,de,GPT-6.1 Terra,Human,-372.05275847155673
+human-9000073,de,Google Translate,Human,-214.83255383150237
+human-9000073,de,Claude Haiku 5.5,Human,-254.7189647564217
+human-9000073,de,GPT-6.1 Terra,Human,-170.37943708369409
+human-9000074,de,Google Translate,Human,-188.459898605405
+human-9000074,de,Claude Haiku 5.5,Human,-140.01868532475729
+human-9000074,de,GPT-6.1 Terra,Human,-192.03348568265432
+human-9000075,de,Google Translate,Human,-206.6145639883312
+human-9000075,de,Claude Haiku 5.5,Human,-238.79273526521058
+human-9000075,de,GPT-6.1 Terra,Human,-178.66387664580373
+human-9000076,de,Google Translate,Human,-235.36623661786166
+human-9000076,de,Claude Haiku 5.5,Human,-283.4435003753418
+human-9000076,de,GPT-6.1 Terra,Human,-301.10646024337456
+human-9000077,de,Google Translate,Human,-157.39252872943763
+human-9000077,de,Claude Haiku 5.5,Human,-96.30143645973055
+human-9000077,de,GPT-6.1 Terra,Human,-97.33406372887862
+human-9000078,de,Google Translate,Human,-274.06691110404626
+human-9000078,de,Claude Haiku 5.5,Human,-286.34497885621414
+human-9000078,de,GPT-6.1 Terra,Human,-235.94010160717175
+human-9000079,de,Google Translate,Human,-347.99174740734213
+human-9000079,de,Claude Haiku 5.5,Human,-376.3018950638045
+human-9000079,de,GPT-6.1 Terra,Human,-340.81927814183416
+human-9000080,de,Google Translate,Human,-169.78942125529858
+human-9000080,de,Claude Haiku 5.5,Human,-192.74526418814523
+human-9000080,de,GPT-6.1 Terra,Human,-166.86158719087987
+human-9000081,de,Google Translate,Human,-329.29464357058475
+human-9000081,de,Claude Haiku 5.5,Human,-360.7090787740205
+human-9000081,de,GPT-6.1 Terra,Human,-284.67574260867104
+human-9000082,de,Google Translate,Human,-191.31597587606294
+human-9000082,de,Claude Haiku 5.5,Human,-182.74675962815178
+human-9000082,de,GPT-6.1 Terra,Mixed,-188.88090254779218
+human-9000083,de,Google Translate,Human,-148.56653233028996
+human-9000083,de,Claude Haiku 5.5,Human,-203.4551707567923
+human-9000083,de,GPT-6.1 Terra,Human,-181.26284253772604
+human-9000084,de,Google Translate,Human,-245.42089368417663
+human-9000084,de,Claude Haiku 5.5,Human,-217.06241216113813
+human-9000084,de,GPT-6.1 Terra,Human,-269.2770406533616
+human-9000085,de,Google Translate,Human,-59.046986826365305
+human-9000085,de,Claude Haiku 5.5,Human,-29.739150754222333
+human-9000085,de,GPT-6.1 Terra,Human,-19.398610641764897
+human-9000086,de,Google Translate,Human,-246.8283444376189
+human-9000086,de,Claude Haiku 5.5,Human,-253.48155023117562
+human-9000086,de,GPT-6.1 Terra,Human,-226.47784378195394
+human-9000087,de,Google Translate,Human,-115.83562653824956
+human-9000087,de,Claude Haiku 5.5,Human,-169.27765339230422
+human-9000087,de,GPT-6.1 Terra,Human,-98.3748208126556
+human-9000088,de,Google Translate,Human,-173.09897149804698
+human-9000088,de,Claude Haiku 5.5,Human,-209.92675415006374
+human-9000088,de,GPT-6.1 Terra,Human,-144.9098868611126
+human-9000089,de,Google Translate,Human,-98.42429437054717
+human-9000089,de,Claude Haiku 5.5,Human,-153.3545238913346
+human-9000089,de,GPT-6.1 Terra,Human,-82.91886576269427
+human-9000090,de,Google Translate,Mixed,-410.2409487274162
+human-9000090,de,Claude Haiku 5.5,Human,-379.7472965642213
+human-9000090,de,GPT-6.1 Terra,Human,-328.65402687733643
+human-9000091,de,Google Translate,Human,-189.3487816058548
+human-9000091,de,Claude Haiku 5.5,Human,-261.96207772691196
+human-9000091,de,GPT-6.1 Terra,Human,-140.00530795575685
+human-9000092,de,Google Translate,Mixed,-148.32956387416175
+human-9000092,de,Claude Haiku 5.5,Human,-182.75347849517308
+human-9000092,de,GPT-6.1 Terra,Human,-108.82128254978744
+human-9000093,de,Google Translate,Human,-306.10908927164644
+human-9000093,de,Claude Haiku 5.5,Human,-350.31764302069416
+human-9000093,de,GPT-6.1 Terra,Human,-277.92827276131305
+human-9000094,de,Google Translate,Human,-212.81145159513204
+human-9000094,de,Claude Haiku 5.5,Human,-243.55295345218605
+human-9000094,de,GPT-6.1 Terra,Human,-266.55629665752315
+human-9000095,de,Google Translate,Human,-281.413975029102
+human-9000095,de,Claude Haiku 5.5,Human,-290.52162896212707
+human-9000095,de,GPT-6.1 Terra,Human,-288.5055420781584
+human-9000096,de,Google Translate,Human,-126.48479315893633
+human-9000096,de,Claude Haiku 5.5,Human,-205.99814541456067
+human-9000096,de,GPT-6.1 Terra,Mixed,-83.85175839561136
+human-9000097,de,Google Translate,Human,-328.07576112528716
+human-9000097,de,Claude Haiku 5.5,Human,-319.9872973576124
+human-9000097,de,GPT-6.1 Terra,Human,-320.66835371787977
+human-9000098,de,Google Translate,Human,-167.79627858431652
+human-9000098,de,Claude Haiku 5.5,Human,-140.46305638632356
+human-9000098,de,GPT-6.1 Terra,Human,-151.4840579298104
+human-9000099,de,Google Translate,Human,-367.2753136059922
+human-9000099,de,Claude Haiku 5.5,Human,-405.585707398962
+human-9000099,de,GPT-6.1 Terra,Human,-366.10741413335523
+human-9000100,de,Google Translate,Human,-292.25642774768517
+human-9000100,de,Claude Haiku 5.5,Human,-331.40423830729804
+human-9000100,de,GPT-6.1 Terra,Mixed,-337.457751237894
+human-3000001,ru,Google Translate,Mixed,-192.30655867778196
+human-3000001,ru,Claude Haiku 5.5,Human,-298.0420910916171
+human-3000001,ru,GPT-6.1 Terra,Mixed,-186.72668434305103
+human-3000002,ru,Google Translate,Human,-222.46143897743144
+human-3000002,ru,Claude Haiku 5.5,Human,-346.61910169970434
+human-3000002,ru,GPT-6.1 Terra,Human,-282.43317170911286
+human-3000003,ru,Google Translate,Mixed,-246.41393223553422
+human-3000003,ru,Claude Haiku 5.5,Human,-426.32255853034854
+human-3000003,ru,GPT-6.1 Terra,Mixed,-369.0325953990709
+human-3000004,ru,Google Translate,Human,-361.0662432833609
+human-3000004,ru,Claude Haiku 5.5,Human,-464.4202984665176
+human-3000004,ru,GPT-6.1 Terra,Mixed,-319.2557935317347
+human-3000005,ru,Google Translate,Human,-203.30232839222302
+human-3000005,ru,Claude Haiku 5.5,Human,-261.6890935732478
+human-3000005,ru,GPT-6.1 Terra,Mixed,-175.2362859075759
+human-3000006,ru,Google Translate,Human,-218.80961217006035
+human-3000006,ru,Claude Haiku 5.5,Human,-311.81776087482376
+human-3000006,ru,GPT-6.1 Terra,Human,-274.9813424925778
+human-3000007,ru,Google Translate,Human,-8.662638545180949
+human-3000007,ru,Claude Haiku 5.5,Human,-127.44879929646174
+human-3000007,ru,GPT-6.1 Terra,Human,-86.44921794620615
+human-3000008,ru,Google Translate,Human,-79.36334298711023
+human-3000008,ru,Claude Haiku 5.5,Human,-126.52889080483197
+human-3000008,ru,GPT-6.1 Terra,Human,5.301772553120953
+human-3000009,ru,Google Translate,Human,-176.62826153614344
+human-3000009,ru,Claude Haiku 5.5,Human,-218.3556882480678
+human-3000009,ru,GPT-6.1 Terra,Mixed,-218.08806291484336
+human-3000011,ru,Google Translate,Human,-311.549805476135
+human-3000011,ru,Claude Haiku 5.5,Human,-351.3904132979334
+human-3000011,ru,GPT-6.1 Terra,Human,-267.18522508281285
+human-3000012,ru,Google Translate,Human,-213.2105103125384
+human-3000012,ru,Claude Haiku 5.5,Human,-231.34623854771158
+human-3000012,ru,GPT-6.1 Terra,Human,-216.9786262545674
+human-3000013,ru,Google Translate,Mixed,-150.22803207750266
+human-3000013,ru,Claude Haiku 5.5,Human,-305.12970223173033
+human-3000013,ru,GPT-6.1 Terra,Human,-257.9125432860454
+human-3000014,ru,Google Translate,Mixed,-128.33202737541038
+human-3000014,ru,Claude Haiku 5.5,Human,-254.9986799460972
+human-3000014,ru,GPT-6.1 Terra,Mixed,-112.0441753626697
+human-3000016,ru,Google Translate,Human,-176.77898568572851
+human-3000016,ru,Claude Haiku 5.5,Human,-253.5646766701402
+human-3000016,ru,GPT-6.1 Terra,Human,-180.2589231399744
+human-3000017,ru,Google Translate,Mixed,-181.52557922257301
+human-3000017,ru,Claude Haiku 5.5,Human,-264.3640781226412
+human-3000017,ru,GPT-6.1 Terra,Human,-155.2487106165406
+human-3000018,ru,Google Translate,Human,-151.09274036868152
+human-3000018,ru,Claude Haiku 5.5,Human,-85.97047524641638
+human-3000018,ru,GPT-6.1 Terra,Human,-64.62992919998798
+human-3000019,ru,Google Translate,Mixed,-369.09790131501893
+human-3000019,ru,Claude Haiku 5.5,Human,-468.1292242663923
+human-3000019,ru,GPT-6.1 Terra,Mixed,-338.5052368988251
+human-3000020,ru,Google Translate,Human,-211.34906611281212
+human-3000020,ru,Claude Haiku 5.5,Human,-357.8481914719587
+human-3000020,ru,GPT-6.1 Terra,Mixed,-207.79110110561282
+human-3000021,ru,Google Translate,Human,-299.0405338972373
+human-3000021,ru,Claude Haiku 5.5,Human,-341.57073707149686
+human-3000021,ru,GPT-6.1 Terra,Human,-282.54751249935265
+human-3000022,ru,Google Translate,Mixed,-182.50082324762468
+human-3000022,ru,Claude Haiku 5.5,Human,-188.30416231694556
+human-3000022,ru,GPT-6.1 Terra,Human,-178.68847331395853
+human-3000023,ru,Google Translate,Human,-181.88229950178012
+human-3000023,ru,Claude Haiku 5.5,Human,-206.72167959404666
+human-3000023,ru,GPT-6.1 Terra,Mixed,-166.53160196618296
+human-3000024,ru,Google Translate,Human,-200.09038904374955
+human-3000024,ru,Claude Haiku 5.5,Human,-193.93389320983437
+human-3000024,ru,GPT-6.1 Terra,Human,-237.05031084238098
+human-3000025,ru,Google Translate,Human,80.79915152321037
+human-3000025,ru,Claude Haiku 5.5,Human,-8.475933278190219
+human-3000025,ru,GPT-6.1 Terra,Mixed,2.1926300219520245
+human-3000026,ru,Google Translate,Human,-227.80919103862053
+human-3000026,ru,Claude Haiku 5.5,Human,-182.6831209213262
+human-3000026,ru,GPT-6.1 Terra,Human,-125.51610395087735
+human-3000027,ru,Google Translate,Human,-238.34978464700234
+human-3000027,ru,Claude Haiku 5.5,Human,-267.4059766819178
+human-3000027,ru,GPT-6.1 Terra,Mixed,-215.9129977213163
+human-3000028,ru,Google Translate,Human,-281.3337016180461
+human-3000028,ru,Claude Haiku 5.5,Human,-408.1970274999228
+human-3000028,ru,GPT-6.1 Terra,Mixed,-322.15170893708404
+human-3000029,ru,Google Translate,Human,-199.09453202900974
+human-3000029,ru,Claude Haiku 5.5,Human,-285.73544103721804
+human-3000029,ru,GPT-6.1 Terra,Human,-269.48777085673527
+human-3000030,ru,Google Translate,Human,-142.3301001774699
+human-3000030,ru,Claude Haiku 5.5,Human,-291.0117136679365
+human-3000030,ru,GPT-6.1 Terra,Mixed,-190.61938163445322
+human-3000031,ru,Google Translate,Human,-383.3372338611919
+human-3000031,ru,Claude Haiku 5.5,Human,-363.80326360552056
+human-3000031,ru,GPT-6.1 Terra,Human,-290.28044694695683
+human-3000032,ru,Google Translate,Human,-261.01774490662353
+human-3000032,ru,Claude Haiku 5.5,Human,-379.71512139025606
+human-3000032,ru,GPT-6.1 Terra,Mixed,-106.80127130977058
+human-3000033,ru,Google Translate,Human,-319.88051750752254
+human-3000033,ru,Claude Haiku 5.5,Human,-386.1340847320598
+human-3000033,ru,GPT-6.1 Terra,Human,-346.99818151993304
+human-3000034,ru,Google Translate,Human,-168.82197992718937
+human-3000034,ru,Claude Haiku 5.5,Human,-301.5407074973209
+human-3000034,ru,GPT-6.1 Terra,Mixed,-69.69327271921388
+human-3000035,ru,Google Translate,Human,-133.29377309603004
+human-3000035,ru,Claude Haiku 5.5,Human,-311.89700523400097
+human-3000035,ru,GPT-6.1 Terra,Human,-197.5801927097924
+human-3000036,ru,Google Translate,Human,-5.232300835716566
+human-3000036,ru,Claude Haiku 5.5,Human,-181.12004039598156
+human-3000036,ru,GPT-6.1 Terra,Human,-16.416483083728586
+human-3000038,ru,Google Translate,Human,-374.9379433147248
+human-3000038,ru,Claude Haiku 5.5,Human,-411.7490641500053
+human-3000038,ru,GPT-6.1 Terra,Human,-400.4085779453887
+human-3000039,ru,Google Translate,Human,-247.731437384737
+human-3000039,ru,Claude Haiku 5.5,Human,-324.2583197411574
+human-3000039,ru,GPT-6.1 Terra,Mixed,-291.26396945867157
+human-3000040,ru,Google Translate,Human,-148.98589102045287
+human-3000040,ru,Claude Haiku 5.5,Human,-183.63857249112655
+human-3000040,ru,GPT-6.1 Terra,Human,-150.5801588216172
+human-3000041,ru,Google Translate,Human,-303.7229134292528
+human-3000041,ru,Claude Haiku 5.5,Human,-339.6897159525974
+human-3000041,ru,GPT-6.1 Terra,Human,-266.5375072472052
+human-3000042,ru,Google Translate,Human,-341.75458872375816
+human-3000042,ru,Claude Haiku 5.5,Human,-475.32600986510886
+human-3000042,ru,GPT-6.1 Terra,Human,-484.876736553293
+human-3000043,ru,Google Translate,Human,-119.0307130959046
+human-3000043,ru,Claude Haiku 5.5,Human,-262.99323050952165
+human-3000043,ru,GPT-6.1 Terra,Human,-178.88628229868334
+human-3000044,ru,Google Translate,Human,-229.91413519007637
+human-3000044,ru,Claude Haiku 5.5,Human,-174.12106369843266
+human-3000044,ru,GPT-6.1 Terra,Mixed,-140.26781111089986
+human-3000045,ru,Google Translate,Human,-265.9240123185976
+human-3000045,ru,Claude Haiku 5.5,Human,-263.5724331762432
+human-3000045,ru,GPT-6.1 Terra,Mixed,-293.82490862716554
+human-3000046,ru,Google Translate,Human,-426.5373716027864
+human-3000046,ru,Claude Haiku 5.5,Human,-468.97006975286024
+human-3000046,ru,GPT-6.1 Terra,Mixed,-361.38210807740404
+human-3000047,ru,Google Translate,Human,-195.7227187633658
+human-3000047,ru,Claude Haiku 5.5,Human,-305.6970974348335
+human-3000047,ru,GPT-6.1 Terra,Human,-224.63488812135557
+human-3000048,ru,Google Translate,Human,-340.78824161717483
+human-3000048,ru,Claude Haiku 5.5,Human,-359.3649562465313
+human-3000048,ru,GPT-6.1 Terra,Mixed,-282.64748086108665
+human-3000049,ru,Google Translate,Human,-153.63340937993877
+human-3000049,ru,Claude Haiku 5.5,Human,-234.38044948990898
+human-3000049,ru,GPT-6.1 Terra,Human,-199.12735607771583
+human-3000050,ru,Google Translate,Human,-135.62143348228028
+human-3000050,ru,Claude Haiku 5.5,Human,-320.56482612324555
+human-3000050,ru,GPT-6.1 Terra,Mixed,-223.5856737749134
+human-3000051,ru,Google Translate,Human,-183.42372237708287
+human-3000051,ru,Claude Haiku 5.5,Human,-245.6990065538951
+human-3000051,ru,GPT-6.1 Terra,Mixed,-211.7993293105646
+human-3000052,ru,Google Translate,Human,-73.87214947395177
+human-3000052,ru,Claude Haiku 5.5,Human,-156.7309398687736
+human-3000052,ru,GPT-6.1 Terra,Human,-89.28961275910228
+human-3000053,ru,Google Translate,Mixed,-210.4397215214703
+human-3000053,ru,Claude Haiku 5.5,Human,-295.286954857276
+human-3000053,ru,GPT-6.1 Terra,Human,-229.42423794546207
+human-3000054,ru,Google Translate,Human,-254.0405635951403
+human-3000054,ru,Claude Haiku 5.5,Human,-280.9656479336086
+human-3000054,ru,GPT-6.1 Terra,Human,-231.04768473327462
+human-3000055,ru,Google Translate,Human,-184.19272449228768
+human-3000055,ru,Claude Haiku 5.5,Human,-243.67665638556946
+human-3000055,ru,GPT-6.1 Terra,Mixed,-152.60686241530024
+human-3000056,ru,Google Translate,Mixed,-165.83629144428167
+human-3000056,ru,Claude Haiku 5.5,Human,-237.78915476627344
+human-3000056,ru,GPT-6.1 Terra,Mixed,-144.8046465614799
+human-3000057,ru,Google Translate,Human,-283.7028471443446
+human-3000057,ru,Claude Haiku 5.5,Human,-368.8138322470768
+human-3000057,ru,GPT-6.1 Terra,Mixed,-217.04269514407432
+human-3000058,ru,Google Translate,Mixed,-257.4526231721264
+human-3000058,ru,Claude Haiku 5.5,Human,-231.38783461726416
+human-3000058,ru,GPT-6.1 Terra,Human,-238.7267942647887
+human-3000059,ru,Google Translate,Human,-323.91883831907774
+human-3000059,ru,Claude Haiku 5.5,Human,-370.57744244686626
+human-3000059,ru,GPT-6.1 Terra,Mixed,-342.5059086962958
+human-3000060,ru,Google Translate,Human,-369.00243577837693
+human-3000060,ru,Claude Haiku 5.5,Human,-341.89614651455344
+human-3000060,ru,GPT-6.1 Terra,Human,-364.78822428041326
+human-3000061,ru,Google Translate,Human,-79.22726949512439
+human-3000061,ru,Claude Haiku 5.5,Human,-121.57229034322525
+human-3000061,ru,GPT-6.1 Terra,Human,-113.73312779167762
+human-3000062,ru,Google Translate,Human,-143.28412903065842
+human-3000062,ru,Claude Haiku 5.5,Human,-225.24162237857485
+human-3000062,ru,GPT-6.1 Terra,Mixed,-190.253480055737
+human-3000064,ru,Google Translate,Human,-422.0415086858709
+human-3000064,ru,Claude Haiku 5.5,Human,-433.71885079967
+human-3000064,ru,GPT-6.1 Terra,Human,-443.71885079966995
+human-3000066,ru,Google Translate,Mixed,-176.17345456704277
+human-3000066,ru,Claude Haiku 5.5,Human,-297.70053926219464
+human-3000066,ru,GPT-6.1 Terra,Mixed,-251.42307069901184
+human-3000067,ru,Google Translate,Mixed,-268.4314292168043
+human-3000067,ru,Claude Haiku 5.5,Human,-409.8360041804384
+human-3000067,ru,GPT-6.1 Terra,Human,-319.227985518852
+human-3000068,ru,Google Translate,Human,-62.577471853413016
+human-3000068,ru,Claude Haiku 5.5,Human,-127.22570410366073
+human-3000068,ru,GPT-6.1 Terra,Mixed,-52.53418181012298
+human-3000069,ru,Google Translate,Human,-94.3362359651183
+human-3000069,ru,Claude Haiku 5.5,Human,-222.3528184580279
+human-3000069,ru,GPT-6.1 Terra,Human,-141.94006048429432
+human-3000070,ru,Google Translate,Mixed,-194.88712298659354
+human-3000070,ru,Claude Haiku 5.5,Human,-250.29290107827623
+human-3000070,ru,GPT-6.1 Terra,Human,-211.22586050180166
+human-3000071,ru,Google Translate,Human,-120.99788864592284
+human-3000071,ru,Claude Haiku 5.5,Human,-178.40289399462463
+human-3000071,ru,GPT-6.1 Terra,Human,-167.28088048959472
+human-3000072,ru,Google Translate,Human,-177.15208607760542
+human-3000072,ru,Claude Haiku 5.5,Human,-257.3744323387799
+human-3000072,ru,GPT-6.1 Terra,Human,-209.84875981523805
+human-3000073,ru,Google Translate,Mixed,-128.00348467590908
+human-3000073,ru,Claude Haiku 5.5,Human,-214.26309888787722
+human-3000073,ru,GPT-6.1 Terra,Mixed,-162.92192414908482
+human-3000074,ru,Google Translate,Human,-193.8901058668401
+human-3000074,ru,Claude Haiku 5.5,Human,-180.1975580939893
+human-3000074,ru,GPT-6.1 Terra,Human,-176.552199828141
+human-3000075,ru,Google Translate,Human,-294.86442877845406
+human-3000075,ru,Claude Haiku 5.5,Human,-286.94890424899
+human-3000075,ru,GPT-6.1 Terra,Human,-187.2937758906504
+human-3000076,ru,Google Translate,Human,-264.12481340075453
+human-3000076,ru,Claude Haiku 5.5,Human,-246.84423044386355
+human-3000076,ru,GPT-6.1 Terra,Human,-211.82073554436886
+human-3000077,ru,Google Translate,Human,-219.49857010706535
+human-3000077,ru,Claude Haiku 5.5,Human,-204.1952743407807
+human-3000077,ru,GPT-6.1 Terra,Human,-184.05939731136164
+human-3000078,ru,Google Translate,Human,-298.34577824990276
+human-3000078,ru,Claude Haiku 5.5,Human,-335.3218561185281
+human-3000078,ru,GPT-6.1 Terra,Human,-209.9267129997076
+human-3000079,ru,Google Translate,Human,-238.32908987235777
+human-3000079,ru,Claude Haiku 5.5,Human,-276.6394462422204
+human-3000079,ru,GPT-6.1 Terra,Mixed,-152.40544323478244
+human-3000080,ru,Google Translate,Human,-129.01006520185072
+human-3000080,ru,Claude Haiku 5.5,Mixed,-170.92179656036285
+human-3000080,ru,GPT-6.1 Terra,Mixed,-122.97555296354767
+human-3000081,ru,Google Translate,Human,-187.61707480280512
+human-3000081,ru,Claude Haiku 5.5,Human,-185.1891982116481
+human-3000081,ru,GPT-6.1 Terra,Mixed,-115.67395543719473
+human-3000082,ru,Google Translate,Human,-405.7814976688992
+human-3000082,ru,Claude Haiku 5.5,Human,-380.44359927993054
+human-3000082,ru,GPT-6.1 Terra,Mixed,-197.37321411117256
+human-3000083,ru,Google Translate,Human,-243.7935560267283
+human-3000083,ru,Claude Haiku 5.5,Human,-202.2260739322276
+human-3000083,ru,GPT-6.1 Terra,Mixed,-169.38879533350183
+human-3000084,ru,Google Translate,Human,-376.0856132655914
+human-3000084,ru,Claude Haiku 5.5,Human,-335.20344096014725
+human-3000084,ru,GPT-6.1 Terra,Human,-218.91030514583372
+human-3000085,ru,Google Translate,Human,-141.64316996862496
+human-3000085,ru,Claude Haiku 5.5,Human,-262.70088553130057
+human-3000085,ru,GPT-6.1 Terra,Mixed,-185.67048075938118
+human-3000086,ru,Google Translate,Human,-305.60049638251826
+human-3000086,ru,Claude Haiku 5.5,Human,-294.8172854712926
+human-3000086,ru,GPT-6.1 Terra,Mixed,-242.9727379697187
+human-3000087,ru,Google Translate,Human,-223.35651564204477
+human-3000087,ru,Claude Haiku 5.5,Human,-221.8350145582997
+human-3000087,ru,GPT-6.1 Terra,Human,-147.1282605215507
+human-3000088,ru,Google Translate,Human,-163.13683675683293
+human-3000088,ru,Claude Haiku 5.5,Human,-213.7625248441567
+human-3000088,ru,GPT-6.1 Terra,Mixed,-175.28797297144834
+human-3000089,ru,Google Translate,Human,-103.13256555377052
+human-3000089,ru,Claude Haiku 5.5,Human,-100.32944837312456
+human-3000089,ru,GPT-6.1 Terra,Mixed,-76.08283709701325
+human-3000090,ru,Google Translate,Human,-251.86255757776343
+human-3000090,ru,Claude Haiku 5.5,Human,-253.30581806679163
+human-3000090,ru,GPT-6.1 Terra,Mixed,-199.01312648360852
+human-3000091,ru,Google Translate,Human,-199.7194990155885
+human-3000091,ru,Claude Haiku 5.5,Human,-262.6567053021828
+human-3000091,ru,GPT-6.1 Terra,Human,-173.55936940839447
+human-3000092,ru,Google Translate,Human,-353.5590037534844
+human-3000092,ru,Claude Haiku 5.5,Human,-323.6443903413707
+human-3000092,ru,GPT-6.1 Terra,Mixed,-247.98724327413785
+human-3000093,ru,Google Translate,Human,-240.34516926816923
+human-3000093,ru,Claude Haiku 5.5,Human,-225.5152914034196
+human-3000093,ru,GPT-6.1 Terra,Mixed,-180.67252615537822
+human-3000094,ru,Google Translate,Human,-272.57873764415245
+human-3000094,ru,Claude Haiku 5.5,Human,-288.12212033418973
+human-3000094,ru,GPT-6.1 Terra,Human,-218.30016236701417
+human-3000095,ru,Google Translate,Human,-168.76633815945104
+human-3000095,ru,Claude Haiku 5.5,Human,-173.55579609254312
+human-3000095,ru,GPT-6.1 Terra,Human,-70.89872983347932
+human-3000096,ru,Google Translate,Human,-271.296841946204
+human-3000096,ru,Claude Haiku 5.5,Human,-283.15724165384205
+human-3000096,ru,GPT-6.1 Terra,Mixed,-212.55653057907028
+human-3000097,ru,Google Translate,Human,-283.96216981956456
+human-3000097,ru,Claude Haiku 5.5,Human,-316.42308775666754
+human-3000097,ru,GPT-6.1 Terra,Mixed,-307.5411796512151
+human-3000098,ru,Google Translate,Human,-190.09605123426866
+human-3000098,ru,Claude Haiku 5.5,Human,-189.54781227242987
+human-3000098,ru,GPT-6.1 Terra,Human,-132.4991852474227
+human-3000099,ru,Google Translate,Human,-322.2505983531778
+human-3000099,ru,Claude Haiku 5.5,Human,-253.56633308581837
+human-3000099,ru,GPT-6.1 Terra,Mixed,-204.5642870686546
+human-3000100,ru,Google Translate,Human,-332.8935697052017
+human-3000100,ru,Claude Haiku 5.5,Human,-281.2870633092233
+human-3000100,ru,GPT-6.1 Terra,Human,-218.3336514161126
+human-7000001,ar,Google Translate,Human,-185.49954977549092
+human-7000001,ar,Claude Haiku 5.5,Human,-251.56131954693808
+human-7000001,ar,GPT-6.1 Terra,Human,-143.0021127382759
+human-7000002,ar,Google Translate,Human,-37.500283962838836
+human-7000002,ar,Claude Haiku 5.5,Human,-245.86751514345627
+human-7000002,ar,GPT-6.1 Terra,Human,-110.82321835497346
+human-7000003,ar,Google Translate,Human,-250.59559578581099
+human-7000003,ar,Claude Haiku 5.5,Human,-298.6558724038632
+human-7000003,ar,GPT-6.1 Terra,Human,-206.58701329556035
+human-7000004,ar,Google Translate,Human,-56.36054063648177
+human-7000004,ar,Claude Haiku 5.5,Human,-178.66601971430123
+human-7000004,ar,GPT-6.1 Terra,Human,-49.3909781616746
+human-7000005,ar,Google Translate,Human,-279.9067858306933
+human-7000005,ar,Claude Haiku 5.5,Human,-215.70046704826518
+human-7000005,ar,GPT-6.1 Terra,Mixed,-154.69650383016858
+human-7000006,ar,Google Translate,AI,-225.82867513825093
+human-7000006,ar,Claude Haiku 5.5,Human,-267.30012994427835
+human-7000006,ar,GPT-6.1 Terra,Mixed,-250.7310387166573
+human-7000007,ar,Google Translate,Human,-188.61745794830642
+human-7000007,ar,Claude Haiku 5.5,Human,-150.33349318499512
+human-7000007,ar,GPT-6.1 Terra,Human,-41.06869077941453
+human-7000008,ar,Google Translate,Mixed,-163.02726617417505
+human-7000008,ar,Claude Haiku 5.5,Human,-185.5931235433722
+human-7000008,ar,GPT-6.1 Terra,Mixed,-129.9151166007773
+human-7000009,ar,Google Translate,Mixed,-73.08236022346992
+human-7000009,ar,Claude Haiku 5.5,Human,-71.590687460688
+human-7000009,ar,GPT-6.1 Terra,Human,-72.32318182384208
+human-7000010,ar,Google Translate,Human,-87.26492629585837
+human-7000010,ar,Claude Haiku 5.5,Human,-75.36064451861833
+human-7000010,ar,GPT-6.1 Terra,Human,-101.68896709143432
+human-7000011,ar,Google Translate,Human,-223.3645660761397
+human-7000011,ar,Claude Haiku 5.5,Human,-244.08681841376185
+human-7000011,ar,GPT-6.1 Terra,Mixed,-213.1367191146211
+human-7000012,ar,Google Translate,Human,-165.22639265450772
+human-7000012,ar,Claude Haiku 5.5,Human,-170.99818647348638
+human-7000012,ar,GPT-6.1 Terra,Mixed,-185.46438107432698
+human-7000013,ar,Google Translate,Human,-321.8760720977448
+human-7000013,ar,Claude Haiku 5.5,Human,-255.04712762849948
+human-7000013,ar,GPT-6.1 Terra,Mixed,-241.98591340425594
+human-7000014,ar,Google Translate,Mixed,-169.81475631252425
+human-7000014,ar,Claude Haiku 5.5,Human,-144.4306748302115
+human-7000014,ar,GPT-6.1 Terra,Human,-129.57998546084582
+human-7000015,ar,Google Translate,Human,-160.19756381256641
+human-7000015,ar,Claude Haiku 5.5,Human,-123.27696613940518
+human-7000015,ar,GPT-6.1 Terra,Mixed,-164.2304463539074
+human-7000016,ar,Google Translate,Human,-235.70623597889718
+human-7000016,ar,Claude Haiku 5.5,Human,-248.86991404475367
+human-7000016,ar,GPT-6.1 Terra,Human,-153.6663111706277
+human-7000017,ar,Google Translate,Human,-67.45270898900762
+human-7000017,ar,Claude Haiku 5.5,Human,-206.22771463591513
+human-7000017,ar,GPT-6.1 Terra,Human,-71.94483637677963
+human-7000018,ar,Google Translate,Human,-304.18376030180667
+human-7000018,ar,Claude Haiku 5.5,Human,-268.56767212932755
+human-7000018,ar,GPT-6.1 Terra,Human,-190.9093991327087
+human-7000019,ar,Google Translate,Mixed,-214.9097767060431
+human-7000019,ar,Claude Haiku 5.5,Mixed,-209.25759192874557
+human-7000019,ar,GPT-6.1 Terra,Mixed,-228.03329752561206
+human-7000020,ar,Google Translate,Human,-256.9088380555999
+human-7000020,ar,Claude Haiku 5.5,Human,-348.9588054045579
+human-7000020,ar,GPT-6.1 Terra,Human,-207.69411812507445
+human-7000022,ar,Google Translate,Human,-361.54458136653835
+human-7000022,ar,Claude Haiku 5.5,Human,-418.52585843367194
+human-7000022,ar,GPT-6.1 Terra,Human,-301.65161983010705
+human-7000023,ar,Google Translate,Mixed,-98.26884722926593
+human-7000023,ar,Claude Haiku 5.5,Human,-177.69194278877947
+human-7000023,ar,GPT-6.1 Terra,Mixed,-112.45032436777493
+human-7000024,ar,Google Translate,Human,-122.97666459937457
+human-7000024,ar,Claude Haiku 5.5,Human,-108.83883394810842
+human-7000024,ar,GPT-6.1 Terra,Human,-67.03058369229689
+human-7000025,ar,Google Translate,Human,-123.22268524914767
+human-7000025,ar,Claude Haiku 5.5,Human,-153.2566370761768
+human-7000025,ar,GPT-6.1 Terra,Mixed,-66.9772005203972
+human-7000026,ar,Google Translate,Human,-229.83873440038985
+human-7000026,ar,Claude Haiku 5.5,Human,-278.6850113727172
+human-7000026,ar,GPT-6.1 Terra,Human,-166.98231765360762
+human-7000027,ar,Google Translate,Human,-112.60253451005462
+human-7000027,ar,Claude Haiku 5.5,Human,-82.82528068530624
+human-7000027,ar,GPT-6.1 Terra,Mixed,-95.88524563991018
+human-7000028,ar,Google Translate,Human,-192.8895239469777
+human-7000028,ar,Claude Haiku 5.5,Human,-139.85144914258782
+human-7000028,ar,GPT-6.1 Terra,Mixed,-17.80549963958032
+human-7000029,ar,Google Translate,Mixed,-215.68681402007815
+human-7000029,ar,Claude Haiku 5.5,Human,-274.38219787576406
+human-7000029,ar,GPT-6.1 Terra,Human,-180.7671043549721
+human-7000030,ar,Google Translate,Human,-291.7331137193353
+human-7000030,ar,Claude Haiku 5.5,Human,-295.5286380910612
+human-7000030,ar,GPT-6.1 Terra,Mixed,-234.81666855599877
+human-7000031,ar,Google Translate,Human,-144.6103483013111
+human-7000031,ar,Claude Haiku 5.5,Human,-164.95986025892523
+human-7000031,ar,GPT-6.1 Terra,Human,-109.48440869360901
+human-7000032,ar,Google Translate,Human,-96.57689729448603
+human-7000032,ar,Claude Haiku 5.5,Human,-168.0205723988483
+human-7000032,ar,GPT-6.1 Terra,Human,-35.01966380780007
+human-7000033,ar,Google Translate,Human,-162.64258835054494
+human-7000033,ar,Claude Haiku 5.5,Human,-173.76863087893213
+human-7000033,ar,GPT-6.1 Terra,Mixed,-106.9741156931783
+human-7000034,ar,Google Translate,Human,-110.23325854931166
+human-7000034,ar,Claude Haiku 5.5,Human,-232.72275394390056
+human-7000034,ar,GPT-6.1 Terra,Human,-112.42198658423126
+human-7000035,ar,Google Translate,Mixed,-177.52450408432915
+human-7000035,ar,Claude Haiku 5.5,Human,-150.74607468740186
+human-7000035,ar,GPT-6.1 Terra,Human,-166.9630025974307
+human-7000036,ar,Google Translate,Human,-186.33470734205804
+human-7000036,ar,Claude Haiku 5.5,Human,-198.0538950717717
+human-7000036,ar,GPT-6.1 Terra,Human,-159.87043744826536
+human-7000037,ar,Google Translate,Human,-228.28006963980494
+human-7000037,ar,Claude Haiku 5.5,Human,-271.5026840885832
+human-7000037,ar,GPT-6.1 Terra,Human,-154.3111425944367
+human-7000038,ar,Google Translate,Mixed,-117.65698882766682
+human-7000038,ar,Claude Haiku 5.5,Human,-231.9324238655658
+human-7000038,ar,GPT-6.1 Terra,Human,-72.17652943693666
+human-7000039,ar,Google Translate,Mixed,-194.90101650572478
+human-7000039,ar,Claude Haiku 5.5,Human,-261.70271484483743
+human-7000039,ar,GPT-6.1 Terra,Human,-110.05933271555554
+human-7000040,ar,Google Translate,Human,-163.5789693514955
+human-7000040,ar,Claude Haiku 5.5,Human,-179.1244109962467
+human-7000040,ar,GPT-6.1 Terra,Mixed,-130.5357553742457
+human-7000041,ar,Google Translate,Human,-226.69465446116166
+human-7000041,ar,Claude Haiku 5.5,Human,-240.7549010458439
+human-7000041,ar,GPT-6.1 Terra,Human,-224.6722289481701
+human-7000042,ar,Google Translate,Human,-173.4349397865023
+human-7000042,ar,Claude Haiku 5.5,Human,-207.72038449632564
+human-7000042,ar,GPT-6.1 Terra,Human,-163.8785781545193
+human-7000043,ar,Google Translate,Mixed,-251.1958676108565
+human-7000043,ar,Claude Haiku 5.5,Human,-287.4464625118773
+human-7000043,ar,GPT-6.1 Terra,Mixed,-222.551730998473
+human-7000044,ar,Google Translate,Human,-72.15675033355356
+human-7000044,ar,Claude Haiku 5.5,Human,-86.30455784050176
+human-7000044,ar,GPT-6.1 Terra,Human,-36.29932052492147
+human-7000045,ar,Google Translate,Human,-260.98488603547503
+human-7000045,ar,Claude Haiku 5.5,Human,-238.1794983595491
+human-7000045,ar,GPT-6.1 Terra,Human,-197.25564090658207
+human-7000046,ar,Google Translate,Human,-233.25868366678776
+human-7000046,ar,Claude Haiku 5.5,Human,-356.3170470146888
+human-7000046,ar,GPT-6.1 Terra,Mixed,-228.61171459003359
+human-7000047,ar,Google Translate,AI,-138.59281711518204
+human-7000047,ar,Claude Haiku 5.5,Human,-278.4364330297785
+human-7000047,ar,GPT-6.1 Terra,Mixed,-152.61373843375222
+human-7000048,ar,Google Translate,Human,-72.14181611557291
+human-7000048,ar,Claude Haiku 5.5,Human,-60.00404059744672
+human-7000048,ar,GPT-6.1 Terra,Human,-92.28311343405457
+human-7000049,ar,Google Translate,Human,-187.55168490946747
+human-7000049,ar,Claude Haiku 5.5,Human,-156.05382137263013
+human-7000049,ar,GPT-6.1 Terra,Mixed,-196.868633621639
+human-7000050,ar,Google Translate,Human,-149.90728390020618
+human-7000050,ar,Claude Haiku 5.5,Human,-194.7562096292114
+human-7000050,ar,GPT-6.1 Terra,Mixed,-182.96999387079626
+human-7000051,ar,Google Translate,Human,-131.7455828787613
+human-7000051,ar,Claude Haiku 5.5,Human,-135.52274119580534
+human-7000051,ar,GPT-6.1 Terra,Human,-57.91720028737883
+human-7000052,ar,Google Translate,Mixed,-192.77311198184097
+human-7000052,ar,Claude Haiku 5.5,Human,-270.7126349564312
+human-7000052,ar,GPT-6.1 Terra,Human,-250.51670243415302
+human-7000053,ar,Google Translate,Human,-182.50575252796233
+human-7000053,ar,Claude Haiku 5.5,Human,-311.04568841945564
+human-7000053,ar,GPT-6.1 Terra,Human,-207.58522310060087
+human-7000054,ar,Google Translate,Human,-252.7894068540804
+human-7000054,ar,Claude Haiku 5.5,Human,-274.9223594614585
+human-7000054,ar,GPT-6.1 Terra,Human,-243.98323454949826
+human-7000055,ar,Google Translate,Human,-250.1063269472476
+human-7000055,ar,Claude Haiku 5.5,Human,-239.5946186795519
+human-7000055,ar,GPT-6.1 Terra,Human,-123.11412187710691
+human-7000056,ar,Google Translate,Human,-240.9082413625617
+human-7000056,ar,Claude Haiku 5.5,Human,-211.17907858001973
+human-7000056,ar,GPT-6.1 Terra,Human,-209.6126676201
+human-7000057,ar,Google Translate,Human,-216.08601699117162
+human-7000057,ar,Claude Haiku 5.5,Mixed,-239.12655666625307
+human-7000057,ar,GPT-6.1 Terra,Human,-194.8218749558378
+human-7000058,ar,Google Translate,Human,-228.58723558487824
+human-7000058,ar,Claude Haiku 5.5,Human,-193.05810969113452
+human-7000058,ar,GPT-6.1 Terra,Human,-133.23054637745528
+human-7000059,ar,Google Translate,Human,-221.66862404154443
+human-7000059,ar,Claude Haiku 5.5,Human,-254.15005953853262
+human-7000059,ar,GPT-6.1 Terra,Human,-178.78648110934142
+human-7000060,ar,Google Translate,Human,-224.13254152169017
+human-7000060,ar,Claude Haiku 5.5,Human,-205.41312278158247
+human-7000060,ar,GPT-6.1 Terra,Human,-147.7945735922539
+human-7000061,ar,Google Translate,Human,-117.36943135860099
+human-7000061,ar,Claude Haiku 5.5,Human,-140.98277528784266
+human-7000061,ar,GPT-6.1 Terra,Human,-76.73225719103715
+human-7000062,ar,Google Translate,Human,-68.78044820836503
+human-7000062,ar,Claude Haiku 5.5,Human,-153.86921883532878
+human-7000062,ar,GPT-6.1 Terra,Human,-85.39987105852201
+human-7000063,ar,Google Translate,Human,-292.02154407214437
+human-7000063,ar,Claude Haiku 5.5,Human,-286.85747210184945
+human-7000063,ar,GPT-6.1 Terra,Human,-189.12148339742453
+human-7000064,ar,Google Translate,Human,-199.43603617466385
+human-7000064,ar,Claude Haiku 5.5,Human,-324.0228401503632
+human-7000064,ar,GPT-6.1 Terra,Human,-245.43508271102382
+human-7000065,ar,Google Translate,Human,-280.80578674839455
+human-7000065,ar,Claude Haiku 5.5,Human,-230.07721780386316
+human-7000065,ar,GPT-6.1 Terra,Human,-116.40290534309331
+human-7000066,ar,Google Translate,Human,-165.72356687674161
+human-7000066,ar,Claude Haiku 5.5,Human,-319.34571891067833
+human-7000066,ar,GPT-6.1 Terra,Human,-172.95416975692697
+human-7000067,ar,Google Translate,Human,-111.0033176125921
+human-7000067,ar,Claude Haiku 5.5,Human,-208.65618520026135
+human-7000067,ar,GPT-6.1 Terra,Human,-173.21748543460308
+human-7000068,ar,Google Translate,Human,-274.6810744654902
+human-7000068,ar,Claude Haiku 5.5,Human,-288.15907163913755
+human-7000068,ar,GPT-6.1 Terra,Human,-291.64970879239456
+human-7000069,ar,Google Translate,Human,-87.21005446067913
+human-7000069,ar,Claude Haiku 5.5,Human,-158.55152298631728
+human-7000069,ar,GPT-6.1 Terra,Human,-93.95985529275846
+human-7000070,ar,Google Translate,Human,-168.6036921954228
+human-7000070,ar,Claude Haiku 5.5,Human,-258.08040029751794
+human-7000070,ar,GPT-6.1 Terra,Human,-112.10368568932834
+human-7000071,ar,Google Translate,Human,-293.5375711856053
+human-7000071,ar,Claude Haiku 5.5,Human,-314.2353853684694
+human-7000071,ar,GPT-6.1 Terra,Human,-307.9752589783697
+human-7000072,ar,Google Translate,Human,-186.88712724361548
+human-7000072,ar,Claude Haiku 5.5,Human,-259.3614286373698
+human-7000072,ar,GPT-6.1 Terra,Human,-165.81999592612576
+human-7000073,ar,Google Translate,Human,-144.16553291515828
+human-7000073,ar,Claude Haiku 5.5,Human,-226.1756948669586
+human-7000073,ar,GPT-6.1 Terra,Human,-136.60344587938704
+human-7000074,ar,Google Translate,Mixed,-143.5565907737084
+human-7000074,ar,Claude Haiku 5.5,Human,-237.26354640374583
+human-7000074,ar,GPT-6.1 Terra,Mixed,-68.4778138882932
+human-7000075,ar,Google Translate,Human,-141.9636124387121
+human-7000075,ar,Claude Haiku 5.5,Human,-183.97771492779447
+human-7000075,ar,GPT-6.1 Terra,Human,-207.3636061171592
+human-7000076,ar,Google Translate,AI,-236.10919321003175
+human-7000076,ar,Claude Haiku 5.5,Human,-274.84869816133653
+human-7000076,ar,GPT-6.1 Terra,Mixed,-220.42773317671038
+human-7000077,ar,Google Translate,Human,-202.56139631102167
+human-7000077,ar,Claude Haiku 5.5,Human,-205.61068620241682
+human-7000077,ar,GPT-6.1 Terra,Human,-65.68193403898692
+human-7000078,ar,Google Translate,Human,-273.7057155572289
+human-7000078,ar,Claude Haiku 5.5,Human,-266.94744711624537
+human-7000078,ar,GPT-6.1 Terra,Human,-232.38601915045086
+human-7000079,ar,Google Translate,Human,-130.3742248992464
+human-7000079,ar,Claude Haiku 5.5,Human,-190.96555435914254
+human-7000079,ar,GPT-6.1 Terra,Human,-131.60017685835996
+human-7000080,ar,Google Translate,Mixed,-167.77482352135291
+human-7000080,ar,Claude Haiku 5.5,Human,-273.9741320543081
+human-7000080,ar,GPT-6.1 Terra,Mixed,-130.33590651937982
+human-7000081,ar,Google Translate,Human,-285.5874030986384
+human-7000081,ar,Claude Haiku 5.5,Human,-254.55098853281203
+human-7000081,ar,GPT-6.1 Terra,Human,-211.84452663770918
+human-7000082,ar,Google Translate,Human,-98.5591000232171
+human-7000082,ar,Claude Haiku 5.5,Human,-172.1689130081354
+human-7000082,ar,GPT-6.1 Terra,Human,-53.3166544235815
+human-7000083,ar,Google Translate,Human,-103.87982592245038
+human-7000083,ar,Claude Haiku 5.5,Human,-165.02154339730086
+human-7000083,ar,GPT-6.1 Terra,Human,-139.32188908531717
+human-7000084,ar,Google Translate,Human,-39.79891363709421
+human-7000084,ar,Claude Haiku 5.5,Human,-63.537203991796005
+human-7000084,ar,GPT-6.1 Terra,Human,-57.7723683091203
+human-7000085,ar,Google Translate,Human,-316.46192554563834
+human-7000085,ar,Claude Haiku 5.5,Human,-285.51962091496506
+human-7000085,ar,GPT-6.1 Terra,Human,-132.42426462703503
+human-7000086,ar,Google Translate,Human,-202.65861900444514
+human-7000086,ar,Claude Haiku 5.5,Human,-169.55166361354463
+human-7000086,ar,GPT-6.1 Terra,Mixed,-133.81392797617266
+human-7000087,ar,Google Translate,Human,-315.89752779164377
+human-7000087,ar,Claude Haiku 5.5,Human,-259.546081630242
+human-7000087,ar,GPT-6.1 Terra,Human,-211.86922292742923
+human-7000088,ar,Google Translate,Human,-184.3969269081622
+human-7000088,ar,Claude Haiku 5.5,Human,-146.3371892249902
+human-7000088,ar,GPT-6.1 Terra,Human,-165.96442034416287
+human-7000089,ar,Google Translate,Human,-107.0523415530018
+human-7000089,ar,Claude Haiku 5.5,Human,-141.45354340168774
+human-7000089,ar,GPT-6.1 Terra,Mixed,-97.91817854741804
+human-7000090,ar,Google Translate,Human,-218.91251847668846
+human-7000090,ar,Claude Haiku 5.5,Human,-218.6328348512022
+human-7000090,ar,GPT-6.1 Terra,Human,-94.83815208624932
+human-7000091,ar,Google Translate,Human,-259.6595318549915
+human-7000091,ar,Claude Haiku 5.5,Human,-243.62474222058097
+human-7000091,ar,GPT-6.1 Terra,Human,-230.73670703929614
+human-7000092,ar,Google Translate,Human,-171.0769869103051
+human-7000092,ar,Claude Haiku 5.5,Human,-189.76642703788417
+human-7000092,ar,GPT-6.1 Terra,Human,-189.90252914905852
+human-7000093,ar,Google Translate,Human,-166.06276275771827
+human-7000093,ar,Claude Haiku 5.5,Human,-129.98518252971414
+human-7000093,ar,GPT-6.1 Terra,Human,-29.890159166100315
+human-7000094,ar,Google Translate,Human,-103.7791418000183
+human-7000094,ar,Claude Haiku 5.5,Human,-134.701733906468
+human-7000094,ar,GPT-6.1 Terra,Human,-73.96449914836867
+human-7000095,ar,Google Translate,Human,-168.09598319281986
+human-7000095,ar,Claude Haiku 5.5,Human,-168.13593079918084
+human-7000095,ar,GPT-6.1 Terra,Human,-139.03862113218523
+human-7000096,ar,Google Translate,Human,-86.68618572019139
+human-7000096,ar,Claude Haiku 5.5,Human,-39.33798966656239
+human-7000096,ar,GPT-6.1 Terra,Human,-135.46265684386114
+human-7000097,ar,Google Translate,Human,-123.55307015369338
+human-7000097,ar,Claude Haiku 5.5,Human,-128.2800583169809
+human-7000097,ar,GPT-6.1 Terra,Mixed,23.76763362827827
+human-7000098,ar,Google Translate,Mixed,-71.15195618756465
+human-7000098,ar,Claude Haiku 5.5,Human,-115.9767300749952
+human-7000098,ar,GPT-6.1 Terra,Human,-136.84193968512784
+human-7000099,ar,Google Translate,Human,-136.36131242728317
+human-7000099,ar,Claude Haiku 5.5,Human,-240.03175509686338
+human-7000099,ar,GPT-6.1 Terra,Mixed,-138.3645245974405
+human-7000100,ar,Google Translate,Human,-221.4661054615089
+human-7000100,ar,Claude Haiku 5.5,Human,-222.59532373064945
+human-7000100,ar,GPT-6.1 Terra,Human,-93.31831707345589
+human-2000001,zh-CN,Google Translate,Mixed,-20.79612434493698
+human-2000001,zh-CN,Claude Haiku 5.5,Human,-106.58676815173882
+human-2000001,zh-CN,GPT-6.1 Terra,Mixed,-46.22787550381665
+human-2000002,zh-CN,Google Translate,Human,-90.38434776555206
+human-2000002,zh-CN,Claude Haiku 5.5,Mixed,-154.62603510450788
+human-2000002,zh-CN,GPT-6.1 Terra,Mixed,-97.73992343691721
+human-2000003,zh-CN,Google Translate,Human,-171.57004678902592
+human-2000003,zh-CN,Claude Haiku 5.5,Human,-163.09632009378026
+human-2000003,zh-CN,GPT-6.1 Terra,Human,-116.71745496503416
+human-2000004,zh-CN,Google Translate,Human,-166.4320504674853
+human-2000004,zh-CN,Claude Haiku 5.5,Human,-157.68606279298984
+human-2000004,zh-CN,GPT-6.1 Terra,Human,-99.32595947135027
+human-2000005,zh-CN,Google Translate,Mixed,33.65990077217315
+human-2000005,zh-CN,Claude Haiku 5.5,Human,-34.76674384902303
+human-2000005,zh-CN,GPT-6.1 Terra,Mixed,25.289647545738326
+human-2000006,zh-CN,Google Translate,Mixed,-130.4964879014135
+human-2000006,zh-CN,Claude Haiku 5.5,Mixed,-147.66163269954183
+human-2000006,zh-CN,GPT-6.1 Terra,Mixed,-162.47107287604626
+human-2000007,zh-CN,Google Translate,Human,-153.6823799371763
+human-2000007,zh-CN,Claude Haiku 5.5,Human,-214.8093317101896
+human-2000007,zh-CN,GPT-6.1 Terra,Mixed,-128.1145308168662
+human-2000008,zh-CN,Google Translate,Human,-168.019709354474
+human-2000008,zh-CN,Claude Haiku 5.5,Human,-127.41513419107535
+human-2000008,zh-CN,GPT-6.1 Terra,Mixed,-61.75944929626002
+human-2000009,zh-CN,Google Translate,Human,-125.15598931746878
+human-2000009,zh-CN,Claude Haiku 5.5,Human,-204.20680203455052
+human-2000009,zh-CN,GPT-6.1 Terra,Mixed,-158.99842619799614
+human-2000010,zh-CN,Google Translate,Human,-187.24104158740528
+human-2000010,zh-CN,Claude Haiku 5.5,Human,-248.2831269578023
+human-2000010,zh-CN,GPT-6.1 Terra,Mixed,-181.08320894785976
+human-2000011,zh-CN,Google Translate,Human,-66.79997971302004
+human-2000011,zh-CN,Claude Haiku 5.5,Human,-23.077720220819177
+human-2000011,zh-CN,GPT-6.1 Terra,Mixed,38.65584896826123
+human-2000012,zh-CN,Google Translate,Human,-35.4338486002007
+human-2000012,zh-CN,Claude Haiku 5.5,Human,-63.247315996941346
+human-2000012,zh-CN,GPT-6.1 Terra,Human,-16.83718399369623
+human-2000013,zh-CN,Google Translate,Human,-22.56227725031455
+human-2000013,zh-CN,Claude Haiku 5.5,Human,-64.26185438025901
+human-2000013,zh-CN,GPT-6.1 Terra,Human,-37.0770174311257
+human-2000015,zh-CN,Google Translate,Human,-71.8018129131971
+human-2000015,zh-CN,Claude Haiku 5.5,Human,-93.71605501731261
+human-2000015,zh-CN,GPT-6.1 Terra,Mixed,-142.09167454569788
+human-2000016,zh-CN,Google Translate,Mixed,-71.2541462782553
+human-2000016,zh-CN,Claude Haiku 5.5,Mixed,-42.164480006392346
+human-2000016,zh-CN,GPT-6.1 Terra,Mixed,83.74160040412549
+human-2000017,zh-CN,Google Translate,Human,-116.72126002027252
+human-2000017,zh-CN,Claude Haiku 5.5,Human,-206.44501145124462
+human-2000017,zh-CN,GPT-6.1 Terra,Mixed,-114.40736810900688
+human-2000018,zh-CN,Google Translate,Human,-71.45420876763113
+human-2000018,zh-CN,Claude Haiku 5.5,Human,-167.19672976085985
+human-2000018,zh-CN,GPT-6.1 Terra,Mixed,-82.45008388180426
+human-2000019,zh-CN,Google Translate,Human,-127.11306181273176
+human-2000019,zh-CN,Claude Haiku 5.5,Human,-127.08972310420873
+human-2000019,zh-CN,GPT-6.1 Terra,Mixed,-52.743332136920344
+human-2000020,zh-CN,Google Translate,Human,-218.78401975583847
+human-2000020,zh-CN,Claude Haiku 5.5,AI,-173.18773036509933
+human-2000020,zh-CN,GPT-6.1 Terra,Mixed,-97.62000039947937
+human-2000021,zh-CN,Google Translate,Human,-253.2589257895839
+human-2000021,zh-CN,Claude Haiku 5.5,Human,-122.01219757286428
+human-2000021,zh-CN,GPT-6.1 Terra,Human,-158.2995561022593
+human-2000022,zh-CN,Google Translate,Human,-112.55727275426652
+human-2000022,zh-CN,Claude Haiku 5.5,Human,-133.3597310597121
+human-2000022,zh-CN,GPT-6.1 Terra,Mixed,-85.46204711750633
+human-2000023,zh-CN,Google Translate,Mixed,-212.99970419096792
+human-2000023,zh-CN,Claude Haiku 5.5,Mixed,-145.16781544375658
+human-2000023,zh-CN,GPT-6.1 Terra,Mixed,-163.9291824445602
+human-2000024,zh-CN,Google Translate,Mixed,-43.94685236095776
+human-2000024,zh-CN,Claude Haiku 5.5,Human,-91.10243219590315
+human-2000024,zh-CN,GPT-6.1 Terra,Human,-59.36295984565205
+human-2000025,zh-CN,Google Translate,Human,-127.10492651499581
+human-2000025,zh-CN,Claude Haiku 5.5,Human,-161.7760062309554
+human-2000025,zh-CN,GPT-6.1 Terra,Mixed,-120.60004526980497
+human-2000026,zh-CN,Google Translate,Human,-220.54633263020827
+human-2000026,zh-CN,Claude Haiku 5.5,Human,-234.6688170046897
+human-2000026,zh-CN,GPT-6.1 Terra,Human,-212.0590118608337
+human-2000027,zh-CN,Google Translate,Human,-109.92752201447205
+human-2000027,zh-CN,Claude Haiku 5.5,Human,-104.27008743998051
+human-2000027,zh-CN,GPT-6.1 Terra,Mixed,-130.5588312899963
+human-2000028,zh-CN,Google Translate,Mixed,-211.70526989934422
+human-2000028,zh-CN,Claude Haiku 5.5,Mixed,-200.9233428498864
+human-2000028,zh-CN,GPT-6.1 Terra,Mixed,-166.5015466229286
+human-2000029,zh-CN,Google Translate,Human,-139.842004691931
+human-2000029,zh-CN,Claude Haiku 5.5,Human,-142.42305637641687
+human-2000029,zh-CN,GPT-6.1 Terra,Mixed,-131.10844663622717
+human-2000030,zh-CN,Google Translate,Human,-168.49784177118724
+human-2000030,zh-CN,Claude Haiku 5.5,Mixed,-214.69688524896193
+human-2000030,zh-CN,GPT-6.1 Terra,Mixed,-13.276383157163016
+human-2000031,zh-CN,Google Translate,Human,-81.38310025742584
+human-2000031,zh-CN,Claude Haiku 5.5,Human,-68.00761126276669
+human-2000031,zh-CN,GPT-6.1 Terra,Human,-79.73350057920918
+human-2000032,zh-CN,Google Translate,Human,-48.22853572975217
+human-2000032,zh-CN,Claude Haiku 5.5,Human,-89.4446909019268
+human-2000032,zh-CN,GPT-6.1 Terra,Mixed,-46.36861184269536
+human-2000033,zh-CN,Google Translate,Human,-127.48768186651762
+human-2000033,zh-CN,Claude Haiku 5.5,Human,-102.36997819764349
+human-2000033,zh-CN,GPT-6.1 Terra,Mixed,-159.4560318898678
+human-2000034,zh-CN,Google Translate,Human,-180.9275668803373
+human-2000034,zh-CN,Claude Haiku 5.5,Human,-172.49117509178885
+human-2000034,zh-CN,GPT-6.1 Terra,Mixed,-134.82140095868257
+human-2000035,zh-CN,Google Translate,Human,-31.428766730172157
+human-2000035,zh-CN,Claude Haiku 5.5,Mixed,41.696965595771076
+human-2000035,zh-CN,GPT-6.1 Terra,Mixed,77.13505177990271
+human-2000036,zh-CN,Google Translate,Human,-207.63439766039917
+human-2000036,zh-CN,Claude Haiku 5.5,Human,-181.00147354851086
+human-2000036,zh-CN,GPT-6.1 Terra,Human,-131.6118245837629
+human-2000037,zh-CN,Google Translate,Human,23.304178675855212
+human-2000037,zh-CN,Claude Haiku 5.5,Human,4.383467001096724
+human-2000037,zh-CN,GPT-6.1 Terra,Mixed,45.57181123969033
+human-2000038,zh-CN,Google Translate,Human,-67.2860301611737
+human-2000038,zh-CN,Claude Haiku 5.5,Human,-56.65681342737113
+human-2000038,zh-CN,GPT-6.1 Terra,Human,-63.34312790454106
+human-2000039,zh-CN,Google Translate,Human,-82.35874321363173
+human-2000039,zh-CN,Claude Haiku 5.5,Human,-66.42686592097111
+human-2000039,zh-CN,GPT-6.1 Terra,Human,-57.428739633252206
+human-2000040,zh-CN,Google Translate,Mixed,-157.99729974300274
+human-2000040,zh-CN,Claude Haiku 5.5,Human,-221.15748517694823
+human-2000040,zh-CN,GPT-6.1 Terra,Mixed,-105.42152753631359
+human-2000041,zh-CN,Google Translate,Human,-148.09514258847503
+human-2000041,zh-CN,Claude Haiku 5.5,Human,-84.17859474485847
+human-2000041,zh-CN,GPT-6.1 Terra,Mixed,-40.482175026629456
+human-2000042,zh-CN,Google Translate,Mixed,-52.24842144889091
+human-2000042,zh-CN,Claude Haiku 5.5,Mixed,9.6390258347828
+human-2000042,zh-CN,GPT-6.1 Terra,Mixed,23.203064870519945
+human-2000043,zh-CN,Google Translate,Human,-151.55584384866265
+human-2000043,zh-CN,Claude Haiku 5.5,Human,-140.87803602314466
+human-2000043,zh-CN,GPT-6.1 Terra,Human,-147.97857419302176
+human-2000044,zh-CN,Google Translate,Human,-113.22424497507853
+human-2000044,zh-CN,Claude Haiku 5.5,Human,-140.83886099834308
+human-2000044,zh-CN,GPT-6.1 Terra,Human,20.05051631988009
+human-2000045,zh-CN,Google Translate,Human,-146.79573285153123
+human-2000045,zh-CN,Claude Haiku 5.5,Human,-140.87947713522513
+human-2000045,zh-CN,GPT-6.1 Terra,Human,-38.87297962433061
+human-2000046,zh-CN,Google Translate,Human,-43.0965140939537
+human-2000046,zh-CN,Claude Haiku 5.5,Human,-128.15815553754496
+human-2000046,zh-CN,GPT-6.1 Terra,Mixed,-5.437993062391551
+human-2000047,zh-CN,Google Translate,Human,-122.5140239357424
+human-2000047,zh-CN,Claude Haiku 5.5,Human,-91.73771824177747
+human-2000047,zh-CN,GPT-6.1 Terra,Mixed,-54.606822558948
+human-2000048,zh-CN,Google Translate,Mixed,-133.05182111381578
+human-2000048,zh-CN,Claude Haiku 5.5,Mixed,-96.84224847113079
+human-2000048,zh-CN,GPT-6.1 Terra,Mixed,-103.58904947362359
+human-2000049,zh-CN,Google Translate,Human,-143.07962216295164
+human-2000049,zh-CN,Claude Haiku 5.5,Human,-147.69400834212087
+human-2000049,zh-CN,GPT-6.1 Terra,Human,-108.69870323604593
+human-2000050,zh-CN,Google Translate,Human,-180.35098017125847
+human-2000050,zh-CN,Claude Haiku 5.5,Human,-122.21177616802422
+human-2000050,zh-CN,GPT-6.1 Terra,Mixed,-83.40921839191986
+human-2000051,zh-CN,Google Translate,Human,-203.13271649556717
+human-2000051,zh-CN,Claude Haiku 5.5,Human,-190.12776170461382
+human-2000051,zh-CN,GPT-6.1 Terra,Mixed,-140.32387306129283
+human-2000052,zh-CN,Google Translate,Human,-258.06201331952275
+human-2000052,zh-CN,Claude Haiku 5.5,Human,-240.63779736533928
+human-2000052,zh-CN,GPT-6.1 Terra,Mixed,-187.9442410631558
+human-2000053,zh-CN,Google Translate,Human,-178.295871101224
+human-2000053,zh-CN,Claude Haiku 5.5,Human,-150.1423915693424
+human-2000053,zh-CN,GPT-6.1 Terra,Mixed,122.05220402626288
+human-2000054,zh-CN,Google Translate,Mixed,-117.89646798464541
+human-2000054,zh-CN,Claude Haiku 5.5,Human,-141.796742441084
+human-2000054,zh-CN,GPT-6.1 Terra,Mixed,-96.71534723403897
+human-2000055,zh-CN,Google Translate,Human,-82.78123360889889
+human-2000055,zh-CN,Claude Haiku 5.5,Human,-60.061970517579184
+human-2000055,zh-CN,GPT-6.1 Terra,Mixed,-105.00587829270874
+human-2000056,zh-CN,Google Translate,Human,-191.15422847126553
+human-2000056,zh-CN,Claude Haiku 5.5,Human,-169.14612842206958
+human-2000056,zh-CN,GPT-6.1 Terra,Mixed,-139.88801962232185
+human-2000057,zh-CN,Google Translate,Human,-109.87145606280228
+human-2000057,zh-CN,Claude Haiku 5.5,Human,-41.42307069901186
+human-2000057,zh-CN,GPT-6.1 Terra,Human,-73.06303241677294
+human-2000058,zh-CN,Google Translate,Human,-72.01470129064244
+human-2000058,zh-CN,Claude Haiku 5.5,Human,-104.25586726369247
+human-2000058,zh-CN,GPT-6.1 Terra,Mixed,-70.75128808693071
+human-2000059,zh-CN,Google Translate,Mixed,37.79189223673838
+human-2000059,zh-CN,Claude Haiku 5.5,Human,-87.73208705917908
+human-2000059,zh-CN,GPT-6.1 Terra,Mixed,3.032402294196996
+human-2000060,zh-CN,Google Translate,Human,-119.55523077210017
+human-2000060,zh-CN,Claude Haiku 5.5,Human,-143.65529698187106
+human-2000060,zh-CN,GPT-6.1 Terra,Mixed,-111.47875426275992
+human-2000061,zh-CN,Google Translate,Human,56.876845758799355
+human-2000061,zh-CN,Claude Haiku 5.5,Human,-25.634283167429487
+human-2000061,zh-CN,GPT-6.1 Terra,Mixed,36.5945722784884
+human-2000062,zh-CN,Google Translate,Human,-73.2106712436405
+human-2000062,zh-CN,Claude Haiku 5.5,Human,-185.11655274259365
+human-2000062,zh-CN,GPT-6.1 Terra,Human,-67.26901631239932
+human-2000063,zh-CN,Google Translate,AI,-95.68089017422263
+human-2000063,zh-CN,Claude Haiku 5.5,Human,-116.3282585171998
+human-2000063,zh-CN,GPT-6.1 Terra,Mixed,-45.83247729586333
+human-2000064,zh-CN,Google Translate,Human,-57.402506467921285
+human-2000064,zh-CN,Claude Haiku 5.5,Human,-154.60440524833544
+human-2000064,zh-CN,GPT-6.1 Terra,Mixed,-65.13124399645109
+human-2000065,zh-CN,Google Translate,Mixed,-69.54626282133945
+human-2000065,zh-CN,Claude Haiku 5.5,Human,-117.86067580764251
+human-2000065,zh-CN,GPT-6.1 Terra,Mixed,10.130696347712943
+human-2000066,zh-CN,Google Translate,Human,27.548515176157867
+human-2000066,zh-CN,Claude Haiku 5.5,Human,-8.672133499554091
+human-2000066,zh-CN,GPT-6.1 Terra,Human,-27.902320726173876
+human-2000067,zh-CN,Google Translate,Human,-22.677101628617123
+human-2000067,zh-CN,Claude Haiku 5.5,Human,-109.42673370267485
+human-2000067,zh-CN,GPT-6.1 Terra,Human,-95.44514472108588
+human-2000068,zh-CN,Google Translate,Human,-83.89278095633273
+human-2000068,zh-CN,Claude Haiku 5.5,Human,-131.87811047521606
+human-2000068,zh-CN,GPT-6.1 Terra,Mixed,-114.19625130405085
+human-2000069,zh-CN,Google Translate,Human,-186.42054860788215
+human-2000069,zh-CN,Claude Haiku 5.5,Human,-243.92415259882793
+human-2000069,zh-CN,GPT-6.1 Terra,Human,-181.41102613412176
+human-2000070,zh-CN,Google Translate,Human,-201.77630119308742
+human-2000070,zh-CN,Claude Haiku 5.5,Human,-237.69521335889272
+human-2000070,zh-CN,GPT-6.1 Terra,AI,-188.41122143716257
+human-2000071,zh-CN,Google Translate,Human,-36.60637902981599
+human-2000071,zh-CN,Claude Haiku 5.5,Mixed,15.113521363896016
+human-2000071,zh-CN,GPT-6.1 Terra,Mixed,62.741933258463796
+human-2000072,zh-CN,Google Translate,Human,-115.84713425210523
+human-2000072,zh-CN,Claude Haiku 5.5,Human,-175.1410194169606
+human-2000072,zh-CN,GPT-6.1 Terra,Human,-113.44051650021825
+human-2000073,zh-CN,Google Translate,Human,-94.30755611514283
+human-2000073,zh-CN,Claude Haiku 5.5,Human,-54.496322730032176
+human-2000073,zh-CN,GPT-6.1 Terra,Human,-12.98070146716893
+human-2000074,zh-CN,Google Translate,Human,65.21917594323479
+human-2000074,zh-CN,Claude Haiku 5.5,Human,-127.67640701897041
+human-2000074,zh-CN,GPT-6.1 Terra,Mixed,-63.06636620586998
+human-2000075,zh-CN,Google Translate,AI,-49.551473744414544
+human-2000075,zh-CN,Claude Haiku 5.5,Mixed,-33.66710769553272
+human-2000075,zh-CN,GPT-6.1 Terra,Mixed,-56.43201897676089
+human-2000076,zh-CN,Google Translate,Human,-95.67172021370317
+human-2000076,zh-CN,Claude Haiku 5.5,Human,-165.08369587184177
+human-2000076,zh-CN,GPT-6.1 Terra,Mixed,-110.40652100360035
+human-2000077,zh-CN,Google Translate,Human,-146.24244509155696
+human-2000077,zh-CN,Claude Haiku 5.5,Human,-121.80113023420624
+human-2000077,zh-CN,GPT-6.1 Terra,Human,-92.3290195888317
+human-2000078,zh-CN,Google Translate,Human,-156.7865848308058
+human-2000078,zh-CN,Claude Haiku 5.5,Human,-166.9539509858007
+human-2000078,zh-CN,GPT-6.1 Terra,Human,-155.94643710307176
+human-2000079,zh-CN,Google Translate,Human,-144.2514042642857
+human-2000079,zh-CN,Claude Haiku 5.5,Human,-209.08027850967233
+human-2000079,zh-CN,GPT-6.1 Terra,Human,-23.48405796163558
+human-2000080,zh-CN,Google Translate,Human,-142.9547073511381
+human-2000080,zh-CN,Claude Haiku 5.5,Human,-207.30730178863024
+human-2000080,zh-CN,GPT-6.1 Terra,Mixed,-157.15754435179693
+human-2000081,zh-CN,Google Translate,Human,-273.89028315026064
+human-2000081,zh-CN,Claude Haiku 5.5,Human,-234.55762011741035
+human-2000081,zh-CN,GPT-6.1 Terra,Mixed,-214.4696599733239
+human-2000082,zh-CN,Google Translate,Human,-97.07525405297356
+human-2000082,zh-CN,Claude Haiku 5.5,Human,-90.20203431092477
+human-2000082,zh-CN,GPT-6.1 Terra,Mixed,-77.4566105431429
+human-2000083,zh-CN,Google Translate,Human,-71.49522077116191
+human-2000083,zh-CN,Claude Haiku 5.5,Human,-127.38537228631344
+human-2000083,zh-CN,GPT-6.1 Terra,Mixed,-36.117635393576535
+human-2000084,zh-CN,Google Translate,Mixed,17.216918857029896
+human-2000084,zh-CN,Claude Haiku 5.5,Human,-96.643182262407
+human-2000084,zh-CN,GPT-6.1 Terra,Human,-99.03759207601937
+human-2000085,zh-CN,Google Translate,Human,-104.34287523704407
+human-2000085,zh-CN,Claude Haiku 5.5,Human,-97.14692385904704
+human-2000085,zh-CN,GPT-6.1 Terra,Mixed,-90.71582854622513
+human-2000086,zh-CN,Google Translate,Human,-70.53552614668158
+human-2000086,zh-CN,Claude Haiku 5.5,Mixed,-120.49922550550372
+human-2000086,zh-CN,GPT-6.1 Terra,Mixed,-70.27679784387824
+human-2000087,zh-CN,Google Translate,Human,-185.31093065608593
+human-2000087,zh-CN,Claude Haiku 5.5,Human,-240.3285746273942
+human-2000087,zh-CN,GPT-6.1 Terra,Human,-159.39952847951125
+human-2000088,zh-CN,Google Translate,Mixed,-248.33391299291867
+human-2000088,zh-CN,Claude Haiku 5.5,Human,-239.14261500686058
+human-2000088,zh-CN,GPT-6.1 Terra,Mixed,-154.99543805175003
+human-2000089,zh-CN,Google Translate,Human,-178.98486305532472
+human-2000089,zh-CN,Claude Haiku 5.5,Human,-148.17179475354928
+human-2000089,zh-CN,GPT-6.1 Terra,Mixed,-53.56644268415599
+human-2000090,zh-CN,Google Translate,Human,-26.57281641684264
+human-2000090,zh-CN,Claude Haiku 5.5,Human,-61.20049030073231
+human-2000090,zh-CN,GPT-6.1 Terra,Mixed,-77.78251382558177
+human-2000091,zh-CN,Google Translate,Human,-126.48858213222334
+human-2000091,zh-CN,Claude Haiku 5.5,Human,-140.82856675007753
+human-2000091,zh-CN,GPT-6.1 Terra,Human,-150.2972306916474
+human-2000092,zh-CN,Google Translate,Human,-94.69665496288737
+human-2000092,zh-CN,Claude Haiku 5.5,Human,-94.68582737547162
+human-2000092,zh-CN,GPT-6.1 Terra,Mixed,-12.52113451879988
+human-2000093,zh-CN,Google Translate,Human,-138.7806647432573
+human-2000093,zh-CN,Claude Haiku 5.5,Human,-156.9376381078963
+human-2000093,zh-CN,GPT-6.1 Terra,Mixed,-72.42588431052111
+human-2000094,zh-CN,Google Translate,Human,-111.01098735640342
+human-2000094,zh-CN,Claude Haiku 5.5,Human,-129.38492327580926
+human-2000094,zh-CN,GPT-6.1 Terra,Mixed,-65.9601906716232
+human-2000095,zh-CN,Google Translate,Human,-122.4167130986828
+human-2000095,zh-CN,Claude Haiku 5.5,Human,-111.7285674552201
+human-2000095,zh-CN,GPT-6.1 Terra,Mixed,-33.17164949101583
+human-2000096,zh-CN,Google Translate,Mixed,-213.69556944209887
+human-2000096,zh-CN,Claude Haiku 5.5,Mixed,-188.73708902097457
+human-2000096,zh-CN,GPT-6.1 Terra,Mixed,-184.7180898561
+human-2000097,zh-CN,Google Translate,Human,-98.18727381615614
+human-2000097,zh-CN,Claude Haiku 5.5,Human,-73.81838328300368
+human-2000097,zh-CN,GPT-6.1 Terra,Mixed,-90.97153062483025
+human-2000098,zh-CN,Google Translate,Human,59.30731003136889
+human-2000098,zh-CN,Claude Haiku 5.5,Human,22.283352274770337
+human-2000098,zh-CN,GPT-6.1 Terra,Mixed,-4.323224844359632
+human-2000099,zh-CN,Google Translate,Human,-117.8924402507954
+human-2000099,zh-CN,Claude Haiku 5.5,Human,-90.81135200834578
+human-2000099,zh-CN,GPT-6.1 Terra,Mixed,-88.32777834731608
+human-2000100,zh-CN,Google Translate,Human,-221.62191813761956
+human-2000100,zh-CN,Claude Haiku 5.5,Human,-215.76860493260574
+human-2000100,zh-CN,GPT-6.1 Terra,Human,-171.80022953091384
+human-4000001,ja,Google Translate,Human,-157.29928162107493
+human-4000001,ja,Claude Haiku 5.5,Human,-178.04345209339067
+human-4000001,ja,GPT-6.1 Terra,Mixed,-115.79517754033894
+human-4000002,ja,Google Translate,Human,-161.02030086227973
+human-4000002,ja,Claude Haiku 5.5,Human,-154.18765378617556
+human-4000002,ja,GPT-6.1 Terra,Human,-97.43158924915082
+human-4000003,ja,Google Translate,Human,-137.18426419134542
+human-4000003,ja,Claude Haiku 5.5,Mixed,-138.3335015380141
+human-4000003,ja,GPT-6.1 Terra,Mixed,-137.97975689492097
+human-4000004,ja,Google Translate,Human,-282.8481785754535
+human-4000004,ja,Claude Haiku 5.5,Human,-133.69394280532327
+human-4000004,ja,GPT-6.1 Terra,Mixed,-177.18377877550938
+human-4000005,ja,Google Translate,Human,-24.141075555763496
+human-4000005,ja,Claude Haiku 5.5,Human,-145.56038437638142
+human-4000005,ja,GPT-6.1 Terra,Human,-77.98733797641802
+human-4000006,ja,Google Translate,Human,-81.92591839212501
+human-4000006,ja,Claude Haiku 5.5,Human,-132.3705794008013
+human-4000006,ja,GPT-6.1 Terra,Mixed,-97.34621050342302
+human-4000007,ja,Google Translate,Human,-204.41477234420893
+human-4000007,ja,Claude Haiku 5.5,Human,-248.8929337454845
+human-4000007,ja,GPT-6.1 Terra,Human,-101.91213605478168
+human-4000008,ja,Google Translate,Human,-114.20084847678962
+human-4000008,ja,Claude Haiku 5.5,Human,-184.6493534601783
+human-4000008,ja,GPT-6.1 Terra,Human,-152.3710229882219
+human-4000009,ja,Google Translate,Human,-276.81309093416485
+human-4000009,ja,Claude Haiku 5.5,Mixed,-222.1855809969204
+human-4000009,ja,GPT-6.1 Terra,Mixed,-219.32379294393633
+human-4000010,ja,Google Translate,Human,-82.19366641512386
+human-4000010,ja,Claude Haiku 5.5,Human,-98.89028137812923
+human-4000010,ja,GPT-6.1 Terra,Mixed,-115.49375465527933
+human-4000011,ja,Google Translate,AI,-289.30781007311293
+human-4000011,ja,Claude Haiku 5.5,Human,-255.78102850261143
+human-4000011,ja,GPT-6.1 Terra,Mixed,-233.8153779021584
+human-4000012,ja,Google Translate,Human,-229.4488995044296
+human-4000012,ja,Claude Haiku 5.5,Human,-231.66504314573478
+human-4000012,ja,GPT-6.1 Terra,Mixed,-174.711781096156
+human-4000013,ja,Google Translate,AI,-224.88248175388216
+human-4000013,ja,Claude Haiku 5.5,Human,-206.33644406107416
+human-4000013,ja,GPT-6.1 Terra,Mixed,-166.54784845536852
+human-4000014,ja,Google Translate,Human,-182.70332413702448
+human-4000014,ja,Claude Haiku 5.5,Human,-169.38711750067944
+human-4000014,ja,GPT-6.1 Terra,Mixed,-181.18042428197424
+human-4000015,ja,Google Translate,Mixed,-287.72187657111056
+human-4000015,ja,Claude Haiku 5.5,AI,-192.92307521705524
+human-4000015,ja,GPT-6.1 Terra,Mixed,-229.43409390059662
+human-4000016,ja,Google Translate,Human,-168.9393942084265
+human-4000016,ja,Claude Haiku 5.5,Human,-201.04305930223143
+human-4000016,ja,GPT-6.1 Terra,Mixed,-135.6288752282987
+human-4000017,ja,Google Translate,Human,-297.54739181671545
+human-4000017,ja,Claude Haiku 5.5,Human,-234.87895674488345
+human-4000017,ja,GPT-6.1 Terra,Human,-282.0092753705824
+human-4000018,ja,Google Translate,Mixed,-132.90268804685223
+human-4000018,ja,Claude Haiku 5.5,Mixed,-169.0560055825738
+human-4000018,ja,GPT-6.1 Terra,Human,-154.24677269251103
+human-4000019,ja,Google Translate,Human,-265.426094735021
+human-4000019,ja,Claude Haiku 5.5,Human,-248.36332365355835
+human-4000019,ja,GPT-6.1 Terra,Mixed,-272.1818851442912
+human-4000020,ja,Google Translate,Human,-83.85829248205971
+human-4000020,ja,Claude Haiku 5.5,Human,-74.16336823427386
+human-4000020,ja,GPT-6.1 Terra,Human,-5.577348391254784
+human-4000021,ja,Google Translate,Human,-346.17000869662365
+human-4000021,ja,Claude Haiku 5.5,Human,-292.8049293419375
+human-4000021,ja,GPT-6.1 Terra,Mixed,-338.9769232021544
+human-4000022,ja,Google Translate,Mixed,-160.39976836877884
+human-4000022,ja,Claude Haiku 5.5,Human,-189.3547005966955
+human-4000022,ja,GPT-6.1 Terra,Mixed,-86.26879193324197
+human-4000023,ja,Google Translate,Mixed,-172.9887272646684
+human-4000023,ja,Claude Haiku 5.5,Human,-196.8838886598298
+human-4000023,ja,GPT-6.1 Terra,Mixed,-154.94544334443964
+human-4000024,ja,Google Translate,AI,-262.1124998900504
+human-4000024,ja,Claude Haiku 5.5,AI,-212.66667249788864
+human-4000024,ja,GPT-6.1 Terra,Mixed,-196.89393686585734
+human-4000025,ja,Google Translate,Human,-250.512123279111
+human-4000025,ja,Claude Haiku 5.5,Mixed,-193.3278976805057
+human-4000025,ja,GPT-6.1 Terra,Mixed,-220.53898062887527
+human-4000026,ja,Google Translate,Human,-187.81322432901544
+human-4000026,ja,Claude Haiku 5.5,Human,-186.54136681971374
+human-4000026,ja,GPT-6.1 Terra,Mixed,-173.97187566160991
+human-4000027,ja,Google Translate,Human,-66.23682250391408
+human-4000027,ja,Claude Haiku 5.5,Human,-40.7150329133684
+human-4000027,ja,GPT-6.1 Terra,Mixed,-33.384251923730254
+human-4000028,ja,Google Translate,Human,-311.48787234276085
+human-4000028,ja,Claude Haiku 5.5,Human,-311.2386352514185
+human-4000028,ja,GPT-6.1 Terra,Human,-112.2489768190356
+human-4000029,ja,Google Translate,Mixed,-230.33770684347735
+human-4000029,ja,Claude Haiku 5.5,Human,-214.69994025953582
+human-4000029,ja,GPT-6.1 Terra,Mixed,-170.7100151933296
+human-4000030,ja,Google Translate,Mixed,-312.54041931871404
+human-4000030,ja,Claude Haiku 5.5,Human,-316.0239873597439
+human-4000030,ja,GPT-6.1 Terra,Mixed,-258.37196221462347
+human-4000031,ja,Google Translate,Human,-172.14060356864965
+human-4000031,ja,Claude Haiku 5.5,Mixed,-209.38008671428025
+human-4000031,ja,GPT-6.1 Terra,Mixed,-154.34860680263014
+human-4000032,ja,Google Translate,Human,-214.52676064625297
+human-4000032,ja,Claude Haiku 5.5,Human,-203.72241678522954
+human-4000032,ja,GPT-6.1 Terra,Mixed,-170.8845085171322
+human-4000033,ja,Google Translate,Human,-178.22596347857123
+human-4000033,ja,Claude Haiku 5.5,Human,-176.27966693652618
+human-4000033,ja,GPT-6.1 Terra,Human,-179.58335415676368
+human-4000034,ja,Google Translate,Human,-103.69930911055532
+human-4000034,ja,Claude Haiku 5.5,Human,-112.41078924055344
+human-4000034,ja,GPT-6.1 Terra,Mixed,-96.81208694149306
+human-4000035,ja,Google Translate,Human,-64.34951901156329
+human-4000035,ja,Claude Haiku 5.5,Human,-43.58797820099801
+human-4000035,ja,GPT-6.1 Terra,Mixed,-0.6301956321641775
+human-4000036,ja,Google Translate,AI,-271.8651917808091
+human-4000036,ja,Claude Haiku 5.5,Human,-247.18222094832527
+human-4000036,ja,GPT-6.1 Terra,Mixed,-229.82301860438247
+human-4000037,ja,Google Translate,Human,-103.07766007099255
+human-4000037,ja,Claude Haiku 5.5,Human,22.837479049342793
+human-4000037,ja,GPT-6.1 Terra,Human,-34.71366898961015
+human-4000038,ja,Google Translate,Human,-246.30295057889168
+human-4000038,ja,Claude Haiku 5.5,Human,-237.31092765392037
+human-4000038,ja,GPT-6.1 Terra,Human,-199.32604409494297
+human-4000039,ja,Google Translate,AI,-184.35237738697344
+human-4000039,ja,Claude Haiku 5.5,Human,-195.6863501484797
+human-4000039,ja,GPT-6.1 Terra,Mixed,-193.44383367587238
+human-4000040,ja,Google Translate,Human,-107.36152500955919
+human-4000040,ja,Claude Haiku 5.5,Human,-108.67023623189166
+human-4000040,ja,GPT-6.1 Terra,Human,-145.5613926944767
+human-4000041,ja,Google Translate,Human,-248.18357641997886
+human-4000041,ja,Claude Haiku 5.5,Human,-184.9739419246951
+human-4000041,ja,GPT-6.1 Terra,Mixed,-191.42307069901187
+human-4000042,ja,Google Translate,Human,-272.8178455148393
+human-4000042,ja,Claude Haiku 5.5,Human,-259.89838992904805
+human-4000042,ja,GPT-6.1 Terra,Mixed,-184.1930540350329
+human-4000043,ja,Google Translate,Human,-169.81106677837352
+human-4000043,ja,Claude Haiku 5.5,Human,-174.94427177854797
+human-4000043,ja,GPT-6.1 Terra,Mixed,-133.20772395425334
+human-4000044,ja,Google Translate,Human,-144.44838172432287
+human-4000044,ja,Claude Haiku 5.5,Human,-218.2094994198415
+human-4000044,ja,GPT-6.1 Terra,Mixed,-117.06879126529091
+human-4000045,ja,Google Translate,Human,-113.18942084494023
+human-4000045,ja,Claude Haiku 5.5,Human,-113.08426391192921
+human-4000045,ja,GPT-6.1 Terra,Human,-113.82960854395145
+human-4000046,ja,Google Translate,Mixed,-182.50228066549897
+human-4000046,ja,Claude Haiku 5.5,Human,-183.04405834265106
+human-4000046,ja,GPT-6.1 Terra,Mixed,-214.0144706469692
+human-4000047,ja,Google Translate,Mixed,16.656639445915694
+human-4000047,ja,Claude Haiku 5.5,Mixed,-76.7513762159966
+human-4000047,ja,GPT-6.1 Terra,Human,-51.47600333796004
+human-4000048,ja,Google Translate,Mixed,-15.702740960924064
+human-4000048,ja,Claude Haiku 5.5,Mixed,-143.37861756360377
+human-4000048,ja,GPT-6.1 Terra,Mixed,-155.44774160023616
+human-4000049,ja,Google Translate,Human,-155.3693051835446
+human-4000049,ja,Claude Haiku 5.5,Human,-155.2597223985668
+human-4000049,ja,GPT-6.1 Terra,Mixed,-128.46940096820873
+human-4000050,ja,Google Translate,Human,-217.87312818983662
+human-4000050,ja,Claude Haiku 5.5,Human,-202.11127531708624
+human-4000050,ja,GPT-6.1 Terra,Mixed,-138.98570217730597
+human-4000051,ja,Google Translate,Human,-159.34201001188524
+human-4000051,ja,Claude Haiku 5.5,Mixed,-129.90743074272496
+human-4000051,ja,GPT-6.1 Terra,Mixed,-128.77553586302713
+human-4000052,ja,Google Translate,AI,-167.32996916813283
+human-4000052,ja,Claude Haiku 5.5,Human,-196.96962408237738
+human-4000052,ja,GPT-6.1 Terra,Mixed,-161.87616737985195
+human-4000053,ja,Google Translate,Human,-18.412494038283516
+human-4000053,ja,Claude Haiku 5.5,Human,-125.05266083135855
+human-4000053,ja,GPT-6.1 Terra,Human,-107.1127670903889
+human-4000054,ja,Google Translate,Human,-79.23703143578115
+human-4000054,ja,Claude Haiku 5.5,Mixed,-135.50800404790763
+human-4000054,ja,GPT-6.1 Terra,Mixed,-135.23230643202254
+human-4000055,ja,Google Translate,Human,-143.80603940767233
+human-4000055,ja,Claude Haiku 5.5,Human,-152.97302806368887
+human-4000055,ja,GPT-6.1 Terra,Human,-144.98783498988627
+human-4000056,ja,Google Translate,Mixed,-191.4142368379238
+human-4000056,ja,Claude Haiku 5.5,Human,-126.21245472186925
+human-4000056,ja,GPT-6.1 Terra,Mixed,-135.6605671700552
+human-4000057,ja,Google Translate,AI,-184.60966299008174
+human-4000057,ja,Claude Haiku 5.5,Human,-217.64781191061718
+human-4000057,ja,GPT-6.1 Terra,Mixed,-131.4969799615839
+human-4000058,ja,Google Translate,Human,-174.1277344886341
+human-4000058,ja,Claude Haiku 5.5,Human,-181.23128898820352
+human-4000058,ja,GPT-6.1 Terra,Mixed,-168.04884430620962
+human-4000059,ja,Google Translate,Human,-114.47887778931215
+human-4000059,ja,Claude Haiku 5.5,Human,-82.81511976412
+human-4000059,ja,GPT-6.1 Terra,Human,-26.965006094680053
+human-4000060,ja,Google Translate,Human,-81.95126401348807
+human-4000060,ja,Claude Haiku 5.5,Human,-178.48393525376989
+human-4000060,ja,GPT-6.1 Terra,Human,-34.69601290418433
+human-4000061,ja,Google Translate,Human,35.858923161063885
+human-4000061,ja,Claude Haiku 5.5,Human,-82.02294728825116
+human-4000061,ja,GPT-6.1 Terra,Human,-6.811942016101432
+human-4000062,ja,Google Translate,Human,-116.69583537395044
+human-4000062,ja,Claude Haiku 5.5,Human,-136.0524892222357
+human-4000062,ja,GPT-6.1 Terra,Mixed,-123.61862958228522
+human-4000063,ja,Google Translate,Human,-88.22620041970778
+human-4000063,ja,Claude Haiku 5.5,Human,-113.99597444554306
+human-4000063,ja,GPT-6.1 Terra,Human,-121.35092360927804
+human-4000064,ja,Google Translate,Human,-209.83246083795015
+human-4000064,ja,Claude Haiku 5.5,Human,-156.85623433863321
+human-4000064,ja,GPT-6.1 Terra,Human,-139.19145285714137
+human-4000065,ja,Google Translate,Human,-125.53990818427037
+human-4000065,ja,Claude Haiku 5.5,Human,-129.23636228134913
+human-4000065,ja,GPT-6.1 Terra,Human,-113.33618682265426
+human-4000066,ja,Google Translate,Human,-138.1990460220179
+human-4000066,ja,Claude Haiku 5.5,Human,-172.81663849716
+human-4000066,ja,GPT-6.1 Terra,Mixed,-26.015658126228466
+human-4000067,ja,Google Translate,Human,-231.36853583376063
+human-4000067,ja,Claude Haiku 5.5,Human,-300.7358489094279
+human-4000067,ja,GPT-6.1 Terra,Human,-210.19686766633743
+human-4000068,ja,Google Translate,Human,-216.32852946788523
+human-4000068,ja,Claude Haiku 5.5,Human,-214.8679744610416
+human-4000068,ja,GPT-6.1 Terra,Human,-151.53167554445878
+human-4000069,ja,Google Translate,Human,-126.54175318611537
+human-4000069,ja,Claude Haiku 5.5,Human,-118.77239573175348
+human-4000069,ja,GPT-6.1 Terra,Human,-60.459511566438636
+human-4000070,ja,Google Translate,Human,-151.68345652770822
+human-4000070,ja,Claude Haiku 5.5,Human,-162.24153798215684
+human-4000070,ja,GPT-6.1 Terra,Human,-111.79267106861221
+human-4000071,ja,Google Translate,Human,-164.74786913455682
+human-4000071,ja,Claude Haiku 5.5,Human,-126.96825946145142
+human-4000071,ja,GPT-6.1 Terra,Human,-103.05064655072563
+human-4000072,ja,Google Translate,Human,-200.44644728646574
+human-4000072,ja,Claude Haiku 5.5,Human,-184.40184812742746
+human-4000072,ja,GPT-6.1 Terra,Human,-163.23594001836278
+human-4000073,ja,Google Translate,Mixed,-199.6198391479404
+human-4000073,ja,Claude Haiku 5.5,Human,-203.30704780510388
+human-4000073,ja,GPT-6.1 Terra,Mixed,-133.301215045557
+human-4000074,ja,Google Translate,Human,-202.47184053826413
+human-4000074,ja,Claude Haiku 5.5,Human,-202.13731554980288
+human-4000074,ja,GPT-6.1 Terra,Mixed,-109.22487250081366
+human-4000075,ja,Google Translate,Human,-107.09172969153445
+human-4000075,ja,Claude Haiku 5.5,Human,-129.89355560561083
+human-4000075,ja,GPT-6.1 Terra,Mixed,-112.23765535903979
+human-4000076,ja,Google Translate,Human,-143.8566388611673
+human-4000076,ja,Claude Haiku 5.5,Human,-187.02636015598642
+human-4000076,ja,GPT-6.1 Terra,Human,-116.48563465252491
+human-4000077,ja,Google Translate,Human,-88.39157794346735
+human-4000077,ja,Claude Haiku 5.5,Human,-94.05972035503558
+human-4000077,ja,GPT-6.1 Terra,Mixed,-73.855203312551
+human-4000078,ja,Google Translate,Mixed,-94.42253346941567
+human-4000078,ja,Claude Haiku 5.5,Human,-168.85015001458038
+human-4000078,ja,GPT-6.1 Terra,Mixed,-133.84804731483808
+human-4000079,ja,Google Translate,Mixed,-54.940273968416406
+human-4000079,ja,Claude Haiku 5.5,Human,-65.19865048763307
+human-4000079,ja,GPT-6.1 Terra,Human,-105.77754594411572
+human-4000080,ja,Google Translate,Human,-107.636123439731
+human-4000080,ja,Claude Haiku 5.5,Human,-166.3419221347172
+human-4000080,ja,GPT-6.1 Terra,Mixed,-95.6330133583216
+human-4000081,ja,Google Translate,Human,-147.4768597248969
+human-4000081,ja,Claude Haiku 5.5,Human,-72.55241642888436
+human-4000081,ja,GPT-6.1 Terra,Mixed,-164.9455943223419
+human-4000082,ja,Google Translate,Human,-187.48555469034346
+human-4000082,ja,Claude Haiku 5.5,Human,-180.80170804676274
+human-4000082,ja,GPT-6.1 Terra,Human,-161.61038469086424
+human-4000083,ja,Google Translate,Human,-156.75141348804186
+human-4000083,ja,Claude Haiku 5.5,Human,-207.78759001362812
+human-4000083,ja,GPT-6.1 Terra,Mixed,-98.70598386427798
+human-4000084,ja,Google Translate,Human,-188.57373030278734
+human-4000084,ja,Claude Haiku 5.5,Human,-189.28486108589584
+human-4000084,ja,GPT-6.1 Terra,Human,-181.88841846559143
+human-4000085,ja,Google Translate,Human,-33.5408785317932
+human-4000085,ja,Claude Haiku 5.5,Human,-69.52611519549896
+human-4000085,ja,GPT-6.1 Terra,Human,-30.447451336295703
+human-4000086,ja,Google Translate,Mixed,-112.2563206408843
+human-4000086,ja,Claude Haiku 5.5,Human,-94.32562434672198
+human-4000086,ja,GPT-6.1 Terra,Mixed,-55.753990516657325
+human-4000087,ja,Google Translate,Human,-169.1166105262903
+human-4000087,ja,Claude Haiku 5.5,Human,-186.24949312578133
+human-4000087,ja,GPT-6.1 Terra,Human,-175.20225737005973
+human-4000088,ja,Google Translate,Human,-98.19628226674395
+human-4000088,ja,Claude Haiku 5.5,Human,-97.35352747157387
+human-4000088,ja,GPT-6.1 Terra,Human,-24.149796937107723
+human-4000089,ja,Google Translate,Human,-188.89943377174626
+human-4000089,ja,Claude Haiku 5.5,Human,-175.86760653776787
+human-4000089,ja,GPT-6.1 Terra,Mixed,-139.57714357314143
+human-4000090,ja,Google Translate,Human,-235.028097282722
+human-4000090,ja,Claude Haiku 5.5,Human,-188.25584153333045
+human-4000090,ja,GPT-6.1 Terra,Human,-147.10906435283695
+human-4000091,ja,Google Translate,Human,-201.63482766619745
+human-4000091,ja,Claude Haiku 5.5,Human,-142.7640415442788
+human-4000091,ja,GPT-6.1 Terra,Human,-124.94106236336847
+human-4000092,ja,Google Translate,Human,-78.24892426732288
+human-4000092,ja,Claude Haiku 5.5,Human,-147.03442336433753
+human-4000092,ja,GPT-6.1 Terra,Human,-47.125955579978914
+human-4000093,ja,Google Translate,Human,-206.1353508630852
+human-4000093,ja,Claude Haiku 5.5,Human,-135.47667428092174
+human-4000093,ja,GPT-6.1 Terra,Mixed,-86.97406391708319
+human-4000094,ja,Google Translate,Human,-190.39120112145616
+human-4000094,ja,Claude Haiku 5.5,Human,-97.12916473167968
+human-4000094,ja,GPT-6.1 Terra,Human,-93.1471244420685
+human-4000095,ja,Google Translate,Human,-141.45357987237816
+human-4000095,ja,Claude Haiku 5.5,Human,-164.84837245915932
+human-4000095,ja,GPT-6.1 Terra,Mixed,-118.5635053117949
+human-4000096,ja,Google Translate,Human,-74.85498531904528
+human-4000096,ja,Claude Haiku 5.5,Human,-80.78794435109226
+human-4000096,ja,GPT-6.1 Terra,Human,-90.14880023072791
+human-4000097,ja,Google Translate,Human,-149.95293911929124
+human-4000097,ja,Claude Haiku 5.5,Human,-145.0827965586421
+human-4000097,ja,GPT-6.1 Terra,Human,-105.01178808313324
+human-4000098,ja,Google Translate,Human,-17.94310743210187
+human-4000098,ja,Claude Haiku 5.5,Human,-50.956907530756816
+human-4000098,ja,GPT-6.1 Terra,Mixed,-61.50521538112889
+human-4000099,ja,Google Translate,Human,-211.9341568132476
+human-4000099,ja,Claude Haiku 5.5,Human,-187.51860875675462
+human-4000099,ja,GPT-6.1 Terra,Mixed,-208.13923677301068
+human-4000100,ja,Google Translate,Human,52.88406007870718
+human-4000100,ja,Claude Haiku 5.5,Human,28.59284204868702
+human-4000100,ja,GPT-6.1 Terra,Human,-17.190790765568412
+human-5000001,ko,Google Translate,Human,0.3199709214448361
+human-5000001,ko,Claude Haiku 5.5,Human,4.542943311864544
+human-5000001,ko,GPT-6.1 Terra,Mixed,-32.3803959349148
+human-5000002,ko,Google Translate,Human,-144.40018881898712
+human-5000002,ko,Claude Haiku 5.5,Human,-164.85521391333327
+human-5000002,ko,GPT-6.1 Terra,Mixed,-181.20938790545506
+human-5000003,ko,Google Translate,Human,-29.0745686436003
+human-5000003,ko,Claude Haiku 5.5,Human,-40.81061603475329
+human-5000003,ko,GPT-6.1 Terra,Human,-34.56239804638558
+human-5000004,ko,Google Translate,Human,-150.754682686788
+human-5000004,ko,Claude Haiku 5.5,Human,-145.19140330501799
+human-5000004,ko,GPT-6.1 Terra,Mixed,-93.37972233188918
+human-5000005,ko,Google Translate,Human,-238.75693570688384
+human-5000005,ko,Claude Haiku 5.5,Human,-166.60495712569383
+human-5000005,ko,GPT-6.1 Terra,Mixed,-130.75984630581033
+human-5000006,ko,Google Translate,Human,-322.5819767866321
+human-5000006,ko,Claude Haiku 5.5,Human,-214.30227166301268
+human-5000006,ko,GPT-6.1 Terra,Human,-229.3004388054734
+human-5000007,ko,Google Translate,Human,-133.95072244087214
+human-5000007,ko,Claude Haiku 5.5,Human,-175.23346912847683
+human-5000007,ko,GPT-6.1 Terra,Human,-152.50857008753582
+human-5000008,ko,Google Translate,Human,-212.26391868332334
+human-5000008,ko,Claude Haiku 5.5,Mixed,-188.92041018954285
+human-5000008,ko,GPT-6.1 Terra,Mixed,-119.1462257738964
+human-5000009,ko,Google Translate,Human,-324.67839336139645
+human-5000009,ko,Claude Haiku 5.5,Human,-311.0084594704471
+human-5000009,ko,GPT-6.1 Terra,Human,-287.93636834632525
+human-5000010,ko,Google Translate,Mixed,-162.1877284067629
+human-5000010,ko,Claude Haiku 5.5,Human,-137.12292639886752
+human-5000010,ko,GPT-6.1 Terra,Human,-62.91362924136975
+human-5000011,ko,Google Translate,Mixed,-92.86535809805949
+human-5000011,ko,Claude Haiku 5.5,Human,-105.81727548000848
+human-5000011,ko,GPT-6.1 Terra,Mixed,-58.62742964755684
+human-5000012,ko,Google Translate,Mixed,-269.48232360747704
+human-5000012,ko,Claude Haiku 5.5,Human,-219.91085977168987
+human-5000012,ko,GPT-6.1 Terra,Human,-197.61815330141707
+human-5000013,ko,Google Translate,Human,-195.07689037127574
+human-5000013,ko,Claude Haiku 5.5,Human,-172.21518400565438
+human-5000013,ko,GPT-6.1 Terra,Mixed,-66.6305753585713
+human-5000014,ko,Google Translate,Mixed,-161.4620617259061
+human-5000014,ko,Claude Haiku 5.5,Human,-138.93811166163346
+human-5000014,ko,GPT-6.1 Terra,Human,-120.80290044886934
+human-5000015,ko,Google Translate,AI,-135.64454695666882
+human-5000015,ko,Claude Haiku 5.5,Human,-104.2176568625074
+human-5000015,ko,GPT-6.1 Terra,Human,-126.89553779321044
+human-5000016,ko,Google Translate,Human,-248.62817990475622
+human-5000016,ko,Claude Haiku 5.5,Mixed,-273.74857597968554
+human-5000016,ko,GPT-6.1 Terra,Mixed,-166.34419103297623
+human-5000017,ko,Google Translate,Human,-45.3094457618575
+human-5000017,ko,Claude Haiku 5.5,Mixed,-76.03461739087071
+human-5000017,ko,GPT-6.1 Terra,Mixed,-73.8324942070269
+human-5000018,ko,Google Translate,Human,-140.1650358046133
+human-5000018,ko,Claude Haiku 5.5,Human,-181.56275323869443
+human-5000018,ko,GPT-6.1 Terra,Mixed,-62.556495820472854
+human-5000019,ko,Google Translate,Human,-115.98719355361794
+human-5000019,ko,Claude Haiku 5.5,Human,-121.86573717274277
+human-5000019,ko,GPT-6.1 Terra,Mixed,-103.86064788042202
+human-5000020,ko,Google Translate,Human,-154.01313726327194
+human-5000020,ko,Claude Haiku 5.5,Human,-104.16177305378534
+human-5000020,ko,GPT-6.1 Terra,Human,-30.39571576796839
+human-5000021,ko,Google Translate,Human,-170.19444469669418
+human-5000021,ko,Claude Haiku 5.5,Human,-175.96646942430294
+human-5000021,ko,GPT-6.1 Terra,Human,-149.31646704346917
+human-5000022,ko,Google Translate,Human,-86.11155171740631
+human-5000022,ko,Claude Haiku 5.5,Human,-90.73857999370372
+human-5000022,ko,GPT-6.1 Terra,Human,-74.72535431401774
+human-5000023,ko,Google Translate,Human,-195.05153719141452
+human-5000023,ko,Claude Haiku 5.5,Human,-186.47666353767443
+human-5000023,ko,GPT-6.1 Terra,Human,-103.87927410795514
+human-5000024,ko,Google Translate,Human,-188.85971743431435
+human-5000024,ko,Claude Haiku 5.5,Human,-199.4312562395122
+human-5000024,ko,GPT-6.1 Terra,Mixed,-166.94097582218012
+human-5000025,ko,Google Translate,Human,-246.89207198196658
+human-5000025,ko,Claude Haiku 5.5,Human,-240.15978953063347
+human-5000025,ko,GPT-6.1 Terra,Mixed,-196.6651626028027
+human-5000026,ko,Google Translate,Human,-214.06717856803976
+human-5000026,ko,Claude Haiku 5.5,Human,-218.68585025179036
+human-5000026,ko,GPT-6.1 Terra,Human,-176.79569165256387
+human-5000027,ko,Google Translate,Human,-108.60438761644987
+human-5000027,ko,Claude Haiku 5.5,Human,-146.67424703942316
+human-5000027,ko,GPT-6.1 Terra,Human,-129.86182524302953
+human-5000028,ko,Google Translate,Human,-138.95875419359945
+human-5000028,ko,Claude Haiku 5.5,Human,-145.53405488169452
+human-5000028,ko,GPT-6.1 Terra,Human,-126.5901631091364
+human-5000029,ko,Google Translate,Human,21.907866054351242
+human-5000029,ko,Claude Haiku 5.5,Human,-85.02897812293892
+human-5000029,ko,GPT-6.1 Terra,Mixed,-2.13134636490642
+human-5000030,ko,Google Translate,Human,-197.22921427855587
+human-5000030,ko,Claude Haiku 5.5,Human,-188.98262290573885
+human-5000030,ko,GPT-6.1 Terra,Human,-135.53443568166395
+human-5000031,ko,Google Translate,Human,-260.47690702541956
+human-5000031,ko,Claude Haiku 5.5,Human,-257.7465566593608
+human-5000031,ko,GPT-6.1 Terra,Human,-274.1293229454729
+human-5000032,ko,Google Translate,Human,-206.75198816118473
+human-5000032,ko,Claude Haiku 5.5,Human,-179.68350307709125
+human-5000032,ko,GPT-6.1 Terra,Human,-165.39613467207585
+human-5000033,ko,Google Translate,Human,-71.17516041464243
+human-5000033,ko,Claude Haiku 5.5,Human,-93.16653289435955
+human-5000033,ko,GPT-6.1 Terra,Human,-66.93944446749806
+human-5000034,ko,Google Translate,Human,-63.144979582895914
+human-5000034,ko,Claude Haiku 5.5,Human,-140.0605337170745
+human-5000034,ko,GPT-6.1 Terra,Mixed,-68.36751514345627
+human-5000035,ko,Google Translate,Human,-150.86002735159923
+human-5000035,ko,Claude Haiku 5.5,Human,-103.92630030135507
+human-5000035,ko,GPT-6.1 Terra,Mixed,-107.92546638958346
+human-5000036,ko,Google Translate,Mixed,-159.10797860577895
+human-5000036,ko,Claude Haiku 5.5,Human,-172.03715113406412
+human-5000036,ko,GPT-6.1 Terra,Mixed,-146.67768573488587
+human-5000037,ko,Google Translate,Human,-24.128712599027143
+human-5000037,ko,Claude Haiku 5.5,Human,-41.77152173100718
+human-5000037,ko,GPT-6.1 Terra,Mixed,-10.771983828007254
+human-5000038,ko,Google Translate,Human,-100.61833532822955
+human-5000038,ko,Claude Haiku 5.5,Human,-52.01527124765917
+human-5000038,ko,GPT-6.1 Terra,Mixed,-38.67827453891422
+human-5000039,ko,Google Translate,Human,-99.3934649938061
+human-5000039,ko,Claude Haiku 5.5,Human,-97.19694635549936
+human-5000039,ko,GPT-6.1 Terra,Human,-49.65232483197458
+human-5000040,ko,Google Translate,Human,-166.63674591268708
+human-5000040,ko,Claude Haiku 5.5,Human,-170.34598911159628
+human-5000040,ko,GPT-6.1 Terra,Mixed,-178.339143818435
+human-5000041,ko,Google Translate,Mixed,-143.67813640912624
+human-5000041,ko,Claude Haiku 5.5,Human,-160.79241800901855
+human-5000041,ko,GPT-6.1 Terra,Mixed,-123.18554716368268
+human-5000042,ko,Google Translate,Mixed,-24.682910704944845
+human-5000042,ko,Claude Haiku 5.5,Human,-43.20996217011384
+human-5000042,ko,GPT-6.1 Terra,Mixed,3.4422565300630956
+human-5000043,ko,Google Translate,Human,-80.72457294016795
+human-5000043,ko,Claude Haiku 5.5,Human,-89.7286458026165
+human-5000043,ko,GPT-6.1 Terra,Human,-65.54838876516962
+human-5000044,ko,Google Translate,Human,-46.48622533580277
+human-5000044,ko,Claude Haiku 5.5,Human,-1.398895378477126
+human-5000044,ko,GPT-6.1 Terra,Human,7.402073640451609
+human-5000045,ko,Google Translate,Human,-192.96006649535514
+human-5000045,ko,Claude Haiku 5.5,Human,-214.08595999541785
+human-5000045,ko,GPT-6.1 Terra,Human,-154.3014447301298
+human-5000046,ko,Google Translate,Human,-114.06673422502831
+human-5000046,ko,Claude Haiku 5.5,Human,-85.62297744956493
+human-5000046,ko,GPT-6.1 Terra,Human,-78.47666038418049
+human-5000047,ko,Google Translate,Mixed,-64.51401074196121
+human-5000047,ko,Claude Haiku 5.5,Human,-123.33124808409181
+human-5000047,ko,GPT-6.1 Terra,Mixed,-20.8628819744798
+human-5000048,ko,Google Translate,Human,-49.241444185243296
+human-5000048,ko,Claude Haiku 5.5,Human,-115.25889796827471
+human-5000048,ko,GPT-6.1 Terra,Mixed,-98.36150070881314
+human-5000049,ko,Google Translate,Human,-254.3926995933234
+human-5000049,ko,Claude Haiku 5.5,Human,-258.3017986856203
+human-5000049,ko,GPT-6.1 Terra,Mixed,-179.08614566135688
+human-5000050,ko,Google Translate,Human,-76.93921795829061
+human-5000050,ko,Claude Haiku 5.5,Human,-104.23375313014066
+human-5000050,ko,GPT-6.1 Terra,Human,-33.61011188902631
+human-5000051,ko,Google Translate,Human,-107.98561718123705
+human-5000051,ko,Claude Haiku 5.5,Human,-69.57629500299797
+human-5000051,ko,GPT-6.1 Terra,Human,-42.863169283821655
+human-5000052,ko,Google Translate,Human,-110.94269343616321
+human-5000052,ko,Claude Haiku 5.5,Human,-93.39316657110854
+human-5000052,ko,GPT-6.1 Terra,Human,-13.622354163235027
+human-5000053,ko,Google Translate,Mixed,-144.25125655573586
+human-5000053,ko,Claude Haiku 5.5,Human,-158.9061762680685
+human-5000053,ko,GPT-6.1 Terra,Mixed,-106.94998188615838
+human-5000054,ko,Google Translate,Human,-123.05597520490022
+human-5000054,ko,Claude Haiku 5.5,Human,-113.56812702308537
+human-5000054,ko,GPT-6.1 Terra,Human,-137.9943014758501
+human-5000055,ko,Google Translate,Human,-64.33099968936388
+human-5000055,ko,Claude Haiku 5.5,Human,-150.17403076045576
+human-5000055,ko,GPT-6.1 Terra,Mixed,-4.608823368671296
+human-5000056,ko,Google Translate,Human,-187.7232916204184
+human-5000056,ko,Claude Haiku 5.5,Human,-181.46783284565979
+human-5000056,ko,GPT-6.1 Terra,Mixed,-145.10886175322395
+human-5000057,ko,Google Translate,Human,-97.22929636985326
+human-5000057,ko,Claude Haiku 5.5,Human,-64.94129536607815
+human-5000057,ko,GPT-6.1 Terra,Human,-38.18657935892085
+human-5000058,ko,Google Translate,Human,-160.7875255519913
+human-5000058,ko,Claude Haiku 5.5,Human,-114.18100980358646
+human-5000058,ko,GPT-6.1 Terra,Human,-109.38856651939373
+human-5000059,ko,Google Translate,Mixed,-186.18349200148924
+human-5000059,ko,Claude Haiku 5.5,Human,-177.64987479778347
+human-5000059,ko,GPT-6.1 Terra,Mixed,-113.25379316803216
+human-5000060,ko,Google Translate,Human,-91.19227662724194
+human-5000060,ko,Claude Haiku 5.5,Human,-130.93406043267777
+human-5000060,ko,GPT-6.1 Terra,Human,-106.30134166968274
+human-5000061,ko,Google Translate,Human,-96.85055994206576
+human-5000061,ko,Claude Haiku 5.5,Human,-134.80121192467098
+human-5000061,ko,GPT-6.1 Terra,Human,-121.17630421371325
+human-5000062,ko,Google Translate,Human,-46.559681424663665
+human-5000062,ko,Claude Haiku 5.5,Human,-122.60237148478731
+human-5000062,ko,GPT-6.1 Terra,Human,-82.30477849376311
+human-5000063,ko,Google Translate,Human,-59.42605371039821
+human-5000063,ko,Claude Haiku 5.5,Human,-100.85084262678376
+human-5000063,ko,GPT-6.1 Terra,Human,-44.41524192647719
+human-5000064,ko,Google Translate,Human,-125.630202255541
+human-5000064,ko,Claude Haiku 5.5,Human,-79.02771696476738
+human-5000064,ko,GPT-6.1 Terra,Human,-60.97180119784237
+human-5000065,ko,Google Translate,Mixed,-211.85697894766315
+human-5000065,ko,Claude Haiku 5.5,Human,-196.15189815307156
+human-5000065,ko,GPT-6.1 Terra,Mixed,-165.12140312448787
+human-5000066,ko,Google Translate,Human,-150.76249231240604
+human-5000066,ko,Claude Haiku 5.5,Human,-139.47331788727453
+human-5000066,ko,GPT-6.1 Terra,Human,-129.3011799485276
+human-5000067,ko,Google Translate,Human,-228.3665401575476
+human-5000067,ko,Claude Haiku 5.5,Human,-184.11709066552038
+human-5000067,ko,GPT-6.1 Terra,Human,-173.27952688604566
+human-5000068,ko,Google Translate,Human,-144.24065928797862
+human-5000068,ko,Claude Haiku 5.5,Human,-139.85389052518053
+human-5000068,ko,GPT-6.1 Terra,Human,-144.370538714973
+human-5000069,ko,Google Translate,Human,-96.61066562448889
+human-5000069,ko,Claude Haiku 5.5,Human,-48.98592151824937
+human-5000069,ko,GPT-6.1 Terra,Mixed,-60.24341244662775
+human-5000070,ko,Google Translate,Human,-115.3376625683573
+human-5000070,ko,Claude Haiku 5.5,Human,-75.5750507509342
+human-5000070,ko,GPT-6.1 Terra,Mixed,-69.86955564293508
+human-5000071,ko,Google Translate,Human,-107.0750840617783
+human-5000071,ko,Claude Haiku 5.5,Human,-105.29374704018386
+human-5000071,ko,GPT-6.1 Terra,Mixed,-95.83965581998868
+human-5000072,ko,Google Translate,Human,-76.41154340521912
+human-5000072,ko,Claude Haiku 5.5,Human,-146.6122624639771
+human-5000072,ko,GPT-6.1 Terra,Mixed,-44.883286937924346
+human-5000073,ko,Google Translate,Human,-225.01251662512595
+human-5000073,ko,Claude Haiku 5.5,Human,-199.8641908691613
+human-5000073,ko,GPT-6.1 Terra,Mixed,-163.23129797339985
+human-5000074,ko,Google Translate,Human,-157.59262632346696
+human-5000074,ko,Claude Haiku 5.5,Human,-162.8803625599146
+human-5000074,ko,GPT-6.1 Terra,Mixed,-90.70086557805607
+human-5000075,ko,Google Translate,Mixed,-166.02006301752317
+human-5000075,ko,Claude Haiku 5.5,Human,-159.9225020419134
+human-5000075,ko,GPT-6.1 Terra,Human,-123.47884773470857
+human-5000076,ko,Google Translate,Human,-265.68598323644505
+human-5000076,ko,Claude Haiku 5.5,Human,-280.6441253332817
+human-5000076,ko,GPT-6.1 Terra,Human,-233.87106101466964
+human-5000077,ko,Google Translate,Human,-139.83243529315143
+human-5000077,ko,Claude Haiku 5.5,Human,-100.39457031410551
+human-5000077,ko,GPT-6.1 Terra,Mixed,-66.15035759319915
+human-5000078,ko,Google Translate,Human,-93.32608696467824
+human-5000078,ko,Claude Haiku 5.5,Human,-97.1987615033864
+human-5000078,ko,GPT-6.1 Terra,Mixed,-19.164294980250546
+human-5000079,ko,Google Translate,Mixed,-174.9090937199186
+human-5000079,ko,Claude Haiku 5.5,Human,-238.72522312037884
+human-5000079,ko,GPT-6.1 Terra,Mixed,-229.14406461790355
+human-5000080,ko,Google Translate,Human,-109.72658605732173
+human-5000080,ko,Claude Haiku 5.5,Human,-152.3911186037484
+human-5000080,ko,GPT-6.1 Terra,Human,-56.471759897410344
+human-5000081,ko,Google Translate,Human,-221.39597042800912
+human-5000081,ko,Claude Haiku 5.5,Human,-215.56267454001514
+human-5000081,ko,GPT-6.1 Terra,Human,-183.78772155104195
+human-5000082,ko,Google Translate,Human,-152.61412826656104
+human-5000082,ko,Claude Haiku 5.5,Human,-98.38003530303529
+human-5000082,ko,GPT-6.1 Terra,Human,-106.70788250556276
+human-5000083,ko,Google Translate,Human,-158.75834918628945
+human-5000083,ko,Claude Haiku 5.5,Human,-145.86202291878598
+human-5000083,ko,GPT-6.1 Terra,Mixed,-120.89428281470882
+human-5000084,ko,Google Translate,Human,-115.71080085852442
+human-5000084,ko,Claude Haiku 5.5,Human,-120.36340880937009
+human-5000084,ko,GPT-6.1 Terra,Human,-55.650175779887896
+human-5000085,ko,Google Translate,Human,-375.38377646764565
+human-5000085,ko,Claude Haiku 5.5,Human,-308.8945824796422
+human-5000085,ko,GPT-6.1 Terra,Mixed,-236.3720336088541
+human-5000086,ko,Google Translate,Human,-215.39567071187753
+human-5000086,ko,Claude Haiku 5.5,Human,-264.57139830805755
+human-5000086,ko,GPT-6.1 Terra,Human,-201.57172872698624
+human-5000087,ko,Google Translate,Mixed,-183.89910834917234
+human-5000087,ko,Claude Haiku 5.5,Human,-126.36680010537494
+human-5000087,ko,GPT-6.1 Terra,Mixed,-115.27261574464708
+human-5000088,ko,Google Translate,Human,-250.89037921106495
+human-5000088,ko,Claude Haiku 5.5,Human,-254.33375295548854
+human-5000088,ko,GPT-6.1 Terra,Human,-257.95505723099836
+human-5000089,ko,Google Translate,Human,-202.47949671027655
+human-5000089,ko,Claude Haiku 5.5,Human,-178.2250825057156
+human-5000089,ko,GPT-6.1 Terra,Mixed,-139.0236017831829
+human-5000090,ko,Google Translate,Human,-93.97082862649262
+human-5000090,ko,Claude Haiku 5.5,Human,-77.17007120775288
+human-5000090,ko,GPT-6.1 Terra,Human,-47.508629715733406
+human-5000091,ko,Google Translate,Human,-225.60639861044103
+human-5000091,ko,Claude Haiku 5.5,Human,-231.04266431860546
+human-5000091,ko,GPT-6.1 Terra,Human,-136.04959640062043
+human-5000092,ko,Google Translate,Human,-146.88370799985532
+human-5000092,ko,Claude Haiku 5.5,Human,-195.55224014437695
+human-5000092,ko,GPT-6.1 Terra,Mixed,-147.72942728838728
+human-5000093,ko,Google Translate,Human,-76.1202130741151
+human-5000093,ko,Claude Haiku 5.5,Human,-35.91155532732136
+human-5000093,ko,GPT-6.1 Terra,Human,-33.70809781649156
+human-5000094,ko,Google Translate,Human,-134.53865162305365
+human-5000094,ko,Claude Haiku 5.5,Human,-124.29321538444395
+human-5000094,ko,GPT-6.1 Terra,Human,-160.30812094311318
+human-5000095,ko,Google Translate,Human,-154.36765035295937
+human-5000095,ko,Claude Haiku 5.5,Human,-161.1405862321174
+human-5000095,ko,GPT-6.1 Terra,Human,-167.1292600765788
+human-5000096,ko,Google Translate,Human,-184.05543149253597
+human-5000096,ko,Claude Haiku 5.5,Human,-167.87419533730284
+human-5000096,ko,GPT-6.1 Terra,Mixed,-94.34706949597222
+human-5000097,ko,Google Translate,Human,-31.070479855511902
+human-5000097,ko,Claude Haiku 5.5,Human,-17.483835527029868
+human-5000097,ko,GPT-6.1 Terra,Mixed,7.806662560043257
+human-5000098,ko,Google Translate,Human,-62.02859433977512
+human-5000098,ko,Claude Haiku 5.5,Human,-95.48323874648818
+human-5000098,ko,GPT-6.1 Terra,Human,-96.11961598379243
+human-5000099,ko,Google Translate,Human,-178.40125810300572
+human-5000099,ko,Claude Haiku 5.5,Human,-211.25280694703847
+human-5000099,ko,GPT-6.1 Terra,Mixed,-169.29553086532508
+human-5000100,ko,Google Translate,Human,-158.36457580030006
+human-5000100,ko,Claude Haiku 5.5,Human,-99.00459727431222
+human-5000100,ko,GPT-6.1 Terra,Human,-156.65902093496206

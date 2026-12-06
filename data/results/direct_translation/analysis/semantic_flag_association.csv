@@ -1,0 +1,2 @@
+n_papers,n_versions,cosine_change_if_flagged,boot_ci_low,boot_ci_high,shuffle_p_two_sided,draws,seed
+878,2634,-0.001786770023039247,-0.005239271585412565,0.001665432543590599,0.2896,4999,236

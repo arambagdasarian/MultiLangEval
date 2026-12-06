@@ -1,0 +1,4 @@
+translator,common_cohort_n,n_languages_with_both_labels,included_language_codes,n_flagged_in_contributing_strata,n_human_in_contributing_strata,within_language_pairs,concordance_auc,null_draws,p_stratified_shuffle,q_stratified_shuffle
+Google Translate,878,8,it|es|de|ru|ar|zh-CN|ja|ko,100,679,8263,0.5140989955222074,4999,0.6506,0.886
+Claude Haiku 5.5,878,6,de|ru|ar|zh-CN|ja|ko,32,561,2847,0.5079030558482613,4999,0.886,0.886
+GPT-6.1 Terra,878,9,fr|it|es|de|ru|ar|zh-CN|ja|ko,267,611,12993,0.4938043561917956,4999,0.8078,0.886
