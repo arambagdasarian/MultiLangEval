@@ -96,3 +96,14 @@ def test_is_prose_rejects_math_french_and_cut_starts():
     assert not is_prose("The estimator (N) over cap is unbiased.")
     assert not is_prose("this article, we propose a method.")
     assert not is_prose("We study X. Les auteurs proposent une méthode dans des cas.")
+
+
+def test_clean_article_strips_news_headers():
+    from multilangeval.news import clean_article
+
+    assert clean_article("LONDON, England (CNN) -- The vote passed .") == "The vote passed."
+    assert clean_article(
+        "By . Jane Doe . PUBLISHED: . 12:01 EST, 3 May 2013 . | . UPDATED: . 13:02 EST, "
+        "3 May 2013 . A dog was found ."
+    ) == "A dog was found."
+    assert clean_article("Messi scored twice.") == "Messi scored twice."

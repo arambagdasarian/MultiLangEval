@@ -64,3 +64,29 @@ class Detector:
             if failed:
                 raise RuntimeError(f"{len(failed)} texts failed in Pangram bulk job: {failed[:3]}")
         return [self.cache[JsonlCache.key(t)] for t in texts]
+
+
+def detect_with_budget(detector: "Detector", texts: list[str], usd_cap: float,
+                       batch: int = 400, usd_per_unit: float = 0.15) -> float:
+    """Score texts in bulk jobs, reading the real account balance between jobs
+    and stopping before the drop in balance would exceed usd_cap.
+    Returns the dollars spent. Texts already cached cost nothing."""
+    client = detector.client
+    start = float(client.get_balance()["available_balance_usd"])
+    todo = list(dict.fromkeys(t for t in texts if JsonlCache.key(t) not in detector.cache))
+    print(f"Pangram: {len(todo)} new texts, balance ${start:.2f}, cap ${usd_cap:.0f}", flush=True)
+    units_done = 0
+    for i in range(0, len(todo), batch):
+        chunk = todo[i:i + batch]
+        spent = start - float(client.get_balance()["available_balance_usd"])
+        units = sum(credits_for(t) for t in chunk)
+        if spent + units * usd_per_unit > usd_cap:
+            print(f"stopping Pangram at the cap: spent ${spent:.2f}", flush=True)
+            break
+        detector.detect_many(chunk)
+        units_done += units
+        spent = start - float(client.get_balance()["available_balance_usd"])
+        if spent > 0:
+            usd_per_unit = max(usd_per_unit, spent / units_done)
+        print(f"  scored {i + len(chunk)}/{len(todo)}, spent ${spent:.2f}", flush=True)
+    return start - float(client.get_balance()["available_balance_usd"])

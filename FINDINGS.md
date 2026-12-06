@@ -8,16 +8,11 @@ Last updated: 2026-12-05. Pangram version for every result: **4.1** (the API def
 
 ## Where things are
 
-| Branch | Last pushed by | What is on it |
-|---|---|---|
-| `main` | Aram, Nov 14 | Project scaffold only. No results. |
-| `human-corpus` | Leo, Dec 5 | MADStat corpus, pilot (10+10 and 40+40), Yoruba-Arabic-Russian chain, `demo.md`, Leo's French/Chinese/Russian corpora |
-| `hop-experiments` | Aram, Dec 5 | News corpus, Higher Criticism analysis, language combinations, 40-language screen |
-| `direct-translation` | Leo and Zhijin, Dec 5 | Leo's corpora translated into English (Google, GPT-6.1 Terra, Claude Haiku), 9-translator comparison, generator check, this file |
+Everything is merged into `main` (Dec 5): the `human-corpus`, `hop-experiments` and `direct-translation` branches, which were pull requests #1, #2 and #3. File paths below are relative to the repo root on `main`.
 
-The branches have not been merged. Known clashes when merging:
-- Leo renamed `data/corpus/human.jsonl` to `human_en.jsonl`. Aram's scripts on `hop-experiments` still read `human.jsonl`.
-- The three cache files (`pangram_cache.jsonl`, `translation_cache.jsonl`, `generation_cache.jsonl`) were appended to on every branch. They only ever add lines, so a merge should keep all lines from both sides.
+Merge notes:
+- Leo renamed `data/corpus/human.jsonl` to `human_en.jsonl`; Aram's scripts (`run_combos.py`, `run_hops.py`, `scoring.py`) now read `human_en.jsonl`. The content is identical, so cached results still match.
+- The cache files (`pangram_cache.jsonl`, `translation_cache.jsonl`, `generation_cache.jsonl`) keep every line from every branch. Six texts were translated by Google on two branches with slightly different output; the cache uses the later one, and every results file keeps its own copy of the text it scored.
 
 ## Data
 
@@ -25,8 +20,8 @@ The branches have not been merged. Known clashes when merging:
 |---|---|---|---|---|
 | MADStat statistics abstracts, English, 2000–2015 | `data/corpus/human_en.jsonl` | 100 | 150–320 words, formulas removed | Zhijin |
 | AI twins of the first 40 MADStat titles (GPT-5 mini) | `data/corpus/ai.jsonl` | 40 | length matched to the human twin | Zhijin |
-| CNN/DailyMail news, 2007–2015 | `data/corpus/news.jsonl` (`hop-experiments`) | 100 | median 416 words | Aram |
-| News excerpts for the language screen | `data/corpus/news_excerpts.jsonl` (`hop-experiments`) | 300 | | Aram |
+| CNN/DailyMail news, 2007–2015 | `data/corpus/news.jsonl` | 100 | median 416 words | Aram |
+| News excerpts for the language screen | `data/corpus/news_excerpts.jsonl` | 300 | | Aram |
 | French statistics abstracts (*J. Soc. Française de Statistique*), 2000–2018 | `data/corpus/human_fr.jsonl` | 100 | median 150 words | Leo |
 | Chinese statistics abstracts (*统计学与应用*), 2014–2018 | `data/corpus/human_ch.jsonl` | 100 | median 119 word segments | Leo |
 | Russian statistics abstracts (*Статистика и Экономика*), 2013–2018 | `data/corpus/human_ru.jsonl` | 100 | median 68 words; short for Pangram | Leo |
@@ -36,7 +31,7 @@ Coming: Japanese and Korean abstracts (Leo).
 ## 1. Pilot: one round trip, human and AI abstracts (Zhijin)
 
 - **Setup:** 39 human + 40 AI MADStat abstracts; English → Yoruba or Spanish → English; Google and Claude Haiku 5.5. One human abstract dropped (content filter).
-- **Files:** `data/results/pilot40.csv`, `demo.md` (`human-corpus`).
+- **Files:** `data/results/pilot40.csv`, `demo.md`.
 - **Results:**
   - AI abstracts still caught after the round trip: 38/38 (Google, Yoruba), 39/39 (Haiku, Yoruba), 40/40 through Spanish. The only misses were broken translations (cut to 12–35 words, or looping "láá").
   - Human abstracts flagged: 0 in every condition.
@@ -45,7 +40,7 @@ Coming: Japanese and Korean abstracts (Leo).
 ## 2. Yoruba → Arabic → Russian chain, human and AI (Zhijin; re-analysed by Aram)
 
 - **Setup:** same 79 abstracts; English back-translation scored after 1, 2 and 3 hops; Google and Haiku.
-- **Files:** `data/results/chain.csv` (`human-corpus`); Aram's analysis in `data/results/analysis/` and `report/figures/hops.png` (`hop-experiments`).
+- **Files:** `data/results/chain.csv`; Aram's analysis in `data/results/analysis/` and `report/figures/hops.png`.
 - **Results:**
   - AI abstracts stay caught: Haiku 39/39 at every hop; Google 38, 38, 35 of 38 (3 drop to "Mixed" at hop 3).
   - Human abstracts with a higher AI score than the original: Google 0, 3, 6 of 39 at hops 1–3; Haiku 1, 0, 0. After correcting for multiple tests, Google's rise is not significant (adjusted p = 0.38).
@@ -55,7 +50,7 @@ Coming: Japanese and Korean abstracts (Leo).
 ## 3. Language combinations, human text, Google (Aram)
 
 - **Setup:** 100 MADStat + 100 news; 600 Google chains of 3 hops from French, Korean, Russian, Arabic, Yoruba, Armenian.
-- **Files:** `data/results/combos.csv`, `data/results/analysis_combos/`, `report/figures/combos.png` (`hop-experiments`).
+- **Files:** `data/results/combos.csv`, `data/results/analysis_combos/`, `report/figures/combos.png`.
 - **Results:**
   - Flagged after 0/1/2/3 hops: abstracts 0%, 5%, 7%, 10%; news 0%, 16%, 28%, 38%.
   - The rise is not only Korean: news chains that never touch Korean go from 6% to 18%.
@@ -64,7 +59,7 @@ Coming: Japanese and Korean abstracts (Leo).
 ## 4. 40-language screen, news excerpts, Google (Aram)
 
 - **Setup:** stage 1: one round trip through each of 40 languages on 50 news excerpts. Stage 2: chosen languages re-tested on 50 fresh excerpts, to avoid picking winners by chance.
-- **Files:** `data/results/screen_stage1*.csv`, `screen_stage2*.csv` (`hop-experiments`).
+- **Files:** `data/results/screen_stage1*.csv`, `screen_stage2*.csv`.
 - **Results:**
   - Stage 1: Korean 64%, French 16%, Turkish 4%, Latin 2%; the other 36 languages 0%.
   - Stage 2 (fresh excerpts): Korean 66%, Chinese 42%, Japanese 16%, French 12%, German 8%, Italian 8%, Portuguese 2%, Armenian 2%, Spanish 0%, Polish 0%.
@@ -73,7 +68,7 @@ Coming: Japanese and Korean abstracts (Leo).
 ## 5. Nine translators on the same chain, human abstracts (Zhijin)
 
 - **Setup:** 20 MADStat abstracts; English → Korean → Arabic → Russian → English, scored after each hop; Google plus 8 LLMs.
-- **Files:** `data/results/models.csv`, `scripts/run_models.py` (`direct-translation`).
+- **Files:** `data/results/models.csv`, `scripts/run_models.py`.
 - **Results:** abstracts flagged at least once (of 20):
 
   | Translator | Flagged | | Translator | Flagged |
@@ -91,13 +86,13 @@ Coming: Japanese and Korean abstracts (Leo).
 ## 6. Does Pangram catch every company's writing? (Zhijin)
 
 - **Setup:** 9 models each write abstracts for the same 20 MADStat titles, same prompt as the AI corpus. No translation.
-- **Files:** `data/results/generators.csv`, `scripts/run_generators.py` (`direct-translation`).
+- **Files:** `data/results/generators.csv`, `scripts/run_generators.py`.
 - **Result:** Pangram caught all 179 (AI score 1.00 each): GPT-5 mini, GPT-6.2 Sol, GPT-6.1 Terra, GPT-6 Luna, Claude Haiku 5.5, Gemini 4 Hydrogen, Grok 4.7, Qwen 4 Max, DeepSeek V4 Pro (19/19; one generation ran out of length). So the OpenAI effect in section 5 comes from how GPT models translate, not from Pangram being better at OpenAI text.
 
 ## 7. Non-English human abstracts translated into English (Leo: Google; Zhijin: GPT and Claude)
 
 - **Setup:** Leo's 300 French, Chinese and Russian abstracts, translated straight into English once. Translations under 50 words not scored.
-- **Files:** `data/results/direct_translation/google_translate.csv` (`direct-translation`); `gpt-6.1-terra_translation.csv`, `claude-haiku-5.5_translation.csv`, `scripts/run_direct_llm.py` (all on `direct-translation`).
+- **Files:** `data/results/direct_translation/google_translate.csv`; `gpt-6.1-terra_translation.csv`, `claude-haiku-5.5_translation.csv`, `scripts/run_direct_llm.py`.
 - **Results:** human abstracts flagged after translation:
 
   | Original language | Google | GPT-6.1 Terra | Claude Haiku 5.5 |
@@ -128,4 +123,5 @@ Coming: Japanese and Korean abstracts (Leo).
 - Direct translation with GPT-6.2 Sol, the strongest OpenAI effect in section 5.
 - AI text through Korean and Chinese: only human text has been tested there.
 - Russian abstracts are short (median 68 words); check whether short texts drive the Russian rates.
-- Merge the branches (see clashes above) and pin `pangram-4.1` in `detect.py`.
+- Pin `pangram-4.1` in `detect.py`, so a change of Pangram's default can't mix versions.
+- `data/results/hops.csv` (Aram's 6-hop run) was never committed. `analyze_hops.py` reads it when present, so the Higher Criticism scores in `data/results/analysis/` can't be reproduced from the repo: rerunning without it changes `hc_score_curve.csv` slightly. The Pangram numbers are unaffected. Aram, can you commit it?
