@@ -1,0 +1,301 @@
+doc_id,source,title,method,engine,original_language,target_language,stage,original_n_words,n_words,text,fraction_ai,fraction_ai_assisted,fraction_human,label,pangram_version,status
+human-1000001,human,Une politique de maintenance conditionnelle à temps continu pour un système à détérioration graduelle,llm,,fr,en,direct_translation,96,,,,,,,,awaiting_llm_access
+human-1000002,human,"La combinaison des inférences statistiques, linguistiques et sociologiques dans l'analyse d'une question ouverte",llm,,fr,en,direct_translation,106,,,,,,,,awaiting_llm_access
+human-1000003,human,Normalisation et lemmatisation d'une question ouverte. Les femmes face au changement familial,llm,,fr,en,direct_translation,116,,,,,,,,awaiting_llm_access
+human-1000004,human,Approche statistique et problème du sens dans une enquête ouverte,llm,,fr,en,direct_translation,78,,,,,,,,awaiting_llm_access
+human-1000005,human,Modèle non linéaire à paramètres aléatoires de la dynamique de cultures observées par télédétection : comparaison de deux procédures d'estimation,llm,,fr,en,direct_translation,122,,,,,,,,awaiting_llm_access
+human-1000006,human,Applications des modèles physiologiques à l'analyse de données de toxicocinétique,llm,,fr,en,direct_translation,163,,,,,,,,awaiting_llm_access
+human-1000007,human,Comparaisons multiples pour les microarrays,llm,,fr,en,direct_translation,102,,,,,,,,awaiting_llm_access
+human-1000008,human,Une introduction au critère BIC : fondements théoriques et interprétation,llm,,fr,en,direct_translation,88,,,,,,,,awaiting_llm_access
+human-1000009,human,Sélection bayésienne de variables en régression linéaire,llm,,fr,en,direct_translation,201,,,,,,,,awaiting_llm_access
+human-1000010,human,Classification factorielle hiérarchique optimisée d'un tableau de mesures,llm,,fr,en,direct_translation,104,,,,,,,,awaiting_llm_access
+human-1000011,human,Détection de changements abrupts dans le gradient d'un champ gaussien et application aux sciences de l'environnement,llm,,fr,en,direct_translation,189,,,,,,,,awaiting_llm_access
+human-1000012,human,Analyse factorielle multiple procustéenne,llm,,fr,en,direct_translation,176,,,,,,,,awaiting_llm_access
+human-1000013,human,Blocs incomplets équilibrés versus plans optimaux,llm,,fr,en,direct_translation,226,,,,,,,,awaiting_llm_access
+human-1000014,human,Classification factorielle hiérarchique optimisée des lignes et des colonnes d'un tableau de contingence,llm,,fr,en,direct_translation,110,,,,,,,,awaiting_llm_access
+human-1000015,human,Utilisation d'une fonction de perte quadratique pondérée dans les approches bayésiennes : application à la cartographie d'indicateur de santé,llm,,fr,en,direct_translation,354,,,,,,,,awaiting_llm_access
+human-1000016,human,Application des chaînes de Markov pour le suivi de la dégradation de produits alimentaires,llm,,fr,en,direct_translation,119,,,,,,,,awaiting_llm_access
+human-1000017,human,L'exploration statistique du biais de publication,llm,,fr,en,direct_translation,134,,,,,,,,awaiting_llm_access
+human-1000018,human,Une procédure de réduction du nombre de paires en analyse conjointe,llm,,fr,en,direct_translation,71,,,,,,,,awaiting_llm_access
+human-1000019,human,ACPVI multibloc. Application en épidémiologie animale,llm,,fr,en,direct_translation,85,,,,,,,,awaiting_llm_access
+human-1000020,human,Investigations particulaires pour l'inférence statistique et l'optimisation de plan d'expériences,llm,,fr,en,direct_translation,88,,,,,,,,awaiting_llm_access
+human-1000021,human,Agrégation d'estimateurs et optimisation stochastique,llm,,fr,en,direct_translation,92,,,,,,,,awaiting_llm_access
+human-1000022,human,"Liens entre discrépance et estimation non-paramétrique, méthodologie de sélection de points selon les données disponibles",llm,,fr,en,direct_translation,69,,,,,,,,awaiting_llm_access
+human-1000023,human,Étude expérimentale de l'influence d'un échantillonnage irrégulier dans l'estimation du paramètre de Hurst,llm,,fr,en,direct_translation,143,,,,,,,,awaiting_llm_access
+human-1000024,human,Une approche inférentielle pour la validation du compromis de la méthode STATIS,llm,,fr,en,direct_translation,73,,,,,,,,awaiting_llm_access
+human-1000025,human,Modélisation factorielle des interactions entre deux ensembles d'observations : la méthode PLS-FILM,llm,,fr,en,direct_translation,94,,,,,,,,awaiting_llm_access
+human-1000026,human,Comparaison de deux critères en classification ascendante hiérarchique sous contrainte de contiguïté. Application en imagerie numérique,llm,,fr,en,direct_translation,155,,,,,,,,awaiting_llm_access
+human-1000027,human,Nouvelles propriétés de l'analyse en composantes communes et poids spécifiques,llm,,fr,en,direct_translation,163,,,,,,,,awaiting_llm_access
+human-1000028,human,Impact d'un aménagement de sécurité routière sur la gravité des accidents de la route,llm,,fr,en,direct_translation,121,,,,,,,,awaiting_llm_access
+human-1000029,human,Un modèle de loi bidimensionnelle : application aux différentes durées liées à l'activité chirurgicale,llm,,fr,en,direct_translation,108,,,,,,,,awaiting_llm_access
+human-1000030,human,Sélection de variables pour la classification binaire en grande dimension : comparaisons et application aux données de biopuces,llm,,fr,en,direct_translation,73,,,,,,,,awaiting_llm_access
+human-1000031,human,Indice des prix à la consommation et indice du coût de la vie,llm,,fr,en,direct_translation,108,,,,,,,,awaiting_llm_access
+human-1000032,human,Influence d'une contamination initiale sur une dynamique spatiale non itérative,llm,,fr,en,direct_translation,160,,,,,,,,awaiting_llm_access
+human-1000033,human,Une synthèse de l'exogénéité dans les modèles vectoriels à correction d'erreurs,llm,,fr,en,direct_translation,169,,,,,,,,awaiting_llm_access
+human-1000034,human,Sélection de modèle : de la théorie à la pratique,llm,,fr,en,direct_translation,279,,,,,,,,awaiting_llm_access
+human-1000035,human,Étude statistique des données collectées par l'observatoire national des maladies du bois de la vigne,llm,,fr,en,direct_translation,232,,,,,,,,awaiting_llm_access
+human-1000036,human,Modélisation des fréquences cardiaques instantanées durant un marathon et estimation de leurs paramètres fractals,llm,,fr,en,direct_translation,271,,,,,,,,awaiting_llm_access
+human-1000037,human,Association entre l’exposition à la pollution atmosphérique et la santé : utilisation des séries chronologiques,llm,,fr,en,direct_translation,322,,,,,,,,awaiting_llm_access
+human-1000038,human,Exposition aux risques alimentaires et processus stochastiques : Le cas des contaminants chimiques,llm,,fr,en,direct_translation,320,,,,,,,,awaiting_llm_access
+human-1000039,human,Intervalles interbattements cardiaques et Processus Auto-Régulé Multifractionnaire,llm,,fr,en,direct_translation,170,,,,,,,,awaiting_llm_access
+human-1000040,human,Deux modèles de Markov caché pour processus multiples et leur contribution à l’élaboration d’une notion de style postural,llm,,fr,en,direct_translation,96,,,,,,,,awaiting_llm_access
+human-1000041,human,Estimation de quantiles géométriques conditionnels et non conditionnels,llm,,fr,en,direct_translation,89,,,,,,,,awaiting_llm_access
+human-1000042,human,Gestion des données manquantes en Analyse en Composantes Principales,llm,,fr,en,direct_translation,154,,,,,,,,awaiting_llm_access
+human-1000043,human,Plans d’expériences numériques d’information de Kullback-Leibler minimale,llm,,fr,en,direct_translation,126,,,,,,,,awaiting_llm_access
+human-1000044,human,Estimation de la fonction de répartition : revue bibliographique,llm,,fr,en,direct_translation,57,,,,,,,,awaiting_llm_access
+human-1000045,human,Choix d’estimateurs basé sur le risque de Kullback-Leibler,llm,,fr,en,direct_translation,157,,,,,,,,awaiting_llm_access
+human-1000046,human,Méthodes bayésiennes variationnelles : concepts et applications en neuroimagerie,llm,,fr,en,direct_translation,66,,,,,,,,awaiting_llm_access
+human-1000047,human,Estimation récursive en régression inverse par tranches (sliced inverse regression),llm,,fr,en,direct_translation,229,,,,,,,,awaiting_llm_access
+human-1000048,human,Comparaison de variantes de régressions logistiques PLS et de régression PLS sur variables qualitatives : application aux données d’allélotypage,llm,,fr,en,direct_translation,196,,,,,,,,awaiting_llm_access
+human-1000049,human,Plans d’expériences pour mélanges à deux niveaux,llm,,fr,en,direct_translation,76,,,,,,,,awaiting_llm_access
+human-1000050,human,Agrégation séquentielle de prédicteurs : méthodologie générale et applications à la prévision de la qualité de l’air et à celle de la consommation électrique,llm,,fr,en,direct_translation,126,,,,,,,,awaiting_llm_access
+human-1000051,human,"Indices de sensibilité, sélection de paramètres et erreur quadratique de prédiction : des liaisons dangereuses ?",llm,,fr,en,direct_translation,344,,,,,,,,awaiting_llm_access
+human-1000052,human,Revue sur l’analyse de sensibilité globale de modèles numériques,llm,,fr,en,direct_translation,166,,,,,,,,awaiting_llm_access
+human-1000053,human,Analyse de sensibilité globale d’un modèle spatialisé pour l’évaluation économique du risque d’inondation,llm,,fr,en,direct_translation,272,,,,,,,,awaiting_llm_access
+human-1000054,human,Conception assistée par une analyse de sensibilité globale d’une plate-forme dédiée à la recherche en thérapie photodynamique,llm,,fr,en,direct_translation,156,,,,,,,,awaiting_llm_access
+human-1000055,human,Modèles réduits à partir d’expériences numériques,llm,,fr,en,direct_translation,184,,,,,,,,awaiting_llm_access
+human-1000056,human,Classification simultanée de plusieurs échantillons  sous contrainte d’égalité des entropies de partition,llm,,fr,en,direct_translation,154,,,,,,,,awaiting_llm_access
+human-1000057,human,Représentation d’un grand réseau à partir d’une classification hiérarchique de ses sommets,llm,,fr,en,direct_translation,274,,,,,,,,awaiting_llm_access
+human-1000058,human,Modèles à variables latentes en génétique des populations,llm,,fr,en,direct_translation,180,,,,,,,,awaiting_llm_access
+human-1000059,human,Estimation de probabilités et de quantiles rares pour la caractérisation d’une zone de retombée d’un engin,llm,,fr,en,direct_translation,72,,,,,,,,awaiting_llm_access
+human-1000060,human,Allocation optimale d’unités primaires pour un plan à plusieurs degrés : application à l’estimation de la fraude tarifaire grandes lignes à la SNCF,llm,,fr,en,direct_translation,182,,,,,,,,awaiting_llm_access
+human-1000061,human,Réflexions sur l’analyse d’incertitudes  dans un contexte industriel :  information disponible et enjeux décisionnels,llm,,fr,en,direct_translation,286,,,,,,,,awaiting_llm_access
+human-1000062,human,Concentration des portefeuilles boursiers et asymétrie des distributions de rentabilités d’actifs,llm,,fr,en,direct_translation,186,,,,,,,,awaiting_llm_access
+human-1000063,human,Chaînes de Markov et absorption.  Application à l’algorithme de Fu en génomique,llm,,fr,en,direct_translation,130,,,,,,,,awaiting_llm_access
+human-1000064,human,Prévision d’un processus à valeurs fonctionnelles en présence de non stationnarités. Application à la consommation d’électricité,llm,,fr,en,direct_translation,158,,,,,,,,awaiting_llm_access
+human-1000065,human,Une approche par classification de variables  pour la typologie d’observations : le cas d’une enquête agriculture et environnement,llm,,fr,en,direct_translation,209,,,,,,,,awaiting_llm_access
+human-1000066,human,Estimation de quantiles extrêmes pour les lois à queue de type Weibull : une synthèse bibliographique,llm,,fr,en,direct_translation,49,,,,,,,,awaiting_llm_access
+human-1000067,human,Régression Bêta PLS,llm,,fr,en,direct_translation,166,,,,,,,,awaiting_llm_access
+human-1000068,human,"Une nouvelle proposition, l’Analyse Discriminante Multitableaux : STATIS-LDA",llm,,fr,en,direct_translation,118,,,,,,,,awaiting_llm_access
+human-1000069,human,Analyses factorielles de données structurées en groupes d’individus,llm,,fr,en,direct_translation,84,,,,,,,,awaiting_llm_access
+human-1000070,human,Application du coefficient d’information maximal à la cryptanalyse par canaux cachés,llm,,fr,en,direct_translation,81,,,,,,,,awaiting_llm_access
+human-1000071,human,Inférence statistique pour un modèle markovien de dégradation avec covariables dépendantes du temps,llm,,fr,en,direct_translation,99,,,,,,,,awaiting_llm_access
+human-1000072,human,Modèle linéaire de prédiction fonctionnelle sur données environnementales : choix de modélisation,llm,,fr,en,direct_translation,229,,,,,,,,awaiting_llm_access
+human-1000073,human,Estimation dans un modèle d’équations estimantes avec données fonctionnelles,llm,,fr,en,direct_translation,57,,,,,,,,awaiting_llm_access
+human-1000074,human,Classification bayésienne non supervisée de données fonctionnelles,llm,,fr,en,direct_translation,126,,,,,,,,awaiting_llm_access
+human-1000075,human,Une approche fonctionnelle pour la prévision non-paramétrique de la consommation d’électricité,llm,,fr,en,direct_translation,195,,,,,,,,awaiting_llm_access
+human-1000076,human,Deux méthodes d’apprentissage non supervisé : synthèse sur la méthode des centres mobiles et présentation des courbes principales,llm,,fr,en,direct_translation,64,,,,,,,,awaiting_llm_access
+human-1000077,human,Estimation dans le modèle de transformation linéaire avec données manquantes,llm,,fr,en,direct_translation,148,,,,,,,,awaiting_llm_access
+human-1000078,human,Modélisation de la dégradation d’un composant à partir du retour d’expérience,llm,,fr,en,direct_translation,113,,,,,,,,awaiting_llm_access
+human-1000079,human,Approche décisionnelle bayésienne pour estimer une courbe de fragilité,llm,,fr,en,direct_translation,120,,,,,,,,awaiting_llm_access
+human-1000080,human,Méthodes et pratiques des enquêtes entreprises à l’Insee,llm,,fr,en,direct_translation,170,,,,,,,,awaiting_llm_access
+human-1000081,human,Estimation de la consommation d’eau d’un secteur hydraulique à partir d’un échantillon d’usagers télérelevés,llm,,fr,en,direct_translation,114,,,,,,,,awaiting_llm_access
+human-1000082,human,"Sondage dans des registres de population et de ménages en Suisse  : coordination d’enquêtes, pondération et imputation",llm,,fr,en,direct_translation,104,,,,,,,,awaiting_llm_access
+human-1000083,human,Estimation de synchrones de consommations électriques avec calage dynamique sur des données de relevés d’index asynchrones,llm,,fr,en,direct_translation,179,,,,,,,,awaiting_llm_access
+human-1000084,human,"Autour des procédures de classement : exemples du tennis, du tennis de table et du golf",llm,,fr,en,direct_translation,137,,,,,,,,awaiting_llm_access
+human-1000085,human,Classification automatique de réseaux dynamiques avec sous-graphes : étude du scandale Enron,llm,,fr,en,direct_translation,290,,,,,,,,awaiting_llm_access
+human-1000086,human,Revue des méthodes pour la classification jointe des lignes et des colonnes d’un tableau,llm,,fr,en,direct_translation,70,,,,,,,,awaiting_llm_access
+human-1000087,human,L’Analyse Factorielle Discriminante de Tableaux Multiples,llm,,fr,en,direct_translation,88,,,,,,,,awaiting_llm_access
+human-1000088,human,Substitution de modèle et approche multifidélité en expérimentation numérique,llm,,fr,en,direct_translation,105,,,,,,,,awaiting_llm_access
+human-1000089,human,Évaluation de prédictions dynamiques : quelques méthodes et applications au pronostic de la démence,llm,,fr,en,direct_translation,195,,,,,,,,awaiting_llm_access
+human-1000090,human,Indices de Sobol généralisés aux variables dépendantes : tests de performance de l’algorithme HOGS couplé à plusieurs estimateurs paramétriques,llm,,fr,en,direct_translation,207,,,,,,,,awaiting_llm_access
+human-1000091,human,Génération de graphes aléatoires par échanges multiples d’arêtes,llm,,fr,en,direct_translation,152,,,,,,,,awaiting_llm_access
+human-1000092,human,"Le chantier de la tour de Mutte à Metz :  regards sur la production du fer en Lorraine  à la fin du Moyen Age. Fouille de données, analyses prédictives et traitement spatial des données",llm,,fr,en,direct_translation,204,,,,,,,,awaiting_llm_access
+human-1000093,human,La mobilité inter-entreprises des migrants de Tunisie en région parisienne dans les Trente Glorieuses. Quelques outils statistiques au service d’une démarche historienne,llm,,fr,en,direct_translation,163,,,,,,,,awaiting_llm_access
+human-1000094,human,Un problème clé de la paléodémographie : comment estimer l’âge au décès ?,llm,,fr,en,direct_translation,250,,,,,,,,awaiting_llm_access
+human-1000095,human,Une alternative robuste au maximum de vraisemblance : la $\rho $-estimation,llm,,fr,en,direct_translation,204,,,,,,,,awaiting_llm_access
+human-1000096,human,Aptitude des modèles des plus proches voisins à la réduction de l’erreur expérimentale en expérimentation agronomique sur champ : Une illustration,llm,,fr,en,direct_translation,206,,,,,,,,awaiting_llm_access
+human-1000097,human,Reconstruction automatique de formulaires d’enquête médicale sur la culture de sécurité des patients par une méthode de factorisation matricielle bayésienne,llm,,fr,en,direct_translation,221,,,,,,,,awaiting_llm_access
+human-1000098,human,"Décrire, prendre en compte, imputer et évaluer les valeurs manquantes dans les études statistiques : une revue des approches existantes",llm,,fr,en,direct_translation,63,,,,,,,,awaiting_llm_access
+human-1000099,human,Détection non-supervisée d’observations atypiques en contrôle de qualité : un survol,llm,,fr,en,direct_translation,218,,,,,,,,awaiting_llm_access
+human-1000100,human,Revue Bibliographique des Méthodes de  Couplage des Bases de Données : Applications et Perspectives dans le  Cas des Données de Santé Publique,llm,,fr,en,direct_translation,180,,,,,,,,awaiting_llm_access
+human-2000001,human,学生成绩的统计分析,llm,,zh-CN,en,direct_translation,95,,,,,,,,awaiting_llm_access
+human-2000002,human,乌鲁木齐大气环境影响因素研究,llm,,zh-CN,en,direct_translation,135,,,,,,,,awaiting_llm_access
+human-2000003,human,基于复合分位数回归的股市风险研究,llm,,zh-CN,en,direct_translation,109,,,,,,,,awaiting_llm_access
+human-2000004,human,我国各地区教育发展水平的无交叉分位回归模型,llm,,zh-CN,en,direct_translation,111,,,,,,,,awaiting_llm_access
+human-2000005,human,基于系统聚类的环境质量对城镇居民医疗支出的影响分析,llm,,zh-CN,en,direct_translation,121,,,,,,,,awaiting_llm_access
+human-2000006,human,土地储备方案的投资决策风险评估,llm,,zh-CN,en,direct_translation,142,,,,,,,,awaiting_llm_access
+human-2000007,human,基于时间加权历史模拟法的VaR来构建最优投资组合,llm,,zh-CN,en,direct_translation,104,,,,,,,,awaiting_llm_access
+human-2000008,human,保险合同在险价值的一种蒙特卡洛模拟算法,llm,,zh-CN,en,direct_translation,108,,,,,,,,awaiting_llm_access
+human-2000009,human,基于R软件分析两组专家对五个葡萄酒样品的评分数据,llm,,zh-CN,en,direct_translation,226,,,,,,,,awaiting_llm_access
+human-2000010,human,证券市场对数收益率的广义偏斜t分布,llm,,zh-CN,en,direct_translation,104,,,,,,,,awaiting_llm_access
+human-2000011,human,广东进出口与三大产业的关系研究,llm,,zh-CN,en,direct_translation,99,,,,,,,,awaiting_llm_access
+human-2000012,human,线性回归模型中响应值的选取对二分类问题的影响,llm,,zh-CN,en,direct_translation,94,,,,,,,,awaiting_llm_access
+human-2000013,human,混沌时间序列的局域多项式系数建模及预测,llm,,zh-CN,en,direct_translation,137,,,,,,,,awaiting_llm_access
+human-2000014,human,埃博拉疫情控制模型,llm,,zh-CN,en,direct_translation,262,,,,,,,,awaiting_llm_access
+human-2000015,human,基于协整分析的广州市经济增长与就业关系研究,llm,,zh-CN,en,direct_translation,124,,,,,,,,awaiting_llm_access
+human-2000016,human,渔民可持续生计资本与生计策略的关系研究：以山东长岛为例,llm,,zh-CN,en,direct_translation,109,,,,,,,,awaiting_llm_access
+human-2000017,human,广州市财政收入分析及预测模型,llm,,zh-CN,en,direct_translation,134,,,,,,,,awaiting_llm_access
+human-2000018,human,基于联立方程和分布滞后模型的吉林省城乡居民收入差距影响因素分析,llm,,zh-CN,en,direct_translation,184,,,,,,,,awaiting_llm_access
+human-2000019,human,新疆婴儿死亡率的变动趋势及区域差异研究,llm,,zh-CN,en,direct_translation,96,,,,,,,,awaiting_llm_access
+human-2000020,human,组合时间序列模型在江西省农业总产值预测中的应用,llm,,zh-CN,en,direct_translation,130,,,,,,,,awaiting_llm_access
+human-2000021,human,广义指数分布参数变点的检验,llm,,zh-CN,en,direct_translation,121,,,,,,,,awaiting_llm_access
+human-2000022,human,“互联网+”时代的出租车资源配置的研究,llm,,zh-CN,en,direct_translation,114,,,,,,,,awaiting_llm_access
+human-2000023,human,基于农作物生长优选环境的方差分析模型,llm,,zh-CN,en,direct_translation,110,,,,,,,,awaiting_llm_access
+human-2000024,human,从结构变量本身对顾客满意度测评模型的研究分析,llm,,zh-CN,en,direct_translation,127,,,,,,,,awaiting_llm_access
+human-2000025,human,砂基液化的因素筛选及预测模型,llm,,zh-CN,en,direct_translation,176,,,,,,,,awaiting_llm_access
+human-2000026,human,基于双边核估计的保持跳跃曲线回归过程,llm,,zh-CN,en,direct_translation,149,,,,,,,,awaiting_llm_access
+human-2000027,human,基于截断回归模型的网络拍卖成交价格影响因素分析,llm,,zh-CN,en,direct_translation,135,,,,,,,,awaiting_llm_access
+human-2000028,human,随机区间收益金融市场的无强占优分析,llm,,zh-CN,en,direct_translation,117,,,,,,,,awaiting_llm_access
+human-2000029,human,广义正态分布族及其应用,llm,,zh-CN,en,direct_translation,110,,,,,,,,awaiting_llm_access
+human-2000030,human,基于灰色关联的河南省现代农业发展影响因素分析,llm,,zh-CN,en,direct_translation,94,,,,,,,,awaiting_llm_access
+human-2000031,human,基于机器学习对森林火灾的预测分析,llm,,zh-CN,en,direct_translation,251,,,,,,,,awaiting_llm_access
+human-2000032,human,利用次序截尾数据线性回归方法推断正态总体的未知参数,llm,,zh-CN,en,direct_translation,111,,,,,,,,awaiting_llm_access
+human-2000033,human,电商大数据网络指数统计建模与分析,llm,,zh-CN,en,direct_translation,108,,,,,,,,awaiting_llm_access
+human-2000034,human,基于经验累积分布的正态和均匀混合分布参数估计,llm,,zh-CN,en,direct_translation,196,,,,,,,,awaiting_llm_access
+human-2000035,human,信用卡违约预测模型分析以及影响因素探究,llm,,zh-CN,en,direct_translation,177,,,,,,,,awaiting_llm_access
+human-2000036,human,基于数据分析的珠三角地区空气质量与呼吸系统疾病关系研究,llm,,zh-CN,en,direct_translation,157,,,,,,,,awaiting_llm_access
+human-2000037,human,基于LASSO-SVM模型的银行定期存款电话营销预测,llm,,zh-CN,en,direct_translation,149,,,,,,,,awaiting_llm_access
+human-2000038,human,含有潜变量的Cobb-Douglas生产函数模型及其实证分析,llm,,zh-CN,en,direct_translation,104,,,,,,,,awaiting_llm_access
+human-2000039,human,股票预报的因子分析模型探究,llm,,zh-CN,en,direct_translation,97,,,,,,,,awaiting_llm_access
+human-2000040,human,基于Gibbs抽样的集装箱吞吐量Bayes AR(p)分析,llm,,zh-CN,en,direct_translation,121,,,,,,,,awaiting_llm_access
+human-2000041,human,基于ARMA模型的成都市空气质量预测研究,llm,,zh-CN,en,direct_translation,107,,,,,,,,awaiting_llm_access
+human-2000042,human,网络招聘信息的分析与挖掘,llm,,zh-CN,en,direct_translation,91,,,,,,,,awaiting_llm_access
+human-2000043,human,上证50ETF期权的定价方法与风险控制研究,llm,,zh-CN,en,direct_translation,132,,,,,,,,awaiting_llm_access
+human-2000044,human,卷烟行业工厂对标评价与展示方法及应用,llm,,zh-CN,en,direct_translation,141,,,,,,,,awaiting_llm_access
+human-2000045,human,样本协方差矩阵和样本相关矩阵及其在样本主成分中的应用,llm,,zh-CN,en,direct_translation,111,,,,,,,,awaiting_llm_access
+human-2000046,human,基于主成分分析的房地产行业上市公司综合评价研究,llm,,zh-CN,en,direct_translation,103,,,,,,,,awaiting_llm_access
+human-2000047,human,基于Lasso方法的我国能源消费影响因素分析,llm,,zh-CN,en,direct_translation,248,,,,,,,,awaiting_llm_access
+human-2000048,human,粤桂黔高铁经济带金融合作发展数学模型的实证研究,llm,,zh-CN,en,direct_translation,134,,,,,,,,awaiting_llm_access
+human-2000049,human,边际赔偿函数和违约风险下的最优再保险,llm,,zh-CN,en,direct_translation,100,,,,,,,,awaiting_llm_access
+human-2000050,human,均衡生产水平评价方法研究及实例分析——以红河卷烟厂卷包部为例,llm,,zh-CN,en,direct_translation,93,,,,,,,,awaiting_llm_access
+human-2000051,human,拟合威布尔随机寿命S-N曲线的新算法,llm,,zh-CN,en,direct_translation,108,,,,,,,,awaiting_llm_access
+human-2000052,human,基于二维Markov链和中继聚合方法的多跳ARQ系统吞吐量的分析,llm,,zh-CN,en,direct_translation,210,,,,,,,,awaiting_llm_access
+human-2000053,human,我国碳交易价格与石油价格互动关系的VAR模型分析,llm,,zh-CN,en,direct_translation,111,,,,,,,,awaiting_llm_access
+human-2000054,human,风电功率统计建模及预测,llm,,zh-CN,en,direct_translation,110,,,,,,,,awaiting_llm_access
+human-2000055,human,河北省工业结构调整对碳排放影响的实证分析,llm,,zh-CN,en,direct_translation,99,,,,,,,,awaiting_llm_access
+human-2000056,human,基于POT模型的地震再保险定价研究,llm,,zh-CN,en,direct_translation,127,,,,,,,,awaiting_llm_access
+human-2000057,human,中国对日本贸易隐含碳排放余额的测算,llm,,zh-CN,en,direct_translation,114,,,,,,,,awaiting_llm_access
+human-2000058,human,空间统计学方法及相关软件在旅游研究中的应用,llm,,zh-CN,en,direct_translation,105,,,,,,,,awaiting_llm_access
+human-2000059,human,高数成绩与高考成绩的分层回归模型影响分析,llm,,zh-CN,en,direct_translation,167,,,,,,,,awaiting_llm_access
+human-2000060,human,基于Stacking集成学习算法的个人信用评估模型,llm,,zh-CN,en,direct_translation,117,,,,,,,,awaiting_llm_access
+human-2000061,human,影响糖尿病患者糖化血红蛋白含量的主要危险因素统计分析,llm,,zh-CN,en,direct_translation,98,,,,,,,,awaiting_llm_access
+human-2000062,human,不同类型数据下混合模型参数估计效果的对比研究,llm,,zh-CN,en,direct_translation,117,,,,,,,,awaiting_llm_access
+human-2000063,human,神经网络在电动汽车电机寿命预测中的应用,llm,,zh-CN,en,direct_translation,149,,,,,,,,awaiting_llm_access
+human-2000064,human,体育比赛中的一类概率分布问题,llm,,zh-CN,en,direct_translation,118,,,,,,,,awaiting_llm_access
+human-2000065,human,基于ARIMA模型的河南省全社会固定资产投资预测分析,llm,,zh-CN,en,direct_translation,127,,,,,,,,awaiting_llm_access
+human-2000066,human,基于结构方程模型的大学生时间管理对学业影响的相关性分析,llm,,zh-CN,en,direct_translation,170,,,,,,,,awaiting_llm_access
+human-2000067,human,在做市商机制下预测我国股票市场价格模型的研究,llm,,zh-CN,en,direct_translation,204,,,,,,,,awaiting_llm_access
+human-2000068,human,基于GARCH-EVT-Copula的WCVaR鲁棒投资组合模型,llm,,zh-CN,en,direct_translation,179,,,,,,,,awaiting_llm_access
+human-2000069,human,用于威布尔参数估计的高阶统计量,llm,,zh-CN,en,direct_translation,108,,,,,,,,awaiting_llm_access
+human-2000070,human,关于我国物价水平的时间序列分析,llm,,zh-CN,en,direct_translation,111,,,,,,,,awaiting_llm_access
+human-2000071,human,大学生统计课程学习态度的结构方程模型,llm,,zh-CN,en,direct_translation,117,,,,,,,,awaiting_llm_access
+human-2000072,human,基于Cox比例风险回归模型、LASSO与生存树的乳腺癌预后,llm,,zh-CN,en,direct_translation,171,,,,,,,,awaiting_llm_access
+human-2000073,human,单位根过程与分整过程间变化变点的Sieve Bootstrap检验,llm,,zh-CN,en,direct_translation,113,,,,,,,,awaiting_llm_access
+human-2000074,human,劳动力质量、收入差距对中国经济影响的空间面板分析,llm,,zh-CN,en,direct_translation,135,,,,,,,,awaiting_llm_access
+human-2000075,human,基于矩阵优化填充和结构性先验统计信息的气象数据恢复,llm,,zh-CN,en,direct_translation,204,,,,,,,,awaiting_llm_access
+human-2000076,human,EM算法对缺失数据极大似然估计的实证研究,llm,,zh-CN,en,direct_translation,108,,,,,,,,awaiting_llm_access
+human-2000077,human,房地产周期性波动的谱分析研究,llm,,zh-CN,en,direct_translation,97,,,,,,,,awaiting_llm_access
+human-2000078,human,基于Gibbs抽样的分层贝叶斯模型在火灾发生次数统计推断中的应用,llm,,zh-CN,en,direct_translation,98,,,,,,,,awaiting_llm_access
+human-2000079,human,基于随机前沿分析的卫生绩效评价——以甘肃省为例,llm,,zh-CN,en,direct_translation,111,,,,,,,,awaiting_llm_access
+human-2000080,human,基于空间等价性的成分数据变换方法比较研究,llm,,zh-CN,en,direct_translation,199,,,,,,,,awaiting_llm_access
+human-2000081,human,中美股市股价间联动性分析,llm,,zh-CN,en,direct_translation,202,,,,,,,,awaiting_llm_access
+human-2000082,human,基于Vine Copula的上证股指行业板块风险度量,llm,,zh-CN,en,direct_translation,156,,,,,,,,awaiting_llm_access
+human-2000083,human,基于分位数回归VaR模型的股票风险实证分析,llm,,zh-CN,en,direct_translation,98,,,,,,,,awaiting_llm_access
+human-2000084,human,能源消耗、经济增长和碳排放之间的实证分析——以中部八省为例,llm,,zh-CN,en,direct_translation,94,,,,,,,,awaiting_llm_access
+human-2000085,human,对高校学生评优评先方案的统计学分析与论证,llm,,zh-CN,en,direct_translation,142,,,,,,,,awaiting_llm_access
+human-2000086,human,基于灰色关联度和协方差的学生成绩实证分析,llm,,zh-CN,en,direct_translation,145,,,,,,,,awaiting_llm_access
+human-2000087,human,CEV模型下鲁棒最优投资和超额损失再保险问题研究,llm,,zh-CN,en,direct_translation,119,,,,,,,,awaiting_llm_access
+human-2000088,human,美国大豆价格对国内物价水平的影响,llm,,zh-CN,en,direct_translation,128,,,,,,,,awaiting_llm_access
+human-2000089,human,关于我国地区及城乡与消费支出结构的有关分析,llm,,zh-CN,en,direct_translation,126,,,,,,,,awaiting_llm_access
+human-2000090,human,稀疏模型下的模型选择方法比较及应用,llm,,zh-CN,en,direct_translation,176,,,,,,,,awaiting_llm_access
+human-2000091,human,基于EMD的北京与天津PM2.5相关结构探究,llm,,zh-CN,en,direct_translation,115,,,,,,,,awaiting_llm_access
+human-2000092,human,不同经济发展水平的国家进出口贸易总额与GDP之间的关系,llm,,zh-CN,en,direct_translation,165,,,,,,,,awaiting_llm_access
+human-2000093,human,基于最优加权法的组合预测模型在海口市房价预测中的应用,llm,,zh-CN,en,direct_translation,146,,,,,,,,awaiting_llm_access
+human-2000094,human,基于Meta-US-SBM模型的长株潭生态效率测度与评价,llm,,zh-CN,en,direct_translation,165,,,,,,,,awaiting_llm_access
+human-2000095,human,基于复化Simpson公式改进的灰色神经网络组合模型对国民总收入的预测,llm,,zh-CN,en,direct_translation,176,,,,,,,,awaiting_llm_access
+human-2000096,human,西部地区上市公司融资租赁影响因素实证分析,llm,,zh-CN,en,direct_translation,93,,,,,,,,awaiting_llm_access
+human-2000097,human,我国核心通货膨胀率的估计和分析——基于SVAR模型,llm,,zh-CN,en,direct_translation,109,,,,,,,,awaiting_llm_access
+human-2000098,human,基于问卷调查的互联网自行车满意度Logistic回归分析：老年人视角分析,llm,,zh-CN,en,direct_translation,174,,,,,,,,awaiting_llm_access
+human-2000099,human,沪深股票价格的影响因素分析,llm,,zh-CN,en,direct_translation,108,,,,,,,,awaiting_llm_access
+human-2000100,human,关于中国农村居民收入影响因素的计量报告,llm,,zh-CN,en,direct_translation,92,,,,,,,,awaiting_llm_access
+human-3000001,human,МЕТОДОЛОГИЯ ОЦЕНКИ РЕЗУЛЬТАТОВ ИНТЕЛЛЕКТУАЛЬНОЙ ДЕЯТЕЛЬНОСТИ,llm,,ru,en,direct_translation,59,,,,,,,,awaiting_llm_access
+human-3000002,human,О ВЛИЯНИИ СОЦИАЛЬНОЙ ПОЛИТИКИ ГОСУДАРСТВА НА РАЗВИТИЕ СПОРТА В РФ,llm,,ru,en,direct_translation,55,,,,,,,,awaiting_llm_access
+human-3000003,human,ОЦЕНКА ВКЛАДА ИНТЕЛЛЕКТУАЛЬНОЙ ДЕЯТЕЛЬНОСТИ В СОВРЕМЕННУЮ ЭКОНОМИКУ РОССИИ,llm,,ru,en,direct_translation,58,,,,,,,,awaiting_llm_access
+human-3000004,human,ОСОБЕННОСТИ РЫНКА ЖИЛЬЯ КАК ОБЪЕКТА СТАТИСТИЧЕСКОГО ИССЛЕДОВАНИЯ,llm,,ru,en,direct_translation,39,,,,,,,,awaiting_llm_access
+human-3000005,human,ПРОГНОЗИРОВАНИЕ ОСТАТОЧНОГО РЕСУРСА ТЕХНИЧЕСКИХ СИСТЕМ С ПОМОЩЬЮ ПАРАМЕТРИЧЕСКИХ МОДЕЛЕЙ ИЗМЕНЕНИЯ НАДЁЖНОСТИ,llm,,ru,en,direct_translation,59,,,,,,,,awaiting_llm_access
+human-3000006,human,ИССЛЕДОВАНИЕ УЧЕТА ВРЕМЕННОЙ СТОИМОСТИ ДЕНЕГ В КЛАССИЧЕСКИХ МНОГОНОМЕНКЛАТУРНЫХ МОДЕЛЯХ УПРАВЛЕНИЯ ЗАПАСАМИ,llm,,ru,en,direct_translation,89,,,,,,,,awaiting_llm_access
+human-3000007,human,МЕТОДИЧЕСКИЕ АСПЕКТЫ СТРАТИФИКАЦИИ АУДИТОРСКОЙ ВЫБОРКИ,llm,,ru,en,direct_translation,73,,,,,,,,awaiting_llm_access
+human-3000008,human,РАЗРАБОТКА РЕЙТИНГОВОЙ МОДЕЛИ ОЦЕНКИ НАУЧНЫХ ПРОЕКТОВ,llm,,ru,en,direct_translation,58,,,,,,,,awaiting_llm_access
+human-3000009,human,АНАЛИЗ ДОСТАТОЧНОСТИ СОБСТВЕННЫХ ПЛАТЕЖНЫХ СРЕДСТВ ЗА ПЕРИОД,llm,,ru,en,direct_translation,76,,,,,,,,awaiting_llm_access
+human-3000010,human,ОПРЕДЕЛЕНИЕ ГРАНИЦ ДЕЯТЕЛЬНОСТИ БЮДЖЕТНЫХ ОРГАНИЗАЦИЙ ДОШКОЛЬНОГО ОБРАЗОВАНИЯ КАК ОБЪЕКТА СТАТИСТИЧЕСКОГО ИЗУЧЕНИЯ,llm,,ru,en,direct_translation,43,,,,,,,,awaiting_llm_access
+human-3000011,human,ПРИМЕНЕНИЕ МЕТОДОВ КОРРЕКЦИИ ПО МИНИМУМУ ПОЛИЭДРАЛЬНЫХ НОРМ К ЗАДАЧАМ РЕГРЕССИИ,llm,,ru,en,direct_translation,53,,,,,,,,awaiting_llm_access
+human-3000012,human,ПРОГНОЗИРОВАНИЕ И ПРИНЯТИЕ РЕШЕНИЙ С ПРИМЕНЕНИЕМ ЗАКОНОВ РАСПРЕДЕЛЕНИЯ СЛУЧАЙНЫХ ЭКОНОМИЧЕСКИХ ПОКАЗАТЕЛЕЙ,llm,,ru,en,direct_translation,45,,,,,,,,awaiting_llm_access
+human-3000013,human,СЕКТОР ФИНАНСОВЫХ КОРПОРАЦИЙ КАК ОБЪЕКТ ФИНАНСОВОГО И СТАТИСТИЧЕСКОГО АНАЛИЗА,llm,,ru,en,direct_translation,44,,,,,,,,awaiting_llm_access
+human-3000014,human,РАЗРАБОТКА МОДЕЛИ АВТОМАТИЧЕСКОЙ ГЕНЕРАЦИИ СУММ ИТОГОВЫХ КОМИССИЙ В МЕЖДУНАРОДНЫХ МЕЖБАНКОВСКИХ РАСЧЕТАХ,llm,,ru,en,direct_translation,66,,,,,,,,awaiting_llm_access
+human-3000015,human,ФАКТОРНЫЙ АНАЛИЗ КОНКУРЕНТОСПОСОБНОСТИ ПЕРСОНАЛА,llm,,ru,en,direct_translation,43,,,,,,,,awaiting_llm_access
+human-3000016,human,ОЦЕНКА ЭФФЕКТИВНОСТИ МЕРОПРИЯТИЙ ПО ВЫЯВЛЕНИЮ НЕЦЕЛЕВОГО РАСХОДОВАНИЯ РЕСУРСОВ,llm,,ru,en,direct_translation,88,,,,,,,,awaiting_llm_access
+human-3000017,human,ОЦЕНКА УСТОЙЧИВОГО СОЦИАЛЬНО-ЭКОНОМИЧЕСКОГО РАЗВИТИЯ РЕГИОНА С ИСПОЛЬЗОВАНИЕМ КОЭФФИЦИЕНТОВ ЭЛАСТИЧНОСТИ,llm,,ru,en,direct_translation,42,,,,,,,,awaiting_llm_access
+human-3000018,human,"СТАТИСТИЧЕСКИЕ МЕТОДЫ АНАЛИЗА ФИНАНСОВЫХ ПОКАЗАТЕЛЕЙ, НЕОБХОДИМЫЕ ДЛЯ СОЗДАНИЯ МОДЕЛИ ОЦЕНКИ СТОИМОСТИ КОМПАНИИ",llm,,ru,en,direct_translation,44,,,,,,,,awaiting_llm_access
+human-3000019,human,МЕТОДИЧЕСКОЕ ОБЕСПЕЧЕНИЕ СТАТИСТИЧЕСКОГО ИССЛЕДОВАНИЯ ЭКОНОМИЧЕСКИХ АКТИВОВ ФИНАНСОВЫХ КОРПОРАЦИЙ,llm,,ru,en,direct_translation,64,,,,,,,,awaiting_llm_access
+human-3000020,human,ИНВЕСТИЦИОННАЯ ПРИВЛЕКАТЕЛЬНОСТЬ ЭКОНОМИКИ КИТАЯ В УСЛОВИЯХ СОВРЕМЕННОЙ ГЛОБАЛИЗАЦИИ,llm,,ru,en,direct_translation,59,,,,,,,,awaiting_llm_access
+human-3000021,human,"АНАЛИЗ ВНЕШНИХ ФАКТОРОВ, ВЛИЯЮЩИХ НА ЦЕНООБРАЗОВАНИЕ",llm,,ru,en,direct_translation,93,,,,,,,,awaiting_llm_access
+human-3000022,human,ИНФОРМАЦИОННО-СТАТИСТИЧЕСКОЕ ОБЕСПЕЧЕНИЕ АНАЛИЗА ОХРАНЫ ЛЕСНЫХ ЗЕМЕЛЬ ОТ ПОЖАРОВ,llm,,ru,en,direct_translation,65,,,,,,,,awaiting_llm_access
+human-3000023,human,СТАТИСТИЧЕСКИЙ АНАЛИЗ ЭФФЕКТИВНОСТИ ПРОИЗВОДСТВА И ПОТРЕБЛЕНИЯ МОЛОЧНОЙ ПРОДУКЦИИ,llm,,ru,en,direct_translation,84,,,,,,,,awaiting_llm_access
+human-3000024,human,МНОГОМЕРНЫЙ СТАТИСТИЧЕСКИЙ АНАЛИЗ ПОТРЕБИТЕЛЬСКИХ ПРЕДПОЧТЕНИЙ НА РЫНКЕ КИСЛОМОЛОЧНОЙ ПРОДУКЦИИ,llm,,ru,en,direct_translation,40,,,,,,,,awaiting_llm_access
+human-3000025,human,ОЦЕНКА ЭФФЕКТИВНОСТИ И СРАВНЕНИЕ МОДЕЛЕЙ БИЗНЕС-АНАЛИТИЧЕСКИХ ПРОЕКТОВ С ПРИМЕНЕНИЕМ ТЕХНОЛОГИЙ DATA MINING,llm,,ru,en,direct_translation,45,,,,,,,,awaiting_llm_access
+human-3000026,human,ВОПРОСЫ И ПРОБЛЕМЫ ВЗАИМОДЕЙСТВИЯ РЫНКА ТРУДА И РЫНКА ОБРАЗОВАТЕЛЬНЫХ УСЛУГ,llm,,ru,en,direct_translation,67,,,,,,,,awaiting_llm_access
+human-3000027,human,ОСНОВНЫЕ ТЕНДЕНЦИИ ФОРМИРОВАНИЯ И РАЗВИТИЯ ИННОВАЦИОННОЙ ЭКОНОМИКИ В РЕСПУБЛИКЕ УЗБЕКИСТАН,llm,,ru,en,direct_translation,54,,,,,,,,awaiting_llm_access
+human-3000028,human,ЧИСЛЕННОСТЬ И СОСТАВ МЕДИЦИНСКОГО ПЕРСОНАЛА В ГОРОДАХ СИБИРИ В ГОДЫ ВЕЛИКОЙ ОТЕЧЕСТВЕННОЙ ВОЙНЫ: 1941-1945,llm,,ru,en,direct_translation,69,,,,,,,,awaiting_llm_access
+human-3000029,human,МОНИТОРИНГ УСТОЙЧИВОГО РАЗВИТИЯ ОТРАСЛЕЙ ПРОМЫШЛЕННОСТИ НА ОСНОВЕ МНОГОКРИТЕРИАЛЬНОГО ПОДХОДА,llm,,ru,en,direct_translation,51,,,,,,,,awaiting_llm_access
+human-3000030,human,ПРОГНОЗИРОВАНИЕ ПОТОКОВ ПРЯМЫХ ИНОСТРАННЫХ ИНВЕСТИЦИЙ В РЕГИОНЫ РФ,llm,,ru,en,direct_translation,71,,,,,,,,awaiting_llm_access
+human-3000031,human,МЕТОДИКА ОРГАНИЗАЦИИ МОНИТОРИНГА СТАТИСТИЧЕСКИХ ПОКАЗАТЕЛЕЙ ЭФФЕКТИВНОСТИ ПРОЕКТОВ ПО РЕАЛИЗАЦИИ ОСНОВНЫХ НАПРАВЛЕНИЙ ДЕЯТЕЛЬНОСТИ ПРАВИТЕЛЬСТВА В СФЕРЕ ВОСПРОИЗВОДСТВА И ИСПОЛЬЗОВАНИЯ ПРИРОДНЫХ РЕСУРСОВ,llm,,ru,en,direct_translation,56,,,,,,,,awaiting_llm_access
+human-3000032,human,ОЦЕНКА ФОРМИРОВАНИЯ И ИСПОЛЬЗОВАНИЯ ИННОВАЦИОННОГО ПОТЕНЦИАЛА НАЦИОНАЛЬНОЙ ЭКОНОМИКИ,llm,,ru,en,direct_translation,53,,,,,,,,awaiting_llm_access
+human-3000033,human,АНАЛИЗ ЭКСПОРТНОГО ПОТЕНЦИАЛА И РОЛИ РОССИИ НА МИРОВОМ РЫНКЕ УГЛЯ,llm,,ru,en,direct_translation,66,,,,,,,,awaiting_llm_access
+human-3000034,human,МОДЕЛИРОВАНИЕ ТЕМПОВ РОСТА ЧИСЛЕННОСТИ НАСЕЛЕНИЯ ГОРОДОВ РОССИИ: ПРОСТРАНСТВЕННЫЙ АСПЕКТ,llm,,ru,en,direct_translation,51,,,,,,,,awaiting_llm_access
+human-3000035,human,МАТЕМАТИКО-СТАТИСТИЧЕСКОЕ МОДЕЛИРОВАНИЕ ИНТЕГРАЦИОННОЙ АКТИВНОСТИ РОССИЙСКИХ КОМПАНИЙ РАЗЛИЧНЫХ СЕКТОРОВ ЭКОНОМИКИ РФ,llm,,ru,en,direct_translation,41,,,,,,,,awaiting_llm_access
+human-3000036,human,МЕТРИКИ ДЛЯ ДИНАМИЧЕСКОГО МАСШТАБИРОВАНИЯ БАЗ ДАННЫХ В ОБЛАЧНЫХ СРЕДАХ,llm,,ru,en,direct_translation,76,,,,,,,,awaiting_llm_access
+human-3000037,human,СРАВНИТЕЛЬНЫЙ СТАТИСТИЧЕСКИЙ АНАЛИЗ НЕНАБЛЮДАЕМОЙ ЭКОНОМИКИ В РОССИИ И КАЗАХСТАНЕ,llm,,ru,en,direct_translation,37,,,,,,,,awaiting_llm_access
+human-3000038,human,СТАТИСТИЧЕСКИЙ АНАЛИЗ ПРОСТРАНСТВЕННОЙ ДИФФЕРЕНЦИАЦИИ ДОХОДОВ ПЕНСИОННОЙ СИСТЕМЫ,llm,,ru,en,direct_translation,52,,,,,,,,awaiting_llm_access
+human-3000039,human,МИКРОФИНАНСИРОВАНИЕ В АРМЕНИИ,llm,,ru,en,direct_translation,58,,,,,,,,awaiting_llm_access
+human-3000040,human,О ПРОГНОЗИРОВАНИИ ФИНАНСОВЫХ ВРЕМЕННЫХ РЯДОВ С ПОМОЩЬЮ МЕТОДА САМООРГАНИЗОВАННОЙ КРИТИЧНОСТИ,llm,,ru,en,direct_translation,55,,,,,,,,awaiting_llm_access
+human-3000041,human,СТАТИСТИЧЕСКАЯ ОЦЕНКА ИНТЕНСИФИКАЦИИ ИСПОЛЬЗОВАНИЯ ЛЕСОВ,llm,,ru,en,direct_translation,65,,,,,,,,awaiting_llm_access
+human-3000042,human,ПРИМЕНЕНИЕ МЕТОДА МНОГОУГОЛЬНИКОВ ДЛЯ АНАЛИЗА ДИФФЕРЕНЦИАЦИИ РЕГИОНОВ ПРИВОЛЖСКОГО ФЕДЕРАЛЬНОГО ОКРУГА ПО УРОВНЮ СОЦИАЛЬНОЙ КОМФОРТНОСТИ ПРОЖИВАНИЯ НАСЕЛЕНИЯ,llm,,ru,en,direct_translation,62,,,,,,,,awaiting_llm_access
+human-3000043,human,СТРАТЕГИЧЕСКОЕ ПЛАНИРОВАНИЕ НА ПРЕДПРИЯТИИ: ПРИМЕНЕНИЕ МЕТОДА АНАЛИЗА ИЕРАРХИЙ ДЛЯ СТРАТЕГИЧЕСКОГО МОНИТОРИНГА ДЕЯТЕЛЬНОСТИ,llm,,ru,en,direct_translation,118,,,,,,,,awaiting_llm_access
+human-3000044,human,МИРОВОЙ РЫНОК НЕФТИ: ТЕКУЩЕЕ СОСТОЯНИЕ И ПЕРСПЕКТИВЫ РАЗВИТИЯ,llm,,ru,en,direct_translation,52,,,,,,,,awaiting_llm_access
+human-3000045,human,ОТНОШЕНИЕ НАСЕЛЕНИЯ К ПРОБЛЕМЕ ВЛИЯНИЯ ОБРАЗОВАНИЯ И НАУКИ НА РАЗВИТИЕ ОБЩЕСТВА,llm,,ru,en,direct_translation,73,,,,,,,,awaiting_llm_access
+human-3000046,human,СОЦИАЛЬНО-ЭКОНОМИЧЕСКИЕ ПОСЛЕДСТВИЯ ГОСУДАРСТВЕННОЙ АГРАРНОЙ ПОЛИТИКИ В 1960-е - НАЧАЛЕ 1980-х гг. ДЛЯ РОССИЙСКОЙ ДЕРЕВНИ (НА ПРИМЕРЕ ЦЕНТРАЛЬНОГО РАЙОНА),llm,,ru,en,direct_translation,82,,,,,,,,awaiting_llm_access
+human-3000047,human,ПРОДВИЖЕНИЕ ТОВАРОВ И АНАЛИЗ РЫНКА ЭЛЕКТРОИНСТРУМЕНТОВ,llm,,ru,en,direct_translation,54,,,,,,,,awaiting_llm_access
+human-3000048,human,ИНФОРМАЦИОННО-ТЕЛЕКОММУНИКАЦИОННАЯ ИНФРАСТРУКТУРА ИНФОРМАЦИОННОГО ОБЩЕСТВА: ФАКТОРЫ И ДОСТИЖЕНИЯ РЕАЛИЗАЦИИ,llm,,ru,en,direct_translation,82,,,,,,,,awaiting_llm_access
+human-3000049,human,СТАТИСТИЧЕСКАЯ ОЦЕНКА ВЛИЯНИЯ ИНВЕСТИЦИЙ В ИНФРАСТРУКТУРНЫЙ КОМПЛЕКС НА ЭКОНОМИЧЕСКОЕ ПОЛОЖЕНИЕ РЕГИОНА,llm,,ru,en,direct_translation,41,,,,,,,,awaiting_llm_access
+human-3000050,human,АНАЛИЗ ТЕРРИТОРИАЛЬНОГО РАЗВИТИЯ РЕСПУБЛИКИ БУРЯТИЯ,llm,,ru,en,direct_translation,76,,,,,,,,awaiting_llm_access
+human-3000051,human,АНАЛИЗ ФАКТОРОВ ЗАВИСИМОСТИ ИННОВАЦИОННОЙ АКТИВНОСТИ ОРГАНИЗАЦИЙ МОСКОВСКОЙ ОБЛАСТИ,llm,,ru,en,direct_translation,50,,,,,,,,awaiting_llm_access
+human-3000052,human,МОДЕЛИРОВАНИЕ И СТРУКТУРИЗАЦИЯ СИСТЕМЫ УПРАВЛЕНИЯ ПРЕДПРИЯТИЯМИ КУРОРТНО-РЕКРЕАЦИОННОЙ СФЕРЫ НА ОСНОВЕ ЭЛЕМЕНТОВ ТЕОРИИ НЕЙРОННЫХ СЕТЕЙ: ОСНОВЫ МЕТОДОЛОГИИ,llm,,ru,en,direct_translation,55,,,,,,,,awaiting_llm_access
+human-3000053,human,ОСОБЕННОСТИ ЭКОНОМИКО-СТАТИСТИЧЕСКОГО АНАЛИЗА ЦЕНЫ И СТОИМОСТИ НА РЫНКЕ ЖИЛОЙ НЕДВИЖИМОСТИ Г. МОСКВЫ,llm,,ru,en,direct_translation,47,,,,,,,,awaiting_llm_access
+human-3000054,human,О МЕТОДЕ ОПРЕДЕЛЕНИЯ ПАРАМЕТРОВ ОЦЕНИВАНИЯ ПРОМЕЖУТОЧНЫХ УЗЛОВ ПЕРЕДАЧИ ДАННЫХ ПРИ МАРШРУТИЗАЦИИ В ИЕРАРХИЧЕСКИХ СЕТЯХ РАЗНОЙ ТОПОЛОГИИ,llm,,ru,en,direct_translation,157,,,,,,,,awaiting_llm_access
+human-3000055,human,РАЗРАБОТКА МЕТОДИКИ ПОСТРОЕНИЯ РЕЙТИНГА ЛИКВИДНОСТИ ФУНКЦИОНИРОВАНИЯ КОММЕРЧЕСКИХ БАНКОВ УЗБЕКИСТАНА,llm,,ru,en,direct_translation,150,,,,,,,,awaiting_llm_access
+human-3000056,human,СТОХАСТИЧЕСКАЯ МОДЕЛЬ ЦЕНООБРАЗОВАНИЯ НА РЫНКЕ НЕДВИЖИМОСТИ: ФОРМИРОВАНИЕ ЛОГНОРМАЛЬНОЙ ГЕНЕРАЛЬНОЙ СОВОКУПНОСТИ,llm,,ru,en,direct_translation,113,,,,,,,,awaiting_llm_access
+human-3000057,human,ТЕОРЕТИЧЕСКИЕ И ПРАКТИЧЕСКИЕ АСПЕКТЫ РЫНКА ТРУДА,llm,,ru,en,direct_translation,91,,,,,,,,awaiting_llm_access
+human-3000058,human,О СОВЕРШЕНСТВОВАНИЯ МЕТОДИКИ РАСЧЕТА ПОКАЗАТЕЛЯ «СРЕДНЯЯ ЗАРАБОТНАЯ ПЛАТА»,llm,,ru,en,direct_translation,48,,,,,,,,awaiting_llm_access
+human-3000059,human,РАЗВИТИЕ ТУРИСТСКОЙ СФЕРЫ В РЕСПУБЛИКЕ КРЫМ: ПРОБЛЕМЫ И ОЦЕНКА,llm,,ru,en,direct_translation,117,,,,,,,,awaiting_llm_access
+human-3000060,human,ОЦЕНКА ВЛИЯНИЯ ВНУТРЕННЕЙ ТРУДОВОЙ МИГРАЦИИ НАСЕЛЕНИЯ НА СОЦИАЛЬНО-ЭКОНОМИЧЕСКОЕ РАЗВИТИЕ РЕГИОНА,llm,,ru,en,direct_translation,76,,,,,,,,awaiting_llm_access
+human-3000061,human,РЕШЕНИЕ ЗАДАЧИ РАЗБИЕНИЯ МНОЖЕСТВА МЕТОДОМ РЕЛАКСАЦИИ К СЕТЕВОЙ ЗАДАЧЕ СПЕЦИАЛЬНОГО ВИДА,llm,,ru,en,direct_translation,56,,,,,,,,awaiting_llm_access
+human-3000062,human,МОДЕЛИРОВАНИЕ ПРОЦЕССА ФОРМИРОВАНИЯ ИНДИВИДУАЛЬНОГО РЫНОЧНОГО СПРОСА: СРАВНИТЕЛЬНЫЙ АНАЛИЗ И ОБОБЩЕНИЕ ПРЕДШЕСТВУЮЩИХ РЕЗУЛЬТАТОВ,llm,,ru,en,direct_translation,76,,,,,,,,awaiting_llm_access
+human-3000063,human,АНАЛИЗ ВЫПУСКА ИНДЕКСИРУЕМЫХ ОБЛИГАЦИЙ В РОССИЙСКОЙ И МИРОВОЙ ПРАКТИКЕ,llm,,ru,en,direct_translation,39,,,,,,,,awaiting_llm_access
+human-3000064,human,МЕТОДИЧЕСКИЙ ПОДХОД К ОЦЕНКЕ ЗНАЧИМОСТИ НАЛОГОВ В ФОРМИРОВАНИИ ДОХОДОВ БЮДЖЕТНОЙ СИСТЕМЫ РОССИЙСКОЙ ФЕДЕРАЦИИ НА ПРИМЕРЕ БЕЛГОРОДСКОЙ ОБЛАСТИ,llm,,ru,en,direct_translation,42,,,,,,,,awaiting_llm_access
+human-3000065,human,ТАБЛИЧНОЕ МОДЕЛИРОВАНИЕ КАК ИНСТРУМЕНТ ИНТЕРАКТИВНОГО ОБУЧЕНИЯ БАЗОВЫМ ПОНЯТИЯМ ЭКОНОМЕТРИКИ,llm,,ru,en,direct_translation,39,,,,,,,,awaiting_llm_access
+human-3000066,human,РАСШИРЕНИЕ ИНФОРМАЦИОННОЙ БАЗЫ ГОСУДАРСТВЕННОЙ СТАТИСТИКИ ДЛЯ НУЖД ИМПОРТОЗАМЕЩЕНИЯ,llm,,ru,en,direct_translation,57,,,,,,,,awaiting_llm_access
+human-3000067,human,БЕНЧМАРКИНГ - ПРАКТИЧЕСКИЙ ИНСТРУМЕНТАРИЙ ВЫЯВЛЕНИЯ КЛЮЧЕВЫХ ФАКТОРОВ УСПЕХА,llm,,ru,en,direct_translation,86,,,,,,,,awaiting_llm_access
+human-3000068,human,РАСЧЕТ СТАТИСТИЧЕСКИХ ПОКАЗАТЕЛЕЙ НАУЧНО-ТЕХНИЧЕСКОЙ ДЕЯТЕЛЬНОСТИ В ФЕДЕРАЛЬНЫХ ОРГАНАХ ИСПОЛНИТЕЛЬНОЙ ВЛАСТИ НА ПРИМЕРЕ МВД РОССИИ,llm,,ru,en,direct_translation,61,,,,,,,,awaiting_llm_access
+human-3000069,human,ПРОЕКТИРОВАНИЕ МОДУЛЯ ХРАНЕНИЯ ДАННЫХ ДЛЯ ГИБРИДНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ ПОКАЗАТЕЛЕЙ СОЦИАЛЬНО-ЭКОНОМИЧЕСКОГО РАЗВИТИЯ РФ,llm,,ru,en,direct_translation,41,,,,,,,,awaiting_llm_access
+human-3000070,human,МЕТОДИКА АНАЛИЗА ФИНАНСОВОЙ ОТЧЕТНОСТИ БАНКОВ,llm,,ru,en,direct_translation,64,,,,,,,,awaiting_llm_access
+human-3000071,human,МОДЕЛИРОВАНИЕ СОЦИАЛЬНО-ЭКОНОМИЧЕСКОГО РАЗВИТИЯ РЕГИОНОВ,llm,,ru,en,direct_translation,47,,,,,,,,awaiting_llm_access
+human-3000072,human,АНАЛИЗ СОВРЕМЕННОГО СОСТОЯНИЯ РОССИЙСКО-КИТАЙСКОГО СОТРУДНИЧЕСТВА В СФЕРЕ ЭНЕРГОРЕСУРСОВ И ПЕРСПЕКТИВЫ ЕГО РАЗВИТИЯ,llm,,ru,en,direct_translation,96,,,,,,,,awaiting_llm_access
+human-3000073,human,МЕТОД МАШИН ОПОРНЫХ ВЕКТОРОВ ДЛЯ ПРОГНОЗИРОВАНИЯ ПОКАЗАТЕЛЕЙ ИНВЕСТИЦИЙ,llm,,ru,en,direct_translation,53,,,,,,,,awaiting_llm_access
+human-3000074,human,О распределении цен на рынках недвижимости и «смещенных» оценках рыночной стоимости,llm,,ru,en,direct_translation,75,,,,,,,,awaiting_llm_access
+human-3000075,human,Оценки содержания образовательных документов: статистический аспект,llm,,ru,en,direct_translation,272,,,,,,,,awaiting_llm_access
+human-3000076,human,Статистический подход к исследованию развития информационного общества в контексте мировых тенденций,llm,,ru,en,direct_translation,218,,,,,,,,awaiting_llm_access
+human-3000077,human,Динамическая структура современных инновационных предприятий,llm,,ru,en,direct_translation,147,,,,,,,,awaiting_llm_access
+human-3000078,human, 	Сравнительный анализ показателей базовой инфляции для России,llm,,ru,en,direct_translation,200,,,,,,,,awaiting_llm_access
+human-3000079,human,Образование детей-инвалидов: статистический аспект,llm,,ru,en,direct_translation,149,,,,,,,,awaiting_llm_access
+human-3000080,human,Оценка результативности и эффективности государственного контроля на примере сферы трудовых отношений,llm,,ru,en,direct_translation,175,,,,,,,,awaiting_llm_access
+human-3000081,human," 	Кластерный анализ факторов, влияющих на инновационное развитие экономики в регионах Российской Федерации",llm,,ru,en,direct_translation,229,,,,,,,,awaiting_llm_access
+human-3000082,human,Индексный анализ дифференциации регионов РФ по основным показателям инновационной деятельности,llm,,ru,en,direct_translation,248,,,,,,,,awaiting_llm_access
+human-3000083,human,Статистическое изучение конъюнктуры валютного рынка,llm,,ru,en,direct_translation,296,,,,,,,,awaiting_llm_access
+human-3000084,human,Моделирование распределения рабочего времени преподавателей,llm,,ru,en,direct_translation,186,,,,,,,,awaiting_llm_access
+human-3000085,human,Перспективы развития инновационной деятельности,llm,,ru,en,direct_translation,252,,,,,,,,awaiting_llm_access
+human-3000086,human, 	Основные показатели кредитных организаций Российской Федерации: векторы изменений,llm,,ru,en,direct_translation,235,,,,,,,,awaiting_llm_access
+human-3000087,human, 	Разработка модели прогнозирования производительности информационных систем,llm,,ru,en,direct_translation,189,,,,,,,,awaiting_llm_access
+human-3000088,human,Оценка и анализ интеллектуального потенциала вузов Республики Башкортостан,llm,,ru,en,direct_translation,259,,,,,,,,awaiting_llm_access
+human-3000089,human,Прогнозирование рядов динамики рыночных индикаторов на основе нелинейной авторегрессионной нейронной сети,llm,,ru,en,direct_translation,219,,,,,,,,awaiting_llm_access
+human-3000090,human,Подходы к определению весовых значений индикаторов в интегральных показателях развития спорта на примере Индекса Развития Футбола,llm,,ru,en,direct_translation,297,,,,,,,,awaiting_llm_access
+human-3000091,human,Экономика народонаселения versus экономическая демография,llm,,ru,en,direct_translation,258,,,,,,,,awaiting_llm_access
+human-3000092,human,Аксиома о рыночной (кадастровой) стоимости воспроизводимых факторов единого объекта недвижимости,llm,,ru,en,direct_translation,218,,,,,,,,awaiting_llm_access
+human-3000093,human,Прогнозирование инфляции на основе индекса потребительских цен с учетом влияния сезонного фактора,llm,,ru,en,direct_translation,179,,,,,,,,awaiting_llm_access
+human-3000094,human,"Мигранты на российском рынке труда: занятость, мобильность, интенсивность и оплата труда",llm,,ru,en,direct_translation,278,,,,,,,,awaiting_llm_access
+human-3000095,human, 	ТЕОРИЯ ИЗУЧЕНИЯ НАРОДОНАСЕЛЕНИЯ В УНИВЕРСИТЕТСКОЙ ШКОЛЕ,llm,,ru,en,direct_translation,261,,,,,,,,awaiting_llm_access
+human-3000096,human,БЕДНОСТЬ В РОССИИ:  КЛЮЧЕВЫЕ ПОДХОДЫ К АНАЛИЗУ И ОЦЕНКЕ,llm,,ru,en,direct_translation,278,,,,,,,,awaiting_llm_access
+human-3000097,human,Методологические основы определения рыночной и кадастровой стоимости застроенных земельных участков населенных пунктов,llm,,ru,en,direct_translation,192,,,,,,,,awaiting_llm_access
+human-3000098,human,Моделирование показателей денежно-кредитной системы РФ при разнонаправленных сценариях динамики нефтяного рынка,llm,,ru,en,direct_translation,292,,,,,,,,awaiting_llm_access
+human-3000099,human,Статистическая оценка региональных различий субъектов РФ по уровню образовательного потенциала молодых поколений населения,llm,,ru,en,direct_translation,234,,,,,,,,awaiting_llm_access
+human-3000100,human,Оценка противоречивости логической структуры учебного плана,llm,,ru,en,direct_translation,250,,,,,,,,awaiting_llm_access

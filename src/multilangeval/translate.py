@@ -93,7 +93,7 @@ class GoogleTranslator(Translator):
             elif api_key:
                 r = requests.post(
                     "https://translation.googleapis.com/language/translate/v2",
-                    params={"key": api_key},
+                    headers={"x-goog-api-key": api_key},
                     json={"q": chunk, "source": src, "target": tgt, "format": "text"},
                     timeout=60,
                 )
