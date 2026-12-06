@@ -1,9 +1,10 @@
 """Which languages make human writing look AI-generated? A two-stage screen.
 
 Stage 1 screens many languages with one round trip each (en -> L -> en) on
-the same news excerpts. Stage 2 re-tests the top languages, plus the lowest
-ones as controls, on fresh excerpts, so the reported rates are not inflated
-by picking winners out of many (winner's curse).
+the same news excerpts. Stage 2 re-tests languages on fresh excerpts, so the
+reported rates are not inflated by picking winners out of many (winner's
+curse): by default the top languages plus the lowest as controls, or an
+explicit --languages list to test hypotheses raised by stage 1.
 
 Languages: Korean, French and Armenian (anchors from the combination
 experiment) plus a seeded random sample from Google Translate's languages,
@@ -13,7 +14,7 @@ Only English is scored by Pangram. Spending is capped in code.
 
     uv run python scripts/run_screen.py --stage 1 --dry-run
     uv run python scripts/run_screen.py --stage 1
-    uv run python scripts/run_screen.py --stage 2
+    uv run python scripts/run_screen.py --stage 2 --languages ko fr ja zh-CN es de it pt pl hy
 """
 
 import argparse
@@ -34,13 +35,14 @@ from multilangeval.translate import BudgetExceeded, GoogleTranslator
 ANCHORS = ["ko", "fr", "hy"]
 SKIP = {"en", "iw", "jw", "zh", "fr-CA", "pt-PT", "ms-Arab", "pa-Arab", "zh-TW"}
 GOOGLE_USD_PER_MCHAR = 20.0
-STAGE_DOCS = {1: (0, 50), 2: (50, 110)}  # excerpt rows; stage 2 texts are new
+STAGE_DOCS = {1: (0, 50), 2: (50, 100)}  # excerpt rows; stage 2 texts are new
 
 parser = argparse.ArgumentParser()
 parser.add_argument("--stage", type=int, choices=[1, 2], required=True)
 parser.add_argument("--n-languages", type=int, default=40)
 parser.add_argument("--top", type=int, default=8, help="stage 2: top languages to confirm")
 parser.add_argument("--controls", type=int, default=2, help="stage 2: lowest languages")
+parser.add_argument("--languages", nargs="+", help="stage 2: test these languages instead of top/controls")
 parser.add_argument("--google-usd", type=float, default=100)
 parser.add_argument("--pangram-usd", type=float, default=450)
 parser.add_argument("--workers", type=int, default=8)
@@ -53,6 +55,8 @@ names = {l["language"]: l["name"] for l in langs_all}
 if args.stage == 1:
     pool = sorted(c for c in names if c not in SKIP and c not in ANCHORS)
     langs = ANCHORS + random.Random(args.seed).sample(pool, args.n_languages - len(ANCHORS))
+elif args.languages:
+    langs = args.languages
 else:
     s1 = pd.read_csv(DATA / "results" / "screen_stage1_summary.csv").sort_values(
         ["flag_rate", "mean_fraction_ai"], ascending=False)
