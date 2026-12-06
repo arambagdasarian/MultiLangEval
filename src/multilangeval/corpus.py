@@ -15,6 +15,19 @@ import pandas as pd
 
 from multilangeval import DATA
 
+_ORIGINAL_DIRECT_SOURCES = {
+    "fr": "human_fr.jsonl",
+    "zh-CN": "human_ch.jsonl",
+    "ru": "human_ru.jsonl",
+}
+DIRECT_SOURCES = {
+    "google": {
+        **_ORIGINAL_DIRECT_SOURCES,
+        **{lang: f"human_{lang}.jsonl" for lang in ("ja", "ko", "es", "ar", "it", "de")},
+    },
+    "llm": _ORIGINAL_DIRECT_SOURCES,
+}
+
 RAW_URL = "https://dataverse.harvard.edu/api/access/datafile/8077791"
 RAW_DIR = DATA / "raw" / "madstat"
 RAW_FILE = RAW_DIR / "Raw-data-2019-12-version.RData"
