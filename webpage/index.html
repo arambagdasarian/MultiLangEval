@@ -143,6 +143,11 @@
   .methods b { font-weight: 600; display: block; margin-bottom: 4px; font-size: 14px; }
 
   footer { border-top: 1px solid var(--ink); padding: 34px 0 60px; margin-top: 60px; font-size: 14px; color: var(--ink-2); }
+  .links { display: flex; gap: 12px; margin-top: 28px; flex-wrap: wrap; }
+  .btn { font: 13px var(--mono); letter-spacing: .04em; text-decoration: none; padding: 10px 16px;
+         border: 1px solid var(--ink); transition: background .2s, color .2s; }
+  .btn:hover, .btn.solid { background: var(--ink); color: var(--paper); }
+  .btn.solid:hover { background: var(--paper); color: var(--ink); }
   footer .names { color: var(--ink); font-size: 16px; margin-bottom: 6px; }
 
   #tip { position: fixed; pointer-events: none; z-index: 50; background: var(--ink); color: var(--paper);
@@ -174,12 +179,14 @@
   <a href="#translators">Translators</a>
   <a href="#native">Native writers</a>
   <a href="#methods">Methods</a>
+  <a href="https://github.com/arambagdasarian/MultiLangEval/blob/main/report/main.pdf" style="color:var(--ink);font-weight:600">Report ↗</a>
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap">
   <span class="label">STAT 236 · Fall 2026 · Final project</span>
   <h1 style="margin-top:18px">Lost in<br>Translation</h1>
   <p class="sub">Researchers who don't write in English often translate their work before they publish it. We found that the translation alone can make an AI detector call their writing AI-generated, depending on the language and on the translator.</p>
+  <div class="links"><a class="btn solid" href="https://github.com/arambagdasarian/MultiLangEval/blob/main/report/main.pdf">Read the report ↗</a><a class="btn" href="https://github.com/arambagdasarian/MultiLangEval">Code &amp; data ↗</a></div>
 
   <div class="machine" aria-live="polite">
     <div class="chainbar" id="chainbar"></div>
@@ -317,7 +324,7 @@
 
 <footer><div class="wrap">
   <div class="names">Aram Bagdasarian · Leo Liu · Daniel Fang</div>
-  <div>STAT 236, Fall 2026. Code, data and every cached result: <a href="https://github.com/arambagdasarian/MultiLangEval">github.com/arambagdasarian/MultiLangEval</a>.</div>
+  <div>STAT 236, Fall 2026. <a href="https://github.com/arambagdasarian/MultiLangEval/blob/main/report/main.pdf">Full report (PDF)</a>. Code, data and every cached result: <a href="https://github.com/arambagdasarian/MultiLangEval">github.com/arambagdasarian/MultiLangEval</a>.</div>
 </div></footer>
 
 <div id="tip" role="tooltip"></div>
