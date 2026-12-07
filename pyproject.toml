@@ -1,7 +1,7 @@
 [project]
 name = "multilangeval"
 version = "0.1.0"
-description = "Does round-trip translation defeat AI-text detectors? STAT 236 course project."
+description = "Lost in Translation: machine translation makes human writing look AI-generated. STAT 236 course project."
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [

@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lost in Translation: when human writing gets flagged as AI</title>
+<meta name="description" content="STAT 236 project. Translating human-written text, even once, can make an AI detector call it AI. Which languages and which translators cause it.">
+<style>
+  :root {
+    --ink: #000;
+    --ink-2: #555;
+    --ink-3: #8a8a8a;
+    --rule: #e4e4e4;
+    --paper: #fff;
+    --sans: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 var(--sans);
+         -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 28px; }
+  a { color: inherit; text-underline-offset: 3px; }
+  h1, h2, h3 { font-weight: 500; letter-spacing: -0.02em; margin: 0; }
+  h2 { font-size: 34px; line-height: 1.15; margin-bottom: 18px; }
+  h3 { font-size: 15px; font-weight: 600; letter-spacing: 0; margin: 28px 0 8px; }
+  p { margin: 0 0 16px; color: #111; }
+  .lede { font-size: 20px; line-height: 1.5; color: #111; }
+  .muted { color: var(--ink-2); }
+  .mono, .label { font-family: var(--mono); }
+  .label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
+
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.92); backdrop-filter: blur(6px);
+        border-bottom: 1px solid var(--rule); }
+  nav .wrap { display: flex; gap: 22px; align-items: center; height: 48px; overflow-x: auto; white-space: nowrap; }
+  nav a { font-size: 13px; text-decoration: none; color: var(--ink-2); }
+  nav a:hover { color: var(--ink); }
+  nav .brand { color: var(--ink); font-weight: 600; margin-right: auto; }
+
+  section { padding: 96px 0 40px; }
+  section + section { border-top: 1px solid var(--rule); }
+  .num { font-family: var(--mono); font-size: 12px; color: var(--ink-3); margin-bottom: 14px; display: block; }
+
+  /* hero */
+  .hero { padding: 90px 0 70px; }
+  .hero h1 { font-size: clamp(44px, 8vw, 84px); line-height: 0.98; letter-spacing: -0.045em; margin-bottom: 26px; }
+  .hero .sub { font-size: 21px; max-width: 640px; color: #222; }
+  .machine { margin-top: 56px; border: 1px solid var(--ink); padding: 26px 28px 22px; }
+  .machine .row { display: grid; grid-template-columns: 104px 1fr; gap: 16px; align-items: baseline; padding: 10px 0; }
+  .machine .row + .row { border-top: 1px dashed var(--rule); }
+  .machine .txt { font-size: 19px; line-height: 1.45; min-height: 2.9em; }
+  .chainbar { display: flex; align-items: center; gap: 10px; font-family: var(--mono); font-size: 12px;
+              color: var(--ink-3); margin-bottom: 8px; flex-wrap: wrap; }
+  .chainbar .node { padding: 3px 8px; border: 1px solid var(--rule); transition: all .4s; }
+  .chainbar .node.on { border-color: var(--ink); color: var(--ink); }
+  .chainbar .arrow { color: var(--rule); }
+  .verdict { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 12px;
+             letter-spacing: .06em; text-transform: uppercase; padding: 5px 10px; border: 1px solid var(--ink);
+             opacity: 0; transform: translateY(4px); transition: opacity .4s, transform .4s; }
+  .verdict.show { opacity: 1; transform: none; }
+  .verdict.ai { background: var(--ink); color: var(--paper); }
+  .txt .s { color: #c4c4c4; }
+
+  .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin-top: 46px;
+           border-top: 1px solid var(--ink); }
+  .tile { padding: 20px 22px 6px 0; }
+  .tile + .tile { padding-left: 22px; border-left: 1px solid var(--rule); }
+  .tile .big { font-size: 54px; letter-spacing: -0.04em; line-height: 1; font-weight: 400; }
+  .tile .cap { font-size: 14px; color: var(--ink-2); margin-top: 10px; line-height: 1.45; }
+
+  /* paragraph explorer */
+  .explorer { display: grid; grid-template-columns: 220px 1fr; gap: 30px; margin-top: 30px; }
+  .langlist { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
+  .langlist li { display: grid; grid-template-columns: 1fr 64px 44px; gap: 8px; align-items: center;
+                 padding: 9px 4px; border-bottom: 1px solid var(--rule); cursor: pointer; font-size: 14px; }
+  .langlist li:hover { background: #f6f6f6; }
+  .langlist li.sel { background: var(--ink); color: var(--paper); }
+  .langlist .meter { height: 4px; background: var(--rule); position: relative; }
+  .langlist .meter i { position: absolute; inset: 0 auto 0 0; background: currentColor; }
+  .langlist li .pct { font-family: var(--mono); font-size: 11px; text-align: right; }
+  .langlist li.orig { color: var(--ink-2); }
+  .langlist li.orig.sel { color: var(--paper); }
+  .reader { font-size: 16px; line-height: 1.75; }
+  .reader .head { display: flex; justify-content: space-between; align-items: center; gap: 14px;
+                  border-bottom: 1px solid var(--ink); padding-bottom: 10px; margin-bottom: 14px; }
+  .reader .via { font-size: 14px; color: var(--ink-2); margin-bottom: 12px; min-height: 1.4em; }
+  .seg { transition: background-size .9s cubic-bezier(.6,0,.2,1), color .5s; background-repeat: no-repeat;
+         background-image: linear-gradient(var(--ink), var(--ink)); background-size: 0% 100%;
+         padding: 1px 0; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .seg.ai { background-size: 100% 100%; color: var(--paper); }
+  .seg.hum { background-image: none; border-bottom: 1px solid transparent; }
+  .key { display: flex; gap: 18px; font-size: 12px; color: var(--ink-2); margin-top: 14px; font-family: var(--mono); }
+  .key b { display: inline-block; width: 18px; height: 10px; vertical-align: -1px; margin-right: 6px;
+           border: 1px solid var(--ink); }
+  .key b.f { background: var(--ink); }
+
+  /* AI words */
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 26px; font-size: 14px; line-height: 1.7; }
+  .pair .col-h { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--ink);
+                 padding-bottom: 8px; margin-bottom: 12px; }
+  .w-ai { border-bottom: 2px solid var(--ink); font-weight: 600; transition: border-color .6s; }
+  .pair .count { font-family: var(--mono); font-size: 12px; }
+
+  /* charts */
+  .chart { margin-top: 26px; position: relative; }
+  .chart svg { width: 100%; height: auto; display: block; overflow: visible; }
+  .chart text { font-family: var(--mono); font-size: 11px; fill: var(--ink-2); }
+  .chart .axis line, .chart .grid line { stroke: var(--rule); }
+  .chart .base { stroke: var(--ink); }
+  .chart .t-ink { fill: var(--ink); }
+  .chart .t-strong { fill: var(--ink); font-size: 12px; }
+  .draw { transition: stroke-dashoffset 1.6s cubic-bezier(.5,0,.2,1); }
+  .grow { transition: transform 1.1s cubic-bezier(.5,0,.2,1); transform-box: fill-box; }
+  .fade { transition: opacity .8s; }
+  .caption { font-size: 13px; color: var(--ink-2); margin-top: 12px; line-height: 1.5; }
+
+  .grid40 { display: grid; grid-template-columns: repeat(8, 1fr); gap: 4px; margin-top: 24px; }
+  .cell40 { position: relative; aspect-ratio: 1 / 1; border: 1px solid var(--rule); overflow: hidden; cursor: default;
+            font-size: 11px; padding: 6px; display: flex; flex-direction: column; justify-content: space-between; }
+  .cell40 .fill { position: absolute; left: 0; right: 0; bottom: 0; height: 0; background: var(--ink);
+                  transition: height 1.2s cubic-bezier(.5,0,.2,1); }
+  .cell40 span { position: relative; z-index: 1; mix-blend-mode: difference; color: #fff; }
+  .cell40 .nm { line-height: 1.2; }
+  .cell40 .rt { font-family: var(--mono); }
+  .cell40.zero { color: var(--ink-3); }
+  .cell40.zero span { mix-blend-mode: normal; color: var(--ink-3); }
+
+  table.heat { border-collapse: collapse; width: 100%; margin-top: 26px; font-size: 14px; }
+  table.heat th { font-weight: 500; text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--ink); font-size: 13px; }
+  table.heat th:not(:first-child) { text-align: center; }
+  table.heat td { padding: 0; border: 2px solid var(--paper); height: 38px; }
+  table.heat td:first-child { padding: 0 10px; }
+  table.heat td .c { height: 38px; display: flex; align-items: center; justify-content: center; font-family: var(--mono);
+                     font-size: 12px; opacity: 0; transition: opacity .6s, background .6s; }
+  table.heat tr.all td { border-top: 1px solid var(--ink); font-weight: 600; }
+
+  .takeaways { list-style: none; padding: 0; margin: 20px 0 0; counter-reset: t; }
+  .takeaways li { counter-increment: t; display: grid; grid-template-columns: 44px 1fr; padding: 18px 0;
+                  border-top: 1px solid var(--rule); font-size: 18px; line-height: 1.5; }
+  .takeaways li::before { content: "0" counter(t); font-family: var(--mono); font-size: 12px; color: var(--ink-3); padding-top: 5px; }
+  .methods { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 36px; margin-top: 14px; font-size: 15px; }
+  .methods div { border-top: 1px solid var(--rule); padding-top: 12px; }
+  .methods b { font-weight: 600; display: block; margin-bottom: 4px; font-size: 14px; }
+
+  footer { border-top: 1px solid var(--ink); padding: 34px 0 60px; margin-top: 60px; font-size: 14px; color: var(--ink-2); }
+  footer .names { color: var(--ink); font-size: 16px; margin-bottom: 6px; }
+
+  #tip { position: fixed; pointer-events: none; z-index: 50; background: var(--ink); color: var(--paper);
+         font: 12px/1.45 var(--mono); padding: 7px 10px; opacity: 0; transition: opacity .12s; max-width: 260px; }
+  .reveal { opacity: 0; transform: translateY(14px); transition: opacity .8s, transform .8s; }
+  .reveal.in { opacity: 1; transform: none; }
+
+  @media (max-width: 720px) {
+    body { font-size: 16px; }
+    h2 { font-size: 27px; }
+    .tiles, .pair, .methods { grid-template-columns: 1fr; }
+    .tile + .tile { padding-left: 0; border-left: 0; border-top: 1px solid var(--rule); }
+    .explorer { grid-template-columns: 1fr; }
+    .grid40 { grid-template-columns: repeat(5, 1fr); }
+    .machine .row { grid-template-columns: 1fr; gap: 4px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition: none !important; animation: none !important; }
+  }
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="#top">Lost in Translation</a>
+  <a href="#example">Example</a>
+  <a href="#ai">AI text</a>
+  <a href="#hops">Hops</a>
+  <a href="#languages">Languages</a>
+  <a href="#translators">Translators</a>
+  <a href="#native">Native writers</a>
+  <a href="#methods">Methods</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <span class="label">STAT 236 · Fall 2026 · Final project</span>
+  <h1 style="margin-top:18px">Lost in<br>Translation</h1>
+  <p class="sub">Researchers who don't write in English often translate their work before they publish it. We found that the translation alone can make an AI detector call their writing AI-generated, depending on the language and on the translator.</p>
+
+  <div class="machine" aria-live="polite">
+    <div class="chainbar" id="chainbar"></div>
+    <div class="row"><span class="label">Original</span><div class="txt" id="m-orig"></div></div>
+    <div class="row"><span class="label" id="m-lang-label">Translated</span><div class="txt" id="m-fwd"></div></div>
+    <div class="row"><span class="label">Back to English</span><div class="txt" id="m-back"></div></div>
+    <div class="row"><span class="label">Pangram</span><div><span class="verdict" id="m-verdict"></span></div></div>
+  </div>
+  <p class="caption">One sentence from a 2015 news article, which no AI could have written, sent through Google Translate and back. The verdict is Pangram's on the whole 200-word excerpt.</p>
+
+  <div class="tiles">
+    <div class="tile"><div class="big" data-count="0" data-suffix=" / 900">0 / 900</div><div class="cap">human statistics abstracts in 9 languages flagged in their original language</div></div>
+    <div class="tile"><div class="big" data-count="30" data-suffix="%">30%</div><div class="cap">of the same abstracts flagged after GPT-6.1 Terra translated them into English</div></div>
+    <div class="tile"><div class="big" data-count="66" data-suffix="%">66%</div><div class="cap">of human news excerpts flagged after one Google round trip through Korean</div></div>
+  </div>
+</div></header>
+
+<section id="question"><div class="wrap reveal">
+  <span class="num">00 — The question</span>
+  <h2>Can translation make human writing look like AI?</h2>
+  <p class="lede">Journals and universities increasingly run submissions through AI detectors. Meanwhile, much of the world's research is written in another language and translated into English, more and more often by an LLM.</p>
+  <p>We began by asking whether translation is a loophole that lets AI text slip past a detector. It isn't. The more important finding is the other way round: translation makes <em>human</em> text look like AI. We tested this with <b>Pangram</b> (version 4.1), a commercial detector with very low false-positive rates on untranslated text. We used pre-LLM human writing, Google Translate and nine LLMs, and nearly 50 languages.</p>
+  <p class="muted">A text is <b>flagged</b> when Pangram labels it "AI" or "Mixed" instead of "Human".</p>
+</div></section>
+
+<section id="example"><div class="wrap">
+  <div class="reveal">
+    <span class="num">01 — One paragraph, ten languages</span>
+    <h2>Same human paragraph. Different verdicts.</h2>
+    <p>Pangram scores a text in segments. Below is one news excerpt from 2015 after a Google round trip through each of ten languages. <b>Black segments</b> are the ones Pangram labelled AI. The original is entirely human. After Korean or Chinese, the whole paragraph reads as AI. After Spanish or Armenian, none of it does.</p>
+  </div>
+  <div class="explorer reveal">
+    <ul class="langlist" id="langlist" aria-label="Choose a language"></ul>
+    <div class="reader">
+      <div class="head"><span id="r-title" style="font-weight:600"></span><span class="verdict show" id="r-verdict"></span></div>
+      <div class="via" id="r-via"></div>
+      <div id="r-text"></div>
+      <div class="key"><span><b class="f"></b>labelled AI by Pangram</span><span><b></b>labelled human</span><span id="r-sim"></span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="ai"><div class="wrap">
+  <div class="reveal">
+    <span class="num">02 — Translation is not a loophole</span>
+    <h2>AI text stays caught, even after its AI words are gone.</h2>
+    <p>Using Higher Criticism (HC), we found the words that separate GPT-written statistics abstracts from human ones: <i>framework, flexible, principled, practical, robust, tailored, guidance…</i> One round trip through Yoruba removes most of them. Pangram still catches the abstract.</p>
+  </div>
+  <div class="pair reveal" id="pair">
+    <div><div class="col-h"><span class="label">AI abstract · original</span><span class="count" id="c-before"></span></div><div id="t-before"></div></div>
+    <div><div class="col-h"><span class="label">After English → Yoruba → English</span><span class="count" id="c-after"></span></div><div id="t-after"></div></div>
+  </div>
+  <p class="caption">Underlined: words on the AI side of our HC classifier (trained on 40 human and 40 GPT-5 mini abstracts with the same titles).</p>
+  <div class="tiles reveal" style="margin-top:34px">
+    <div class="tile"><div class="big">78 / 78</div><div class="cap">intact AI abstracts still labelled AI after a round trip through Yoruba or Spanish (Google)</div></div>
+    <div class="tile"><div class="big">≈ ½</div><div class="cap">of the AI-vs-human word signal removed by one translation hop, measured with HC</div></div>
+    <div class="tile"><div class="big">179 / 179</div><div class="cap">abstracts written by 9 models from 6 companies, all caught (AI score 1.00)</div></div>
+  </div>
+  <p class="reveal" style="margin-top:26px">So Pangram isn't counting words. It's reading something deeper about style, and that's also why the next result happens.</p>
+</div></section>
+
+<section id="hops"><div class="wrap">
+  <div class="reveal">
+    <span class="num">03 — More hops, more flags</span>
+    <h2>Every translation hop adds false positives.</h2>
+    <p>We sent 100 statistics abstracts and 100 news articles, all written before LLMs existed, through 600 random chains of three languages (French, Korean, Russian, Arabic, Yoruba, Armenian). Pangram scored the English after each hop. None of the originals was flagged.</p>
+  </div>
+  <div class="chart reveal" id="hopchart"></div>
+  <p class="caption">Share flagged, with 95% bootstrap intervals. Broken translations (under 60% of the length, or TF-IDF similarity under 0.3) are left out.</p>
+  <div class="chart reveal" id="containschart" style="margin-top:50px"></div>
+  <p class="caption">Three-hop chains that pass through each language minus chains that don't. Chains were assigned at random, so a within-document randomization test (5,000 permutations, Benjamini–Hochberg) gives exact p-values. Solid bars: significant.</p>
+</div></section>
+
+<section id="languages"><div class="wrap">
+  <div class="reveal">
+    <span class="num">04 — Which languages</span>
+    <h2>It's not distance from English. It's how much the round trip rewrites the text.</h2>
+    <p>To avoid hand-picking languages, we screened 40 of them: Korean, French and Armenian, plus 37 drawn at random from Google's 249. Each one did a single round trip on the same 50 news excerpts. Only four languages caused any flags. Every low-resource language caused none.</p>
+  </div>
+  <div class="grid40 reveal" id="grid40"></div>
+  <p class="caption">Stage 1: share of 50 excerpts flagged after one round trip. Fill height = share flagged.</p>
+
+  <div class="reveal" style="margin-top:46px">
+    <p>Choosing the top languages from one screen and quoting their rates would overstate them (the winner's curse). So we re-tested the leaders and some controls on <b>50 new excerpts</b>. Korean held at 66%, and Chinese came in at 42%. Across these ten languages, the less the round trip kept of the original wording, the more often it was flagged.</p>
+  </div>
+  <div class="chart reveal" id="scatter"></div>
+  <p class="caption">Stage 2, 50 new excerpts per language. Spearman ρ = −0.97 (p &lt; 10⁻⁵). Across all 40 stage-1 languages, languages with larger Wikipedias were flagged more (ρ = 0.43, p = 0.006). Language family, script and word order showed no effect.</p>
+  <p class="reveal" style="margin-top:20px">Our reading: Google translates well-resourced pairs like English–Korean fluently and rewrites a lot, producing the smooth, standard English that Pangram links to AI. Low-resource languages come back rough, and rough reads as human.</p>
+</div></section>
+
+<section id="translators"><div class="wrap">
+  <div class="reveal">
+    <span class="num">05 — Which translator</span>
+    <h2>GPT translations get flagged. Most others don't.</h2>
+    <p>We sent 20 human abstracts through English → Korean → Arabic → Russian → English with Google Translate and eight LLMs. Only OpenAI models pushed human text toward AI: 33 flags in 180 OpenAI translations against 1 in 300 from the other LLMs (sign test, p = 0.0005). Pangram catches text written by every one of these companies equally well, so the difference comes from how GPT translates.</p>
+  </div>
+  <div class="chart reveal" id="models"></div>
+  <p class="caption">Human abstracts (of 20) flagged at least once over the three hops. Black: OpenAI models.</p>
+</div></section>
+
+<section id="native"><div class="wrap">
+  <div class="reveal">
+    <span class="num">06 — The real-world test</span>
+    <h2>Abstracts written in nine languages, translated into English once.</h2>
+    <p>Finally, the realistic case: 900 statistics abstracts originally written in French, Italian, Spanish, German, Russian, Arabic, Chinese, Japanese and Korean, from journals publishing in those languages before 2019. Pangram flagged none of them in their original language. After a single translation into English, it flagged 11% (Google), 30% (GPT-6.1 Terra) and 4% (Claude Haiku 5.5).</p>
+  </div>
+  <table class="heat reveal" id="heat" aria-label="Share flagged by language and translator"></table>
+  <p class="caption">Share of human abstracts flagged. GPT-6.1 Terra vs Google on the same abstracts: 201 flagged only after Terra, 34 only after Google (McNemar, p = 5 × 10⁻³⁰). The language order matches the 40-language screen: East Asian languages and Russian highest, Romance languages almost never.</p>
+</div></section>
+
+<section id="takeaways"><div class="wrap reveal">
+  <span class="num">07 — Takeaways</span>
+  <h2>What it means</h2>
+  <ol class="takeaways">
+    <li>Translation is not a loophole. Pangram catches AI text after translation, as long as the translation is intact.</li>
+    <li>Translation causes false positives. Human writing that was never flagged in its own language gets flagged once it's translated into English.</li>
+    <li>The translator matters most. GPT-6.1 Terra translations were flagged 7× as often as Claude Haiku's and nearly 3× as often as Google's.</li>
+    <li>The language matters. Chinese, Japanese and Korean writers are hit hardest, which is not explained by linguistic distance but by how heavily the translation rewrites the text.</li>
+    <li>For publication systems: a "Mixed" or "AI" flag on a translated paper is weak evidence. Detectors should be validated on translated human writing before they're used against non-native authors.</li>
+  </ol>
+</div></section>
+
+<section id="methods"><div class="wrap reveal">
+  <span class="num">08 — Data &amp; methods</span>
+  <h2>How we did it</h2>
+  <div class="methods">
+    <div><b>Human text</b>100 MADStat statistics abstracts (2000–2015), 100 CNN/DailyMail articles (2007–2015) plus 300 excerpts, and 900 native-language statistics abstracts in 9 languages with recorded sources.</div>
+    <div><b>AI text</b>40 abstracts written by GPT-5 mini from the same MADStat titles, and 179 abstracts from 9 models by 6 companies.</div>
+    <div><b>Translation</b>Google Cloud Translation API; Claude Haiku 5.5, four GPT models, Gemini, Grok, Qwen and DeepSeek through OpenRouter. Every call cached.</div>
+    <div><b>Detection</b>Pangram API, version 4.1. Every result cached by text hash. Broken translations removed before scoring.</div>
+    <div><b>Higher Criticism</b>HC thresholding of per-word tests to find the AI-vs-human word fingerprint, a cross-fitted HC classifier score, and hypergeometric tests for whether translation adds AI words.</div>
+    <div><b>Inference</b>Within-document randomization tests, Fisher, McNemar and sign tests, bootstrap and Clopper–Pearson intervals, Benjamini–Hochberg across languages, and a two-stage screen against the winner's curse.</div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="names">Aram Bagdasarian · Leo Liu · Daniel Fang</div>
+  <div>STAT 236, Fall 2026. Code, data and every cached result: <a href="https://github.com/arambagdasarian/MultiLangEval">github.com/arambagdasarian/MultiLangEval</a>.</div>
+</div></footer>
+
+<div id="tip" role="tooltip"></div>
+<script src="data.js"></script>
+<script>
+(() => {
+const D = window.MLE;
+const $ = (s, r = document) => r.querySelector(s);
+const NS = "http://www.w3.org/2000/svg";
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const pct = x => Math.round(x * 100) + "%";
+
+/* ---------- reveal on scroll ---------- */
+const onView = (el, fn, threshold = 0.25) => {
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { fn(e.target); io.unobserve(e.target); }
+  }), { threshold });
+  io.observe(el);
+};
+document.querySelectorAll(".reveal").forEach(el => onView(el, t => t.classList.add("in"), 0.12));
+
+/* ---------- tooltip ---------- */
+const tip = $("#tip");
+const showTip = (e, html) => {
+  tip.innerHTML = html; tip.style.opacity = 1;
+  const x = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8);
+  tip.style.left = x + "px"; tip.style.top = (e.clientY + 14) + "px";
+};
+const hideTip = () => { tip.style.opacity = 0; };
+const hover = (el, html) => {
+  el.addEventListener("mousemove", e => showTip(e, typeof html === "function" ? html() : html));
+  el.addEventListener("mouseleave", hideTip);
+};
+
+/* ---------- svg helpers ---------- */
+const svg = (w, h) => { const s = document.createElementNS(NS, "svg"); s.setAttribute("viewBox", `0 0 ${w} ${h}`); return s; };
+const el = (tag, attrs = {}, parent) => {
+  const n = document.createElementNS(NS, tag);
+  for (const k in attrs) n.setAttribute(k, attrs[k]);
+  if (parent) parent.appendChild(n);
+  return n;
+};
+const text = (parent, x, y, str, attrs = {}) => { const t = el("text", { x, y, ...attrs }, parent); t.textContent = str; return t; };
+
+/* ---------- hero: translation machine ---------- */
+const ex = D.example;
+const firstSentence = s => (s.match(/^.+?[.!?。։！？](?=\s|$)/) || [s])[0];
+const enFirst = firstSentence(ex.en.text);
+const order = ["ko", "es", "zh-CN", "hy", "fr", "ja"];
+const byCode = Object.fromEntries(ex.langs.map(l => [l.code, l]));
+const NATIVE = { ko: "한국어", "zh-CN": "中文", ja: "日本語", fr: "Français", es: "Español", hy: "Հայերեն",
+                 de: "Deutsch", it: "Italiano", pt: "Português", pl: "Polski" };
+
+function scramble(node, target, ms = 900) {
+  return new Promise(res => {
+    if (reduce) { node.textContent = target; return res(); }
+    const pool = (target.replace(/\s/g, "") || "x").split("");
+    const t0 = performance.now();
+    const step = now => {
+      const k = Math.min(1, (now - t0) / ms);
+      const n = Math.floor(target.length * k);
+      let out = target.slice(0, n), noise = "";
+      for (let i = n; i < target.length; i++)
+        noise += target[i] === " " ? " " : pool[(Math.random() * pool.length) | 0];
+      node.innerHTML = "";
+      node.append(out);
+      const s = document.createElement("span"); s.className = "s"; s.textContent = noise; node.append(s);
+      if (k < 1) requestAnimationFrame(step); else { node.textContent = target; res(); }
+    };
+    requestAnimationFrame(step);
+  });
+}
+const verdictText = L => L.label === "Mixed" ? `Mixed · ${pct(L.fraction_ai)} AI` : L.label;
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+const chainbar = $("#chainbar");
+chainbar.innerHTML = order.map((c, i) =>
+  `${i ? '<span class="arrow">·</span>' : ""}<span class="node" data-c="${c}">${NATIVE[c]}</span>`).join("");
+
+async function machine() {
+  $("#m-orig").textContent = enFirst;
+  for (let i = 0; ; i = (i + 1) % order.length) {
+    const L = byCode[order[i]];
+    chainbar.querySelectorAll(".node").forEach(n => n.classList.toggle("on", n.dataset.c === L.code));
+    $("#m-lang-label").textContent = "Via " + L.name;
+    const v = $("#m-verdict"); v.className = "verdict"; v.textContent = "";
+    $("#m-fwd").textContent = ""; $("#m-back").textContent = "";
+    await scramble($("#m-fwd"), L.first, 1100);
+    await sleep(500);
+    await scramble($("#m-back"), firstSentence(L.text), 1100);
+    await sleep(300);
+    v.className = "verdict " + (L.label === "Human" ? "" : "ai");
+    v.textContent = verdictText(L);
+    requestAnimationFrame(() => v.classList.add("show"));
+    await sleep(3200);
+  }
+}
+machine();
+
+/* ---------- count-up tiles ---------- */
+document.querySelectorAll("[data-count]").forEach(n => onView(n, node => {
+  const end = +node.dataset.count, suf = node.dataset.suffix || "";
+  if (reduce || end === 0) return;
+  const t0 = performance.now();
+  const step = now => {
+    const k = Math.min(1, (now - t0) / 1200), e = 1 - Math.pow(1 - k, 3);
+    node.textContent = Math.round(end * e) + suf;
+    if (k < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}));
+
+/* ---------- 01 explorer ---------- */
+const items = [{ code: "en", name: "Original (English)", ...ex.en, orig: true }, ...ex.langs];
+const list = $("#langlist");
+let auto = true, cur = 0;
+items.forEach((L, i) => {
+  const li = document.createElement("li");
+  if (L.orig) li.classList.add("orig");
+  li.innerHTML = `<span>${L.name}</span><span class="meter"><i style="width:${L.fraction_ai * 100}%"></i></span><span class="pct">${pct(L.fraction_ai)}</span>`;
+  li.tabIndex = 0;
+  const pick = () => { auto = false; select(i); };
+  li.addEventListener("click", pick);
+  li.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
+  list.appendChild(li);
+});
+function select(i) {
+  cur = i;
+  const L = items[i];
+  [...list.children].forEach((li, j) => li.classList.toggle("sel", j === i));
+  $("#r-title").textContent = L.orig ? "Original, 2015" : `English → ${L.name} → English`;
+  const v = $("#r-verdict");
+  v.className = "verdict show " + (L.label === "Human" ? "" : "ai");
+  v.textContent = verdictText(L);
+  $("#r-via").textContent = L.orig ? "As published. No AI involved." : `Via ${NATIVE[L.code] || L.name}: ${L.first}`;
+  $("#r-sim").textContent = L.orig ? "" : `similarity to original ${L.sim.toFixed(2)}`;
+  const box = $("#r-text"); box.innerHTML = "";
+  const segs = [];
+  let pos = 0;
+  const add = (s, e, w) => {
+    if (e <= s) return;
+    const span = document.createElement("span");
+    span.className = "seg hum";
+    span.textContent = L.text.slice(s, e);
+    if (w) {
+      span.dataset.ai = w.ai ? 1 : 0;
+      hover(span, `Pangram segment: ${w.ai ? "AI" : "human"}<br>AI score ${w.score.toFixed(3)}`);
+    }
+    box.appendChild(span); segs.push(span);
+  };
+  for (const w of L.windows) { add(pos, w.s); add(w.s, w.e, w); pos = Math.max(pos, w.e); }
+  add(pos, L.text.length);
+  requestAnimationFrame(() => requestAnimationFrame(() =>
+    segs.forEach((s, k) => { if (s.dataset.ai === "1") setTimeout(() => { s.classList.remove("hum"); s.classList.add("ai"); }, reduce ? 0 : 120 * k); })));
+}
+select(1);
+onView($("#example .explorer"), () => {
+  const tick = () => { if (!auto) return; select((cur + 1) % items.length); setTimeout(tick, 4200); };
+  setTimeout(tick, 4200);
+});
+
+/* ---------- 02 AI words ---------- */
+const AW = new Set(D.aiExample.ai_words);
+function marked(node, str) {
+  let n = 0;
+  node.innerHTML = str.replace(/[A-Za-z]+/g, w => AW.has(w.toLowerCase()) ? (n++, `<span class="w-ai">${w}</span>`) : w);
+  return n;
+}
+const nb = marked($("#t-before"), D.aiExample.before.text);
+const na = marked($("#t-after"), D.aiExample.after.text);
+$("#c-before").innerHTML = `${nb} AI words · Pangram: <b>${D.aiExample.before.label}</b>`;
+$("#c-after").innerHTML = `${na} AI words · Pangram: <b>${D.aiExample.after.label}</b>`;
+document.querySelectorAll("#t-after .w-ai").forEach(s => s.style.borderColor = "transparent");
+onView($("#pair"), () => document.querySelectorAll("#t-after .w-ai").forEach((s, i) =>
+  setTimeout(() => s.style.borderColor = "", 600 + 200 * i)));
+
+/* ---------- 03 hop curve ---------- */
+(function hopChart() {
+  const series = [
+    { name: "news articles", dash: "", v: [0, .159, .277, .378], lo: [0, .116, .226, .324], hi: [0, .205, .329, .431], n: [100, 258, 292, 299] },
+    { name: "statistics abstracts", dash: "5 4", v: [0, .049, .069, .096], lo: [0, .024, .041, .065], hi: [0, .077, .100, .133], n: [100, 247, 290, 293] },
+  ];
+  const W = 820, H = 340, m = { l: 44, r: 150, t: 16, b: 40 };
+  const s = svg(W, H);
+  const x = i => m.l + i * (W - m.l - m.r) / 3, y = v => H - m.b - v / 0.5 * (H - m.t - m.b);
+  const g = el("g", { class: "grid" }, s);
+  [0, .1, .2, .3, .4, .5].forEach(v => { el("line", { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v) }, g); text(s, m.l - 10, y(v) + 4, pct(v), { "text-anchor": "end" }); });
+  el("line", { x1: m.l, x2: W - m.r, y1: y(0), y2: y(0), class: "base" }, s);
+  [0, 1, 2, 3].forEach(i => text(s, x(i), H - m.b + 22, i === 0 ? "original" : `${i} hop${i > 1 ? "s" : ""}`, { "text-anchor": "middle" }));
+  const clipId = "hopclip";
+  const defs = el("defs", {}, s), cp = el("clipPath", { id: clipId }, defs);
+  const clipRect = el("rect", { x: 0, y: 0, width: reduce ? W : m.l - 6, height: H }, cp);
+  const bands = [];
+  const lines = el("g", { "clip-path": `url(#${clipId})` }, s);
+  series.forEach(S => {
+    const band = S.v.map((_, i) => `${x(i)},${y(S.hi[i])}`).join(" ") + " " + S.v.map((_, i) => `${x(3 - i)},${y(S.lo[3 - i])}`).join(" ");
+    bands.push(el("polygon", { points: band, fill: "#000", "fill-opacity": 0.06, class: "fade", opacity: reduce ? 1 : 0 }, s));
+    el("polyline", { points: S.v.map((v, i) => `${x(i)},${y(v)}`).join(" "), fill: "none", stroke: "#000", "stroke-width": 2, "stroke-dasharray": S.dash }, lines);
+    S.v.forEach((v, i) => {
+      el("circle", { cx: x(i), cy: y(v), r: 4.5, fill: S.dash ? "#fff" : "#000", stroke: "#000", "stroke-width": 2 }, lines);
+      const hit = el("circle", { cx: x(i), cy: y(v), r: 14, fill: "transparent" }, s);
+      hover(hit, `${S.name}<br>${i === 0 ? "original" : i + " hop(s)"}: ${pct(v)} flagged<br>95% CI ${pct(S.lo[i])}–${pct(S.hi[i])} · n = ${S.n[i]}`);
+    });
+    text(s, x(3) + 12, y(S.v[3]) + 4, `${S.name} ${pct(S.v[3])}`, { class: "t-strong" });
+  });
+  $("#hopchart").appendChild(s);
+  onView($("#hopchart"), () => {
+    const t0 = performance.now(), from = m.l - 6, to = W;
+    const step = now => {
+      const k = Math.min(1, (now - t0) / 1600), e = 1 - Math.pow(1 - k, 3);
+      clipRect.setAttribute("width", from + (to - from) * e);
+      if (k < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+    setTimeout(() => bands.forEach(b => b.setAttribute("opacity", 1)), 900);
+  });
+})();
+
+/* ---------- 03b contains-language bars ---------- */
+(function containsChart() {
+  const rows = [
+    ["Korean", .235, .355, .119, true], ["Arabic", .071, .274, .203, false], ["French", .054, .265, .211, false],
+    ["Yoruba", -.058, .209, .267, false], ["Russian", -.096, .190, .286, true], ["Armenian", -.206, .135, .341, true],
+  ];
+  const W = 820, rowH = 34, H = rows.length * rowH + 40, cx = 430, sc = 1000;
+  const s = svg(W, H);
+  text(s, cx, 14, "change in share flagged when the chain includes the language", { "text-anchor": "middle" });
+  rows.forEach(([name, d, w, wo, sig], i) => {
+    const yy = 30 + i * rowH;
+    text(s, 120, yy + 15, name, { "text-anchor": "end", class: "t-ink", "font-size": 13 });
+    const len = Math.abs(d) * sc, x0 = d > 0 ? cx : cx - len;
+    const r = el("rect", { x: x0, y: yy + 4, width: len, height: 16, rx: 2,
+      fill: sig ? "#000" : "#fff", stroke: "#000", "stroke-width": 1, class: "grow" }, s);
+    r.style.transformOrigin = d > 0 ? "left" : "right"; r.style.transform = "scaleX(0)";
+    const lx = d > 0 ? cx + len + 8 : cx - len - 8;
+    text(s, lx, yy + 16, (d > 0 ? "+" : "−") + Math.round(Math.abs(d) * 100) + " pts", { "text-anchor": d > 0 ? "start" : "end" });
+    const hit = el("rect", { x: 0, y: yy, width: W, height: rowH, fill: "transparent" }, s);
+    hover(hit, `${name}<br>with: ${pct(w)} · without: ${pct(wo)}<br>${sig ? "significant (BH p < 0.05)" : "not significant"}`);
+  });
+  el("line", { x1: cx, x2: cx, y1: 24, y2: H - 6, class: "base" }, s);
+  $("#containschart").appendChild(s);
+  onView($("#containschart"), () => s.querySelectorAll(".grow").forEach((r, i) => setTimeout(() => r.style.transform = "scaleX(1)", 90 * i)));
+})();
+
+/* ---------- 04 forty-language grid ---------- */
+(function grid() {
+  const g = $("#grid40");
+  const rows = [...D.stage1].sort((a, b) => b.rate - a.rate || a.name.localeCompare(b.name));
+  rows.forEach(r => {
+    const c = document.createElement("div");
+    c.className = "cell40" + (r.rate === 0 ? " zero" : "");
+    c.innerHTML = `<div class="fill"></div><span class="nm">${r.name}</span><span class="rt">${pct(r.rate)}</span>`;
+    hover(c, `${r.name}: ${Math.round(r.rate * 50)} of 50 excerpts flagged`);
+    g.appendChild(c);
+  });
+  onView(g, () => g.querySelectorAll(".fill").forEach((f, i) =>
+    setTimeout(() => f.style.height = (rows[i].rate * 100) + "%", 40 * i)));
+})();
+
+/* ---------- 04b scatter: similarity vs flag rate ---------- */
+(function scatter() {
+  const pts = [["Korean", .618, 33], ["Chinese", .651, 21], ["Japanese", .696, 8], ["French", .725, 6], ["German", .733, 4],
+               ["Italian", .787, 4], ["Portuguese", .771, 1], ["Armenian", .787, 1], ["Spanish", .806, 0], ["Polish", .808, 0]];
+  const W = 820, H = 360, m = { l: 48, r: 150, t: 14, b: 48 };
+  const x = v => m.l + (v - .6) / .22 * (W - m.l - m.r), y = v => H - m.b - v / .7 * (H - m.t - m.b);
+  const s = svg(W, H);
+  const g = el("g", { class: "grid" }, s);
+  [0, .2, .4, .6].forEach(v => { el("line", { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v) }, g); text(s, m.l - 10, y(v) + 4, pct(v), { "text-anchor": "end" }); });
+  [.6, .65, .7, .75, .8].forEach(v => text(s, x(v), H - m.b + 20, v.toFixed(2), { "text-anchor": "middle" }));
+  el("line", { x1: m.l, x2: W - m.r, y1: y(0), y2: y(0), class: "base" }, s);
+  text(s, (W - m.r + m.l) / 2, H - 8, "similarity of the round trip to the original (TF-IDF cosine) →", { "text-anchor": "middle" });
+  text(s, m.l, m.t - 2, "share flagged", {});
+  // the five low points sit close together: label them in a column on the right with leader lines
+  const column = ["Italian", "Portuguese", "Armenian", "Spanish", "Polish"];
+  pts.forEach(([n, sx, k], i) => {
+    const px = x(sx), py = y(k / 50);
+    let lx = px + 10, ly = py + 4;
+    const slot = column.indexOf(n);
+    if (slot >= 0) {
+      lx = W - m.r + 26; ly = y(.24) + slot * 17;
+      const ln = el("polyline", { points: `${px + 5},${py} ${W - m.r + 8},${ly - 4} ${lx - 4},${ly - 4}`, fill: "none", stroke: "#c8c8c8", class: "fade", opacity: 0 }, s);
+      ln.style.transitionDelay = `${300 + i * 80}ms`;
+    }
+    const c = el("circle", { cx: px, cy: py, r: 0, fill: "#000", stroke: "#fff", "stroke-width": 2 }, s);
+    c.style.transition = `r .6s ${i * 80}ms`;
+    const t = text(s, lx, ly, `${n} ${pct(k / 50)}`, { class: "t-ink fade", opacity: 0 });
+    t.style.transitionDelay = `${300 + i * 80}ms`;
+    const hit = el("circle", { cx: px, cy: py, r: 12, fill: "transparent" }, s);
+    hover(hit, `${n}<br>${k} of 50 flagged · similarity ${sx.toFixed(2)}`);
+  });
+  $("#scatter").appendChild(s);
+  onView($("#scatter"), () => { s.querySelectorAll("circle[fill='#000']").forEach(c => c.setAttribute("r", 6)); s.querySelectorAll(".fade").forEach(t => t.setAttribute("opacity", 1)); });
+})();
+
+/* ---------- 05 translators ---------- */
+(function models() {
+  const rows = [["GPT-6.2 Sol", 10, 1], ["GPT-6 Luna", 6, 1], ["Google Translate", 6, 0], ["GPT-6.1 Terra", 4, 1], ["Qwen 4 Max", 1, 0],
+                ["Claude Haiku 5.5", 0, 0], ["Gemini 4 Hydrogen", 0, 0], ["Grok 4.7", 0, 0], ["DeepSeek V4 Pro", 0, 0]];
+  const W = 820, rowH = 32, H = rows.length * rowH + 30, x0 = 170, sc = (W - x0 - 60) / 20;
+  const s = svg(W, H);
+  [0, 5, 10, 15, 20].forEach(v => { el("line", { x1: x0 + v * sc, x2: x0 + v * sc, y1: 0, y2: H - 24, stroke: "#e4e4e4" }, s); text(s, x0 + v * sc, H - 6, v, { "text-anchor": "middle" }); });
+  rows.forEach(([n, k, oa], i) => {
+    const yy = i * rowH;
+    text(s, x0 - 12, yy + 20, n, { "text-anchor": "end", class: "t-ink", "font-size": 13 });
+    const r = el("rect", { x: x0, y: yy + 7, width: Math.max(k * sc, 0.001), height: 18, rx: 2, fill: oa ? "#000" : "#fff", stroke: "#000", class: "grow" }, s);
+    r.style.transformOrigin = "left"; r.style.transform = "scaleX(0)";
+    text(s, x0 + k * sc + 8, yy + 20, k === 0 ? "0" : `${k} / 20`, {});
+    const hit = el("rect", { x: 0, y: yy, width: W, height: rowH, fill: "transparent" }, s);
+    hover(hit, `${n}: ${k} of 20 human abstracts flagged${oa ? "<br>OpenAI model" : ""}`);
+  });
+  el("line", { x1: x0, x2: x0, y1: 0, y2: H - 24, class: "base" }, s);
+  $("#models").appendChild(s);
+  onView($("#models"), () => s.querySelectorAll(".grow").forEach((r, i) => setTimeout(() => r.style.transform = "scaleX(1)", 80 * i)));
+})();
+
+/* ---------- 06 heatmap ---------- */
+(function heat() {
+  const cols = ["Native", "Google", "GPT-6.1 Terra", "Claude Haiku 5.5"];
+  const rows = [
+    ["Chinese", [0, 100], [18, 100], [70, 100], [14, 99]], ["Japanese", [0, 100], [21, 100], [58, 100], [11, 100]],
+    ["Korean", [0, 100], [15, 100], [47, 100], [3, 100]], ["Russian", [0, 100], [14, 97], [45, 97], [1, 99]],
+    ["Arabic", [0, 100], [17, 99], [27, 99], [2, 99]], ["German", [0, 100], [11, 100], [9, 100], [1, 100]],
+    ["Italian", [0, 100], [2, 100], [5, 100], [0, 100]], ["French", [0, 100], [0, 99], [4, 99], [0, 99]],
+    ["Spanish", [0, 100], [2, 87], [2, 86], [0, 89]], ["All nine", [0, 900], [100, 882], [267, 881], [32, 885]],
+  ];
+  const t = $("#heat");
+  t.innerHTML = `<thead><tr><th>Written in</th>${cols.map(c => `<th>${c}</th>`).join("")}</tr></thead>`;
+  const tb = document.createElement("tbody");
+  rows.forEach(([name, ...cells], ri) => {
+    const tr = document.createElement("tr");
+    if (ri === rows.length - 1) tr.className = "all";
+    tr.innerHTML = `<td>${name}</td>`;
+    cells.forEach(([k, n], ci) => {
+      const r = k / n, td = document.createElement("td"), c = document.createElement("div");
+      c.className = "c"; c.textContent = pct(r);
+      c.dataset.bg = `rgba(0,0,0,${Math.min(1, r / 0.7)})`;
+      c.style.color = r > 0.3 ? "#fff" : "#000";
+      c.style.transitionDelay = `${ri * 50 + ci * 120}ms`;
+      hover(c, `${name}, ${cols[ci]}<br>${k} of ${n} flagged`);
+      td.appendChild(c); tr.appendChild(td);
+    });
+    tb.appendChild(tr);
+  });
+  t.appendChild(tb);
+  onView(t, () => t.querySelectorAll(".c").forEach(c => { c.style.opacity = 1; c.style.background = c.dataset.bg; }));
+})();
+})();
+</script>
+</body>
+</html>

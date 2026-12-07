@@ -67,7 +67,7 @@ versions, failed = [], {}
 for t in translators:
     print(f"translating: {t.method} chain {'-'.join(CHAIN)}", flush=True)
     with ThreadPoolExecutor(args.workers) as pool:
-        for d, rows in zip(docs, pool.map(lambda d: safe_chain(t, d), docs)):
+        for d, rows in zip(docs, pool.map(lambda d, t=t: safe_chain(t, d), docs)):
             if isinstance(rows, Exception):
                 failed[d["doc_id"]] = f"{t.method}: {rows}"
             else:
