@@ -4,7 +4,6 @@ STAT 236 (Sparse Inference, Network and Text Analysis), Fall 2026, course projec
 Aram Bagdasarian, Leo Liu, Daniel Fang.
 
 - **Website:** https://arambagdasarian.github.io/lost-in-translation/
-- **Report:** [`report/main.pdf`](report/main.pdf) (source in [`report/main.tex`](report/main.tex))
 - **Every experiment and number, with its files:** [`FINDINGS.md`](FINDINGS.md)
 
 ## Question
@@ -101,7 +100,7 @@ data/translated/           translation cache
 data/detections/           Pangram cache
 data/results/              per-experiment results and analysis tables
 notebooks/pilot.ipynb      first pilot
-report/                    report source, figures and PDF
+report/figures/            figures used in the report
 webpage/                   project website (published copy: arambagdasarian/lost-in-translation)
 tests/                     offline unit tests
 ```
