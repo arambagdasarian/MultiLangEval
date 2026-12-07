@@ -44,7 +44,7 @@ Coming: Japanese and Korean abstracts (Leo).
 - **Results:**
   - AI abstracts stay caught: Haiku 39/39 at every hop; Google 38, 38, 35 of 38 (3 drop to "Mixed" at hop 3).
   - Human abstracts with a higher AI score than the original: Google 0, 3, 6 of 39 at hops 1–3; Haiku 1, 0, 0. After correcting for multiple tests, Google's rise is not significant (adjusted p = 0.38).
-  - Higher Criticism (Aram): one hop removes about 60% of the AI word fingerprint ("framework", "robust", "practitioners", "tailored", "interpretable"), yet Pangram still catches 88–98% of AI abstracts. Pangram is not relying on word-frequency signals.
+  - Higher Criticism (Aram): one hop removes about half of the AI word fingerprint (55% for Google, 48% for Haiku) ("framework", "robust", "practitioners", "tailored", "interpretable"), yet Pangram still catches 88–98% of AI abstracts. Pangram is not relying on word-frequency signals.
   - What translation adds is translationese ("we", "this", "these", "using", "was"), not AI words: no more overlap with the AI word list than chance.
 
 ## 3. Language combinations, human text, Google (Aram)
@@ -130,4 +130,4 @@ Coming: Japanese and Korean abstracts (Leo).
 - AI text through Korean and Chinese: only human text has been tested there.
 - Russian abstracts are short (median 68 words); check whether short texts drive the Russian rates.
 - Pin `pangram-4.1` in `detect.py`, so a change of Pangram's default can't mix versions.
-- `data/results/hops.csv` (Aram's 6-hop run) was never committed. `analyze_hops.py` reads it when present, so the Higher Criticism scores in `data/results/analysis/` can't be reproduced from the repo: rerunning without it changes `hc_score_curve.csv` slightly. The Pangram numbers are unaffected. Aram, can you commit it?
+- ~~`data/results/hops.csv` missing~~ Resolved Dec 6: that file was a small test run that no longer exists. The HC outputs in `data/results/analysis/` and `report/figures/hops.png` are now regenerated from `chain.csv` alone, so they reproduce from the repo ("about half" instead of "about 60%").

@@ -1,0 +1,206 @@
+\documentclass{article}
+\usepackage{graphicx} % Required for inserting images
+\graphicspath{{figures/}}
+\usepackage[margin=1in]{geometry}
+\usepackage{titling}
+\setlength{\droptitle}{-7em}
+
+\title{STAT 236 MultiLangEval}
+\author{Aram Bagdasarian, Leo Liu, Daniel Fang }
+\date{December 6th, 2026}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+Translation can make an AI detector fail in two ways. First, it could be used for \emph{evasion}: someone translates AI-written text into another language and back, hoping the reworded English no longer looks AI-generated. Second, it could cause \emph{false positives}: a researcher's own writing, once translated into English, is wrongly flagged as AI-generated. Prior work has studied both failures. Rewriting is a known weakness of detectors: paraphrasing AI text with a dedicated model cut DetectGPT's detection rate from 70.3\% to 4.6\% at a 1\% false-positive rate\textsuperscript{2}, and back-translation has been proposed as a cheap way to evade detectors\textsuperscript{3,4}. On the false-positive side, Liang et al.\ found that seven popular detectors labelled 61\% of TOEFL essays by non-native English speakers as AI-generated, while essays by native speakers were classified almost perfectly\textsuperscript{5}, and a study of 135{,}389 professionally edited manuscripts argues that polished academic style, not AI use, drives many of these flags\textsuperscript{6}. Pangram, the detector we study, reports that it is not biased against non-native speakers\textsuperscript{7}, but its evaluations use text written in each language or by AI, not human writing translated into English. To our knowledge, no study has measured how the language a text passes through, the number of translation steps, and the choice of translator, from machine translation to different LLMs, change a modern detector's verdict on both AI-written and human-written text. 
+
+Another common and increasingly relevant problem within academia is the growing use of LLM translations (or neural machine translation) and standardization of AI-detection pipelines. Researchers around the world commonly conduct and communicate research in their native languages but often require translation of their work and manuscript into English for global publication or distribution. As LLMs become more intelligent and further integrated in research, it is reasonable to expect a growing shift in usage of neural machine translation. At the same time, AI-detection tools have increasingly become a more standardized part of peer-review to flag AI-generated information or hallucinations. We are then motivated to investigate how AI-detection tools could interact with neural machine translation. Moreover, we are interested in asking how similarities between languages may interact or influence different translation methodologies.
+\section{Methodology}
+\subsection{The detector: Pangram}
+Pangram is a commercial AI-text detector from Pangram Labs: a transformer classifier trained on human text paired with AI-written imitations of it\textsuperscript{7}. It scores a text passage by passage and labels the whole text Human, Mixed (partly AI-generated or AI-assisted) or AI\textsuperscript{8}. We used Pangram 4.1 through its public API and call a text \emph{flagged} when it is labelled Mixed or AI.
+
+\subsection{Selection of languages based on linguistic distance}
+Linguistic distance is a quantitative description of the extent of similarity between one language and another language. One standard method of approximating linguistic distance is based on language scores, a measurement of the level of difficulty for people of one language to learn a different language. Higher language scores indicate that it is increasingly easier for people who know a target language to learn another languages. By extension, studies have suggested that higher language scores typically suggest greater linguistic distance between two languages and lower language scores typically suggest smaller linguistic distance between two languages\textsuperscript{1}. Based on this approximation, we have selected a set of languages that cover a wide range of linguistic distances from English (Table~\ref{tab:lsld}). Many of our downstream experiments sought to ask if linguistic distance could be associated with differences in the translation process. 
+
+\begin{table}[h]
+\centering
+\begin{tabular}{|l|c|c|c|}
+\hline
+ & Language Score & Linguistic Distance (Relative) & Level of Similarity (Heuristics) \\
+\hline
+French & 2.50 & Near & Highly Similar \\
+Italian & 2.50 & Near & Highly Similar \\
+Spanish & 2.25 & Intermediate & Somewhat Similar \\
+German & 2.25 & Intermediate & Somewhat Similar \\
+Russian & 2.25 & Intermediate & Somewhat Similar \\
+Arabic & 1.50 & Distant & Dissimilar \\
+Chinese & 1.50 & Distant & Dissimilar \\
+Japanese & 1.00 & Very Distant & Highly Dissimilar \\
+Korean & 1.00 & Very Distant & Highly Dissimilar \\
+Yoruba & NA & NA & Highly Dissimilar \\
+\hline
+\end{tabular}
+\caption{Language scores and linguistic distance of selected languages relative to English\textsuperscript{1}. An estimate of similarity is also provided, but we note that this is based on heuristics. Isolated languages like Yoruba are difficult to quantize due to its rarity but are commonly expected to be dissimilar with other languages.}
+\label{tab:lsld}
+\end{table}
+
+\subsection{Round trips and the translator comparison}
+Our English human texts are 100 statistics abstracts drawn at random from MADStat (2000--2015, 150--320 words), a public collection of 83{,}331 statistics papers; we removed abstracts containing formulas. For the first 40, GPT-5 mini wrote an AI abstract of the same length from the title alone. Each of these 80 abstracts was translated into Yoruba or Spanish and back with Google Translate and with Claude Haiku 5.5, and the Yoruba round trip was extended to a chain through Arabic and Russian, scored after each step. To compare translators, the first 20 human abstracts went through Korean, Arabic and Russian with Google Translate and eight LLMs from six companies (Table~\ref{tab:models}); we compared flags under OpenAI and non-OpenAI models with a sign test over abstracts. Finally, these eight LLMs and GPT-5 mini each wrote abstracts for the same 20 titles, which Pangram scored without translation.
+
+\subsection{Translation chains through combinations of languages}
+To test whether repeated translation pushes human text toward an AI label, and whether particular languages drive this, we used two corpora written before LLMs existed: 100 statistics abstracts from MADStat (2000--2015) and 100 CNN/DailyMail news articles (2007--2015). From six languages spanning resource level, script and family (French, Korean, Russian, Arabic, Yoruba, Armenian) we formed all 120 ordered chains of three distinct languages. Each document received three chains drawn at random, balanced so that every language appears equally often in each position. Each chain was run with Google Translate (Cloud Translation API), and the English back-translation was scored by Pangram after one, two and three hops; overlapping first hops were scored once. Because chains were assigned at random within each document, we test each language with a randomization test that reshuffles chain outcomes within documents (5{,}000 permutations), which keeps every document's own baseline. We also test the last language before English with Fisher's exact test. P-values across languages are corrected with Benjamini--Hochberg.
+
+To look at what translation does to word use, we fit a Higher Criticism (HC) classifier on 40 human and 40 AI MADStat abstracts (cross-fitted, 5 folds). For each language we compare one-hop translations with their originals word by word (paired tests), select the changed words by HC thresholding, and test whether the words a language adds are over-represented on the AI side of the classifier's word list (hypergeometric test).
+
+\subsection{A screen of 40 languages}
+To see which languages cause flags without hand-picking them, we ran a two-stage screen on 200-word excerpts of the news articles. In stage 1, 50 excerpts were sent on one Google round trip (English $\to$ $L$ $\to$ English) through each of 40 languages: Korean, French and Armenian, plus 37 drawn at random from the 249 languages Google supports, which gives many low-resource languages. Picking the top languages from stage 1 and reporting their stage-1 rates would overstate them (the winner's curse), so in stage 2 the leading languages, other East Asian and Western European languages, and controls were re-tested on 50 fresh excerpts. For each language we also recorded its family, script, basic word order, number of Wikipedia articles (a proxy for training data), and the TF-IDF cosine similarity between the translation and its original.
+
+\subsection{Direct translation of non-Enlgish texts into English}
+We were motivated to investigate how non-English languages may or may not be flagged by AI-detection tools like Pangram when we subject them to different translation methodologies. To conduct this study, we first curated 100 human-written abstracts per language in French, Italian, Spanish, German, Russian, Arabic, Chinese, Japanese, and Korean. We limited our search to statistical research papers published before 2019 in academic journals that publish in a target non-English language and used GPT-6.2 Astra to record the abstracts of 100 publications for each language type. The abstracts are typically between 100-300 words, and we also recorded titles of the papers, the authors, the journal entries, and other additional information that allowed us to track provenance. In total, 900 human-written abstracts were collected (100 abstracts per target language). 
+
+We ensured that Pangram can accept texts in these 9 non-English languages and used it to evaluate the collected abstracts in their native human-written non-English forms. We note that some of the abstracts were dropped due to compatibility issues. In total, 22 of the 900 collected abstracts were dropped from the study which include 1 French abstract, 14 Spanish abstracts, 5 Russian abstracts, 1 Arabic abstract, and 1 Chinese abstract. We then used Google Translate, Claude Haiku 5.5, and GPT-6.1 Terra to translate all non-English abstracts into English and submitted the translations to Pangram for evaluation (excluding the dropped abstracts). In addition to analyzing the changes in AI-detection by Pangram, results of the study were also analyzed with cosine similarity to investigate differences in quality of translation between methods and languages.
+
+
+\section{Results and Discussion}
+
+A translation is \emph{broken} when it keeps under 60\% of the original's length or its TF-IDF similarity to the original is under 0.3. Broken translations are left out, so that a failed translation is not counted as a detector miss.
+
+\subsection{Translation does not hide AI text}
+
+We took 40 human abstracts from MADStat and 40 AI abstracts written by GPT-5 mini from the same titles, and sent each through Yoruba (low-resource) or Spanish (control) and back, with Google Translate and with Claude Haiku 5.5. One human abstract was dropped because Haiku's content filter blocked it.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+ & Original & Google, yo & Google, es & Haiku, yo & Haiku, es \\
+\hline
+AI abstracts & 40/40 & 38/38 & 40/40 & 39/39 & 40/40 \\
+Human abstracts & 0/39 & 0/38 & 0/39 & 0/38 & 0/39 \\
+\hline
+\end{tabular}
+\caption{Abstracts labelled AI after one round trip (yo = Yoruba, es = Spanish). Broken translations (3 AI, 2 human, all through Yoruba) are left out.}
+\label{tab:roundtrip}
+\end{table}
+
+Every intact translation of an AI abstract was still caught (Table~\ref{tab:roundtrip}). Pangram cannot read Yoruba itself: it labelled all 40 of Google's Yoruba versions of the AI abstracts as human, while it caught all 40 Spanish versions. Scores on text in a low-resource language therefore say nothing about who wrote the original.
+
+We then extended the round trip into a chain, English $\to$ Yoruba $\to$ Arabic $\to$ Russian $\to$ English, scoring the English after each hop (Figure~\ref{fig:hops}). AI abstracts stayed flagged: all 39 with Haiku, and with Google 35 of 38 labelled AI and 3 Mixed after three hops. Google-translated human abstracts were flagged more often after two hops (8 of 38) and three hops (5 of 38), but the rise is not significant after correcting for multiple tests (adjusted $p = 0.38$). The right panel shows why this is notable: one hop removes about half of the word-level difference between AI and human abstracts, as measured by Higher Criticism, yet Pangram still detects the AI text. Pangram does not rely on word frequencies.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{hops.png}
+\caption{Yoruba $\to$ Arabic $\to$ Russian chain. Left: share labeled AI or Mixed after each hop (dotted: AI abstracts; solid: human abstracts). Right: word-level AI-likeness (Higher Criticism score) with 95\% confidence band.}
+\label{fig:hops}
+\end{figure}
+
+\subsection{The language matters for human text}
+
+None of the 200 originals was flagged. After Google chains the share flagged rose with every hop: for abstracts 5\%, 7\% and 10\% after one, two and three hops, and for news 16\%, 28\% and 38\% (Figure~\ref{fig:combos}, left). Meaning was largely kept: the mean TF-IDF similarity to the original was 0.64 for news after three hops. So a human text can be flagged after ordinary translation, with no AI ever writing it.
+
+The languages differ sharply (Figure~\ref{fig:combos}, middle). Among three-hop chains, passing through Korean raised the flag rate from 12\% to 36\% (randomization test, BH-adjusted $p < 0.001$). Passing through Armenian lowered it from 34\% to 14\% ($p < 0.001$), and passing through Russian lowered it from 29\% to 19\% ($p = 0.012$). The last language before English mattered most: chains ending in Korean were flagged 48\% of the time against 11\% for the rest, while chains ending in Yoruba (5\%) or Armenian (2\%) were rarely flagged. Korean is not the whole story, since news chains that never touch Korean still rose from 6\% to 18\%.
+
+Higher Criticism shows that translation does not make text AI-like word by word. Each language changed thousands of words, mostly function words and the habits of translated English (``we'', ``this'', ``these'', ``using''), but these words were no more often on the AI side of the classifier than chance would give (BH-adjusted enrichment $p \ge 0.11$ for every language). Nor does a document's AI-likeness before translation predict how often its translations are flagged (Figure~\ref{fig:combos}, right; Spearman $\rho = -0.07$ for abstracts, $-0.04$ for news, both $p > 0.5$). Whatever Pangram reacts to is introduced by the translation, not already present in the text.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{combos.png}
+\caption{Google chains on human text. Left: share flagged by number of hops. Middle: change in flag rate when each language is in the chain (red: significant after Benjamini--Hochberg correction). Right: word-level AI-likeness before translation against the share of the document's translations flagged.}
+\label{fig:combos}
+\end{figure}
+
+The 40-language screen points the same way. In stage 1, only four languages caused any flags: Korean (32 of 50 excerpts), French (8), Turkish (2) and Latin (1). The other 36, including every low-resource language, caused none in 1{,}750 round trips. On fresh excerpts in stage 2, Korean again led (66\%), followed by Chinese (42\%), Japanese (16\%), French (12\%), German and Italian (8\%), Portuguese and Armenian (2\%), and Spanish and Polish (0\%) (Table~\ref{tab:screen}). Korean's rate barely moved between stages (64\% and 66\%), so it is not a chance winner.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{|l|c|c|c|}
+\hline
+Language & Flagged (of 50) & Labelled AI & TF-IDF similarity \\
+\hline
+Korean & 33 & 19 & 0.62 \\
+Chinese & 21 & 3 & 0.65 \\
+Japanese & 8 & 2 & 0.70 \\
+French & 6 & 0 & 0.73 \\
+German & 4 & 1 & 0.73 \\
+Italian & 4 & 0 & 0.79 \\
+Portuguese & 1 & 0 & 0.77 \\
+Armenian & 1 & 0 & 0.79 \\
+Spanish & 0 & 0 & 0.81 \\
+Polish & 0 & 0 & 0.81 \\
+\hline
+\end{tabular}
+\caption{Stage 2 of the language screen: one Google round trip on 50 fresh news excerpts per language.}
+\label{tab:screen}
+\end{table}
+
+What predicts a language's flag rate? Linguistic distance alone does not. Yoruba and Armenian are as distant from English as Korean, yet they lowered the flag rate, and Japanese, the most distant language in Table~\ref{tab:lsld}, caused far fewer flags than Korean or Chinese. Family, script and word order showed no effect once Korean was set aside. Two measures did predict flags. The first is how much the round trip rewrites the text: across the stage-2 languages, flag rate falls almost perfectly as similarity to the original rises (Spearman $\rho = -0.97$, $p < 10^{-5}$). The second is resources: across the 40 stage-1 languages, languages with larger Wikipedias were flagged more ($\rho = 0.43$, $p = 0.006$). Our reading is that well-resourced language pairs are translated fluently and rewritten heavily, producing the smooth, standardized English that Pangram associates with AI. Low-resource languages return rougher English that looks human. For publication systems, the writers most at risk are therefore those working in major non-European languages such as Korean and Chinese, which the next subsections confirm with abstracts originally written in those languages.
+
+\subsection{The translator matters for human text}
+
+We sent 20 MADStat abstracts through English $\to$ Korean $\to$ Arabic $\to$ Russian $\to$ English with Google Translate and eight LLMs to see if different models may affect detection (Table~\ref{tab:models}). It turns out that only OpenAI models pushed human text toward AI: 33 flags in 180 OpenAI translations against 1 in 300 from the other LLMs (sign test over abstracts, $p = 0.0005$). In our chosen hops, flags did not rise steadily. We also found that Pangram is not simply better at recognizing OpenAI's writing: when these eight LLMs and GPT-5 mini (from OpenAI, Anthropic, Google, xAI, DeepSeek and Alibaba) wrote abstracts for 20 MADStat titles directly, with no translation, Pangram labelled all 179 as AI with score 1.00. The effect therefore comes from how GPT models translate.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{|l|c||l|c|}
+\hline
+Translator & Flagged & Translator & Flagged \\
+\hline
+GPT-6.2 Sol & 10 & Qwen 4 Max & 1 \\
+GPT-6 Luna & 6 & Claude Haiku 5.5 & 0 \\
+Google Translate & 6 & Gemini 4 Hydrogen & 0 \\
+GPT-6.1 Terra & 4 & Grok 4.7 & 0 \\
+ & & DeepSeek V4 Pro & 0 \\
+\hline
+\end{tabular}
+\caption{Human abstracts (of 20) flagged at least once over three hops through Korean, Arabic and Russian.}
+\label{tab:models}
+\end{table}
+
+\subsection{Non-English human abstracts translated into English}
+Pangram did not flag any of the native non-English human abstracts as Mixed or AI-generated which gave us the assurance that our collected abstracts do not already contain detectable AI-signatures (Figure~\ref{fig:direct_translation_1}). Differences in translation methods do contribute to different rates of AI-detection by Pangram, and the most surprising of which is that Claude Haiku 5.5 consistently outperforms Google Translate. GPT-6.1 Terra appears to introduce the most AI-signatures, and in specific categories like East Asian languages (Chinese, Japanese, Korean), more than half of the translations by GPT-6.1 Terra were flagged by Pangram while all other translation methods remain under 20\% for detection. From this study, we speculate AI-signatures introduced by translation is highly dependent on the model, as three different neural translation methods can have very different degrees of detection by Pangram. 
+
+Another very interesting phenomenon is the elevated rate of AI-signatures (introduced by translation) based on linguistic distance. Western European languages (French, Italian, Spanish, German) which are linguistically similar to English consistently maintain the lowest Pangram detection rates for all translation methods with 3.8\% for Google Translate, 0.25\% for Claude Haiku 5.5, and 5.1\% for GPT-6.1 Terra. Conditioning on East Asian languages (Chinese, Japanese, Korean) which are highly dissimilar to English, we observe a sharp rise in Pangram detection for all methods, with Google Translate, Claude Haiku 5.5, and GPT-6.1 Terra having a 4.7-fold, 37.6-fold, and 11.4-fold increase from rates of AI-detection on translated texts from Western European languages. We speculate that based on linguistic distance, the task of translation becomes more difficult as sentence structures and syntax usage becomes highly dissimilar. Neural machine translation methods may shift towards text generation in another language which inflates the degree of AI-signatures in the translated texts. 
+
+In practice, this could mean scholars around the globe may be subjected to biased rates of AI-detection. A French scholar may prepare his or her manuscript in French, have the work translated by a LLM, and rarely expect the translated manuscript to be flagged as AI-generated work. By contrast, a Korean scholar may have his or her work frequently flagged as AI-generated if he or she undergoes the same process. By extension, it may be an interesting follow-up to investigate if works translated from linguistically distant languages are disproportionally flagged as AI-generated when in reality it was human-written and AI-translated. 
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.75\linewidth]{direct_translate_1.png}
+\caption{Rate of Pangram flags for Human abstracts in the original language (Native) and after one translation into English.}
+\label{fig:direct_translation_1}
+\end{figure}
+
+We also used cosine similarity to compare an abstract before and after translation with the interpretation that higher similarity scores indicate a better capture of the original information in the translated text. Interestingly, we observe ranges that are highly similar across languages and translation methods, with the median cosine similarity for all languages and translation methods captured between 0.82-0.92 (Figure 4A). To ensure that the similarity isn't confounded by similarities within a language or across a subject, we compared the cosine similarity of a translated text with its own source text and other translated texts in the same language (Figure 4B). The large difference between the two curves suggest that there is no global similarity confounder, and that the high cosine similarity scores in Figure 4A can be attributed to the quality of translation itself. 
+
+Interestingly, this suggests that the inflation of AI-signatures by specific models like GPT-6.1 Terra and by linguistically distant language groups do not cause a strong deterioration in the quality of translation. This refines our previous speculation such that while linguistically distant languages may be more difficult to directly translate, prompting neural machine translations to rely more on text generation, it does not generally mean the translated text is of lesser quality due to the presence of AI-signatures or due to translating from a language that is more dissimilar to English.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.75\linewidth]{direct_translate_2.png}
+\caption{Cosine similarity of a translated text with its source text and with other translated texts of the same language.}
+\label{fig:direct_translation_2}
+\end{figure}
+
+\subsection{Summary}
+
+\begin{enumerate}
+\item Round-trip translation is not a loophole: Pangram catches AI text after translation, as long as the translation is intact.
+\item Translation does get human text flagged, and the rate depends on the translator (OpenAI models far more than Google, Google more than Claude) and on the language (East Asian languages and Russian far more than Romance languages).
+\item Pangram does not rely on word frequencies, and does not work on Yoruba text itself.
+\end{enumerate}
+
+\section{References}
+\begin{enumerate}
+    \item Chiswick, Barry R. and Miller, Paul W., Linguistic Distance: A Quantitative Measure of the Distance between English and Other Languages. IZA Discussion Paper No. 1246, Available at SSRN: https://ssrn.com/abstract=575090.
+    \item Krishna, K., Song, Y., Karpinska, M., Wieting, J., and Iyyer, M. Paraphrasing evades detectors of AI-generated text, but retrieval is an effective defense. NeurIPS 2023. arXiv:2303.13408.
+    \item Ayoobi, N., et al. ESPERANTO: Evaluating Synthesized Phrases to Enhance Robustness in AI Detection for Text Origination. arXiv:2409.14285, 2024.
+    \item Macko, D., et al. Authorship Obfuscation in Multilingual Machine-Generated Text Detection. arXiv:2401.07867, 2024.
+    \item Liang, W., Yuksekgonul, M., Mao, Y., Wu, E., and Zou, J. GPT detectors are biased against non-native English writers. Patterns, 2023. arXiv:2304.02819.
+    \item Park, H., Jeong, G., and Kim, B. Style as a Confound: False Positives in AI Detection of Non-Native Academic Writing. arXiv:2608.26710, 2026.
+    \item Emi, B. and Spero, M. Technical Report on the Pangram AI-Generated Text Classifier. arXiv:2402.14873, 2024.
+    \item Glickenhaus, et al. Pangram 4 Technical Report. Pangram Labs, 2026.
+\end{enumerate}
+
+\end{document}

@@ -10,7 +10,7 @@ import sys
 
 from multilangeval.detect import Detector
 from multilangeval.features import paired_tfidf_similarity
-from multilangeval.translate import LLMTranslator, GoogleTranslator
+from multilangeval.translate import GoogleTranslator, LLMTranslator
 
 TEXT = (
     "In the realm of modern statistics, it is important to note that sparse signals "

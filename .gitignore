@@ -27,3 +27,11 @@ data/raw/*
 
 # Run logs
 logs/
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
