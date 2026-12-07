@@ -265,7 +265,10 @@ def plot(df, summary, controls):
         )
     left.set_yticks(range(len(LANGUAGE_ORDER)), LANGUAGE_ORDER)
     left.invert_yaxis()
-    left.set(xlabel="Native-to-English cosine", title="Median and middle 50% of abstracts")
+    left.set(
+        xlabel="Native-to-English cosine",
+        title="Cosine similarity of the same text\nbefore and after translation",
+    )
     left.legend(
         ncol=3,
         loc="upper center",
@@ -285,13 +288,29 @@ def plot(df, summary, controls):
         xlabel="Native-to-English cosine",
         ylabel="Cumulative share",
         ylim=(0, 1.01),
-        title="Matching a translation to its source",
+        title=(
+            "Cosine similarity of a text matched to its source\n"
+            "versus matched to the same language"
+        ),
     )
     right.legend(loc="upper left", frameon=False, fontsize=8)
     for ax in (left, right):
         ax.spines[["top", "right"]].set_visible(False)
         ax.grid(axis="x", alpha=0.16)
     fig.tight_layout()
+    for letter, ax in zip(("A", "B"), (left, right), strict=True):
+        ax.annotate(
+            letter,
+            xy=(0, 1),
+            xycoords=ax.title,
+            xytext=(-7, 0),
+            textcoords="offset points",
+            ha="right",
+            va="top",
+            fontsize=13,
+            fontweight="bold",
+            annotation_clip=False,
+        )
     folder = OUT / "figures"
     folder.mkdir(exist_ok=True)
     for ext in ("png", "pdf"):

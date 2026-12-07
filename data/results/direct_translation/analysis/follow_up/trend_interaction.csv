@@ -1,0 +1,2 @@
+endpoint,matched_documents,languages,translators,sum_squared_interaction_residuals,rms_interaction_residual_pp,wild_draws,extreme_draws,seed,p_multiplier
+Mixed or AI,878,9,3,0.24452951446407206,9.516642624294832,49999,0,236,2e-05

@@ -1,0 +1,81 @@
+Cohort,Original language,Method,Scored abstracts,Mixed or AI (count),Mixed or AI (%),Mixed only (count),Mixed only (%),AI only (count),AI only (%),Human (count),Human (%)
+Scored in all four conditions (figure),French,Native original (untranslated),99,0,0.0000,0,0.0000,0,0.0000,99,100.0000
+Scored in all four conditions (figure),French,Google Translate,99,0,0.0000,0,0.0000,0,0.0000,99,100.0000
+Scored in all four conditions (figure),French,Claude Haiku 5.5,99,0,0.0000,0,0.0000,0,0.0000,99,100.0000
+Scored in all four conditions (figure),French,GPT-6.1 Terra,99,4,4.0404,4,4.0404,0,0.0000,95,95.9596
+Scored in all four conditions (figure),Italian,Native original (untranslated),100,0,0.0000,0,0.0000,0,0.0000,100,100.0000
+Scored in all four conditions (figure),Italian,Google Translate,100,2,2.0000,1,1.0000,1,1.0000,98,98.0000
+Scored in all four conditions (figure),Italian,Claude Haiku 5.5,100,0,0.0000,0,0.0000,0,0.0000,100,100.0000
+Scored in all four conditions (figure),Italian,GPT-6.1 Terra,100,5,5.0000,5,5.0000,0,0.0000,95,95.0000
+Scored in all four conditions (figure),Spanish,Native original (untranslated),86,0,0.0000,0,0.0000,0,0.0000,86,100.0000
+Scored in all four conditions (figure),Spanish,Google Translate,86,2,2.3256,2,2.3256,0,0.0000,84,97.6744
+Scored in all four conditions (figure),Spanish,Claude Haiku 5.5,86,0,0.0000,0,0.0000,0,0.0000,86,100.0000
+Scored in all four conditions (figure),Spanish,GPT-6.1 Terra,86,2,2.3256,2,2.3256,0,0.0000,84,97.6744
+Scored in all four conditions (figure),German,Native original (untranslated),100,0,0.0000,0,0.0000,0,0.0000,100,100.0000
+Scored in all four conditions (figure),German,Google Translate,100,11,11.0000,8,8.0000,3,3.0000,89,89.0000
+Scored in all four conditions (figure),German,Claude Haiku 5.5,100,1,1.0000,0,0.0000,1,1.0000,99,99.0000
+Scored in all four conditions (figure),German,GPT-6.1 Terra,100,9,9.0000,9,9.0000,0,0.0000,91,91.0000
+Scored in all four conditions (figure),Russian,Native original (untranslated),95,0,0.0000,0,0.0000,0,0.0000,95,100.0000
+Scored in all four conditions (figure),Russian,Google Translate,95,14,14.7368,14,14.7368,0,0.0000,81,85.2632
+Scored in all four conditions (figure),Russian,Claude Haiku 5.5,95,1,1.0526,1,1.0526,0,0.0000,94,98.9474
+Scored in all four conditions (figure),Russian,GPT-6.1 Terra,95,45,47.3684,45,47.3684,0,0.0000,50,52.6316
+Scored in all four conditions (figure),Arabic,Native original (untranslated),99,0,0.0000,0,0.0000,0,0.0000,99,100.0000
+Scored in all four conditions (figure),Arabic,Google Translate,99,17,17.1717,14,14.1414,3,3.0303,82,82.8283
+Scored in all four conditions (figure),Arabic,Claude Haiku 5.5,99,2,2.0202,2,2.0202,0,0.0000,97,97.9798
+Scored in all four conditions (figure),Arabic,GPT-6.1 Terra,99,27,27.2727,27,27.2727,0,0.0000,72,72.7273
+Scored in all four conditions (figure),Chinese,Native original (untranslated),99,0,0.0000,0,0.0000,0,0.0000,99,100.0000
+Scored in all four conditions (figure),Chinese,Google Translate,99,18,18.1818,16,16.1616,2,2.0202,81,81.8182
+Scored in all four conditions (figure),Chinese,Claude Haiku 5.5,99,14,14.1414,13,13.1313,1,1.0101,85,85.8586
+Scored in all four conditions (figure),Chinese,GPT-6.1 Terra,99,70,70.7071,69,69.6970,1,1.0101,29,29.2929
+Scored in all four conditions (figure),Japanese,Native original (untranslated),100,0,0.0000,0,0.0000,0,0.0000,100,100.0000
+Scored in all four conditions (figure),Japanese,Google Translate,100,21,21.0000,14,14.0000,7,7.0000,79,79.0000
+Scored in all four conditions (figure),Japanese,Claude Haiku 5.5,100,11,11.0000,9,9.0000,2,2.0000,89,89.0000
+Scored in all four conditions (figure),Japanese,GPT-6.1 Terra,100,58,58.0000,58,58.0000,0,0.0000,42,42.0000
+Scored in all four conditions (figure),Korean,Native original (untranslated),100,0,0.0000,0,0.0000,0,0.0000,100,100.0000
+Scored in all four conditions (figure),Korean,Google Translate,100,15,15.0000,14,14.0000,1,1.0000,85,85.0000
+Scored in all four conditions (figure),Korean,Claude Haiku 5.5,100,3,3.0000,3,3.0000,0,0.0000,97,97.0000
+Scored in all four conditions (figure),Korean,GPT-6.1 Terra,100,47,47.0000,47,47.0000,0,0.0000,53,53.0000
+Scored in all four conditions (figure),All languages,Native original (untranslated),878,0,0.0000,0,0.0000,0,0.0000,878,100.0000
+Scored in all four conditions (figure),All languages,Google Translate,878,100,11.3895,83,9.4533,17,1.9362,778,88.6105
+Scored in all four conditions (figure),All languages,Claude Haiku 5.5,878,32,3.6446,28,3.1891,4,0.4556,846,96.3554
+Scored in all four conditions (figure),All languages,GPT-6.1 Terra,878,267,30.4100,266,30.2961,1,0.1139,611,69.5900
+All scored for this method,French,Native original (untranslated),100,0,0.0000,0,0.0000,0,0.0000,100,100.0000
+All scored for this method,French,Google Translate,99,0,0.0000,0,0.0000,0,0.0000,99,100.0000
+All scored for this method,French,Claude Haiku 5.5,99,0,0.0000,0,0.0000,0,0.0000,99,100.0000
+All scored for this method,French,GPT-6.1 Terra,99,4,4.0404,4,4.0404,0,0.0000,95,95.9596
+All scored for this method,Italian,Native original (untranslated),100,0,0.0000,0,0.0000,0,0.0000,100,100.0000
+All scored for this method,Italian,Google Translate,100,2,2.0000,1,1.0000,1,1.0000,98,98.0000
+All scored for this method,Italian,Claude Haiku 5.5,100,0,0.0000,0,0.0000,0,0.0000,100,100.0000
+All scored for this method,Italian,GPT-6.1 Terra,100,5,5.0000,5,5.0000,0,0.0000,95,95.0000
+All scored for this method,Spanish,Native original (untranslated),100,0,0.0000,0,0.0000,0,0.0000,100,100.0000
+All scored for this method,Spanish,Google Translate,87,2,2.2989,2,2.2989,0,0.0000,85,97.7011
+All scored for this method,Spanish,Claude Haiku 5.5,89,0,0.0000,0,0.0000,0,0.0000,89,100.0000
+All scored for this method,Spanish,GPT-6.1 Terra,86,2,2.3256,2,2.3256,0,0.0000,84,97.6744
+All scored for this method,German,Native original (untranslated),100,0,0.0000,0,0.0000,0,0.0000,100,100.0000
+All scored for this method,German,Google Translate,100,11,11.0000,8,8.0000,3,3.0000,89,89.0000
+All scored for this method,German,Claude Haiku 5.5,100,1,1.0000,0,0.0000,1,1.0000,99,99.0000
+All scored for this method,German,GPT-6.1 Terra,100,9,9.0000,9,9.0000,0,0.0000,91,91.0000
+All scored for this method,Russian,Native original (untranslated),100,0,0.0000,0,0.0000,0,0.0000,100,100.0000
+All scored for this method,Russian,Google Translate,97,14,14.4330,14,14.4330,0,0.0000,83,85.5670
+All scored for this method,Russian,Claude Haiku 5.5,99,1,1.0101,1,1.0101,0,0.0000,98,98.9899
+All scored for this method,Russian,GPT-6.1 Terra,97,45,46.3918,45,46.3918,0,0.0000,52,53.6082
+All scored for this method,Arabic,Native original (untranslated),100,0,0.0000,0,0.0000,0,0.0000,100,100.0000
+All scored for this method,Arabic,Google Translate,99,17,17.1717,14,14.1414,3,3.0303,82,82.8283
+All scored for this method,Arabic,Claude Haiku 5.5,99,2,2.0202,2,2.0202,0,0.0000,97,97.9798
+All scored for this method,Arabic,GPT-6.1 Terra,99,27,27.2727,27,27.2727,0,0.0000,72,72.7273
+All scored for this method,Chinese,Native original (untranslated),100,0,0.0000,0,0.0000,0,0.0000,100,100.0000
+All scored for this method,Chinese,Google Translate,100,18,18.0000,16,16.0000,2,2.0000,82,82.0000
+All scored for this method,Chinese,Claude Haiku 5.5,99,14,14.1414,13,13.1313,1,1.0101,85,85.8586
+All scored for this method,Chinese,GPT-6.1 Terra,100,70,70.0000,69,69.0000,1,1.0000,30,30.0000
+All scored for this method,Japanese,Native original (untranslated),100,0,0.0000,0,0.0000,0,0.0000,100,100.0000
+All scored for this method,Japanese,Google Translate,100,21,21.0000,14,14.0000,7,7.0000,79,79.0000
+All scored for this method,Japanese,Claude Haiku 5.5,100,11,11.0000,9,9.0000,2,2.0000,89,89.0000
+All scored for this method,Japanese,GPT-6.1 Terra,100,58,58.0000,58,58.0000,0,0.0000,42,42.0000
+All scored for this method,Korean,Native original (untranslated),100,0,0.0000,0,0.0000,0,0.0000,100,100.0000
+All scored for this method,Korean,Google Translate,100,15,15.0000,14,14.0000,1,1.0000,85,85.0000
+All scored for this method,Korean,Claude Haiku 5.5,100,3,3.0000,3,3.0000,0,0.0000,97,97.0000
+All scored for this method,Korean,GPT-6.1 Terra,100,47,47.0000,47,47.0000,0,0.0000,53,53.0000
+All scored for this method,All languages,Native original (untranslated),900,0,0.0000,0,0.0000,0,0.0000,900,100.0000
+All scored for this method,All languages,Google Translate,882,100,11.3379,83,9.4104,17,1.9274,782,88.6621
+All scored for this method,All languages,Claude Haiku 5.5,885,32,3.6158,28,3.1638,4,0.4520,853,96.3842
+All scored for this method,All languages,GPT-6.1 Terra,881,267,30.3065,266,30.1930,1,0.1135,614,69.6935

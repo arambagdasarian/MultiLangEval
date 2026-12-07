@@ -1,0 +1,41 @@
+group,source_languages,method,matched_abstracts,scored_translations,flagged_translations,pooled_flag_percent,equal_language_flag_percent,bootstrap_low_percent,bootstrap_high_percent,scored_native_originals,flagged_native_originals
+Western European,French | Italian | Spanish | German,Native original (untranslated),385,0,0,0.0,0.0,,,385,0
+Western European,French | Italian | Spanish | German,Google Translate,385,385,15,3.896103896103896,3.831395348837209,2.0406976744186047,5.790697674418604,0,0
+Western European,French | Italian | Spanish | German,Claude Haiku 5.5,385,385,1,0.2597402597402597,0.25,0.0,0.75,0,0
+Western European,French | Italian | Spanish | German,GPT-6.1 Terra,385,385,20,5.194805194805195,5.091496358938219,3.04574817946911,7.351597369039229,0,0
+Western European,French | Italian | Spanish | German,50:50 mixture of Claude Haiku 5.5 and GPT-6.1 Terra,385,770,21,2.727272727272727,2.6707481794691095,1.6466114634719289,3.8198848954662914,0,0
+Russian,Russian,Native original (untranslated),95,0,0,0.0,0.0,,,95,0
+Russian,Russian,Google Translate,95,95,14,14.736842105263158,14.736842105263156,8.421052631578947,22.105263157894736,0,0
+Russian,Russian,Claude Haiku 5.5,95,95,1,1.0526315789473684,1.0526315789473684,0.0,3.1578947368421053,0,0
+Russian,Russian,GPT-6.1 Terra,95,95,45,47.36842105263158,47.368421052631575,37.89473684210527,57.89473684210527,0,0
+Russian,Russian,50:50 mixture of Claude Haiku 5.5 and GPT-6.1 Terra,95,190,46,24.210526315789473,24.210526315789473,18.947368421052634,29.47368421052631,0,0
+Arabic,Arabic,Native original (untranslated),99,0,0,0.0,0.0,,,99,0
+Arabic,Arabic,Google Translate,99,99,17,17.171717171717173,17.17171717171717,10.1010101010101,25.252525252525253,0,0
+Arabic,Arabic,Claude Haiku 5.5,99,99,2,2.0202020202020203,2.0202020202020203,0.0,5.05050505050505,0,0
+Arabic,Arabic,GPT-6.1 Terra,99,99,27,27.272727272727273,27.27272727272727,19.19191919191919,36.36363636363637,0,0
+Arabic,Arabic,50:50 mixture of Claude Haiku 5.5 and GPT-6.1 Terra,99,198,29,14.646464646464647,14.646464646464647,10.1010101010101,19.696969696969695,0,0
+East Asian,Chinese | Japanese | Korean,Native original (untranslated),299,0,0,0.0,0.0,,,299,0
+East Asian,Chinese | Japanese | Korean,Google Translate,299,299,54,18.06020066889632,18.060606060606062,13.73063973063973,22.41094276094276,0,0
+East Asian,Chinese | Japanese | Korean,Claude Haiku 5.5,299,299,28,9.364548494983278,9.380471380471382,6.353535353535354,12.737373737373739,0,0
+East Asian,Chinese | Japanese | Korean,GPT-6.1 Terra,299,299,175,58.52842809364549,58.56902356902357,52.91212121212121,63.91919191919192,0,0
+East Asian,Chinese | Japanese | Korean,50:50 mixture of Claude Haiku 5.5 and GPT-6.1 Terra,299,598,203,33.94648829431438,33.974747474747474,30.481313131313133,37.484848484848484,0,0
+Russian and Arabic,Russian | Arabic,Native original (untranslated),194,0,0,0.0,0.0,,,194,0
+Russian and Arabic,Russian | Arabic,Google Translate,194,194,31,15.97938144329897,15.954279638490165,11.238702817650188,21.133439659755435,0,0
+Russian and Arabic,Russian | Arabic,Claude Haiku 5.5,194,194,3,1.5463917525773196,1.5364167995746945,0.0,3.5778841041998937,0,0
+Russian and Arabic,Russian | Arabic,GPT-6.1 Terra,194,194,72,37.11340206185567,37.32057416267942,30.66985645933015,44.077618288144606,0,0
+Russian and Arabic,Russian | Arabic,50:50 mixture of Claude Haiku 5.5 and GPT-6.1 Terra,194,388,75,19.329896907216494,19.428495481127058,16.039340776182883,23.03827751196172,0,0
+European including Russian,French | Italian | Spanish | German | Russian,Native original (untranslated),480,0,0,0.0,0.0,,,480,0
+European including Russian,French | Italian | Spanish | German | Russian,Google Translate,480,480,29,6.041666666666667,6.012484700122398,4.094736842105264,8.140758873929007,0,0
+European including Russian,French | Italian | Spanish | German | Russian,Claude Haiku 5.5,480,480,2,0.4166666666666667,0.4105263157894737,0.0,1.0315789473684212,0,0
+European including Russian,French | Italian | Spanish | German | Russian,GPT-6.1 Terra,480,480,65,13.541666666666666,13.546881297676888,10.903533004463238,16.26162976150736,0,0
+European including Russian,French | Italian | Spanish | German | Russian,50:50 mixture of Claude Haiku 5.5 and GPT-6.1 Terra,480,960,67,6.979166666666667,6.97870380673318,5.630819764350976,8.382935721968767,0,0
+Arabic and East Asian,Arabic | Chinese | Japanese | Korean,Native original (untranslated),398,0,0,0.0,0.0,,,398,0
+Arabic and East Asian,Arabic | Chinese | Japanese | Korean,Google Translate,398,398,71,17.839195979899497,17.83838383838384,14.075757575757574,21.60858585858586,0,0
+Arabic and East Asian,Arabic | Chinese | Japanese | Korean,Claude Haiku 5.5,398,398,30,7.5376884422110555,7.540404040404039,5.03030303030303,10.060732323232322,0,0
+Arabic and East Asian,Arabic | Chinese | Japanese | Korean,GPT-6.1 Terra,398,398,202,50.753768844221106,50.744949494949495,45.98989898989899,55.505050505050505,0,0
+Arabic and East Asian,Arabic | Chinese | Japanese | Korean,50:50 mixture of Claude Haiku 5.5 and GPT-6.1 Terra,398,796,232,29.14572864321608,29.142676767676768,26.367424242424242,32.02657828282828,0,0
+"Russian, Arabic and East Asian",Russian | Arabic | Chinese | Japanese | Korean,Native original (untranslated),493,0,0,0.0,0.0,,,493,0
+"Russian, Arabic and East Asian",Russian | Arabic | Chinese | Japanese | Korean,Google Translate,493,493,85,17.24137931034483,17.218075491759706,13.985305688463583,20.507921318447636,0,0
+"Russian, Arabic and East Asian",Russian | Arabic | Chinese | Japanese | Korean,Claude Haiku 5.5,493,493,31,6.288032454361055,6.242849548112705,4.228282828282828,8.442424242424243,0,0
+"Russian, Arabic and East Asian",Russian | Arabic | Chinese | Japanese | Korean,GPT-6.1 Terra,493,493,247,50.10141987829615,50.06964380648592,45.90437533227008,54.33243487506645,0,0
+"Russian, Arabic and East Asian",Russian | Arabic | Chinese | Japanese | Korean,50:50 mixture of Claude Haiku 5.5 and GPT-6.1 Terra,493,986,278,28.1947261663286,28.15624667729931,25.705414673046256,30.68326953748007,0,0

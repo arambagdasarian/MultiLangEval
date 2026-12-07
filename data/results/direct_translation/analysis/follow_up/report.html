@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Source language, translator and Pangram flags | MultiLangEval</title>
+<style>
+*{box-sizing:border-box}html{background:#ecf0ee}body{margin:0;color:#202d30;font:16px/1.52 Arial,sans-serif}main{max-width:980px;margin:22px auto 44px;background:#fff;padding:22px 48px 44px}section{padding:18px 0 28px;border-bottom:1px solid #cbd8d5}section:last-child{border:0}h1,h2{font-family:Georgia,serif;color:#123e41}h1{font-size:2.55em;line-height:1.08;max-width:20em;margin:.22em 0 .4em}h2{font-size:1.8em;line-height:1.17;margin:.28em 0 .48em}h3{font-size:1.09em;color:#153f41;margin:1em 0 .25em}p{margin:.55em 0}.lead{font:1.22em/1.4 Georgia,serif}.meta,.files,figcaption{color:#415654;font-size:.86em}a{color:#075e61;text-underline-offset:.13em}figure{margin:.7em 0 .65em}figure img{display:block;max-width:100%;max-height:445px;margin:auto}figcaption{margin:.35em 0}table{width:100%;border-collapse:collapse;margin:.7em 0;font-size:.94em;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:.36em .45em;border-bottom:1px solid #d5dfdc}th{background:#e7f0ed;color:#174346}th:first-child,td:first-child{text-align:left}.note{border-left:3px solid #198079;padding-left:12px;margin:.8em 0}code{font-family:Consolas,monospace;font-size:.88em}ul{padding-left:1.25em;margin:.4em 0}li{margin:.32em 0}
+@media(max-width:670px){main{margin:0;padding:15px}h1{font-size:2.05em}table{font-size:.83em}th,td{padding:.27em}}
+@page{size:A4;margin:15mm 16mm}@media print{body{font-size:10.5pt;line-height:1.4}main{padding:0;margin:0;max-width:none}section{padding:0;border:0}section+section{break-before:page}h1{font-size:29pt}h2{font-size:20pt}h3{break-after:avoid}figure{break-inside:avoid}figure img{max-height:93mm}table{font-size:9.5pt}.files,figcaption{font-size:8.7pt}a{color:#184e50}}
+</style></head><body><main>
+<section>
+<p class="meta">MultiLangEval &nbsp;·&nbsp; Direct translation of human-origin abstracts &nbsp;·&nbsp; Follow-up analysis</p>
+<h1>How source language and translator relate to Pangram flags</h1>
+<p class="lead">All three translators produced higher flag rates, on average, later in the proposed language order. GPT-6.1 Terra showed the steepest rise. The size and location of the increase differed by translator.</p>
+<h3>The same abstracts under every translator</h3>
+<p>We compared the 878 human-origin abstracts with Pangram 4.1 verdicts for the native original and all three English translations. A flag means a final verdict of <strong>Mixed or AI</strong>. Every native original received a Human verdict, including all 900 originals before matching. Comparisons among translators therefore hold the paper and target language fixed.</p>
+<table><thead><tr><th>Method on the 878 matched papers</th><th>Mixed</th><th>AI only</th><th>Mixed or AI</th></tr></thead><tbody>
+<tr><td>Native original</td><td>0</td><td>0</td><td>0.0%</td></tr>
+<tr><td>Google Translate</td><td>83</td><td>17</td><td>11.4%</td></tr>
+<tr><td>Claude Haiku 5.5</td><td>28</td><td>4</td><td>3.6%</td></tr>
+<tr><td>GPT-6.1 Terra</td><td>266</td><td>1</td><td>30.4%</td></tr>
+</tbody></table>
+<p>The target here is a journal’s exposure to a detector flag on a translation of a human-authored paper. A Mixed verdict on a text translated with an LLM is compatible with actual machine assistance. The original authorship and the translation process are distinct.</p>
+<h3>How much does the source-language association differ by translator?</h3>
+<table><thead><tr><th>Translator</th><th>European flag rate</th><th>East Asian flag rate</th><th>East Asian − European<br>percentage points (95% CI)</th></tr></thead><tbody>
+<tr><td>Google Translate</td><td>6.0%</td><td>18.1%</td><td>+12.0 (7.2 to 16.9)</td></tr>
+<tr><td>Claude Haiku 5.5</td><td>0.4%</td><td>9.4%</td><td>+9.0 (5.6 to 12.3)</td></tr>
+<tr><td>GPT-6.1 Terra</td><td>13.5%</td><td>58.6%</td><td>+45.0 (38.9 to 51.2)</td></tr>
+</tbody></table>
+<p>Europe here comprises French, Italian, Spanish, German and Russian. East Asia comprises Chinese, Japanese and Korean. Each language contributes equally to its group average. Arabic is included in the broader comparisons on page 3. The group gap was <strong>33.0 percentage points larger for GPT-6.1 Terra than for Google Translate</strong> (95% CI 26.0 to 40.0) and 36.1 points larger than for Claude Haiku 5.5 (29.6 to 42.5).</p>
+<p class="note">These are exploratory comparisons prompted by the observed figures. The results estimate flagging differences for these collections and workflows. Source languages, journals, time periods and subfields vary together.</p>
+<p class="files"><a href="group_flag_rates.csv">Group rates and denominators</a> · <a href="group_contrasts.csv">All group contrasts and adjusted tests</a> · <a href="../outcome_rates.csv">Counts by source language</a> · <a href="../report.html">Original study report</a></p>
+</section>
+<section>
+<h2>Is there an ordered trend within each translator?</h2>
+<figure><a href="trend_language_order.pdf"><img src="trend_language_order.png" alt="Across the nine source languages, the untranslated native-original series stays at zero. The other three series show flag rates after translation into English."></a><figcaption>Figure 1. Pangram flagged 0 of the 878 matched native originals. The baseline is therefore 0% in every language. Each translation series follows the same papers in the study’s proposed language order. <a href="trend_language_order.pdf">Vector figure</a>.</figcaption></figure>
+<table><thead><tr><th>Translator</th><th>Change per rank step<br>percentage points (95% CI)</th><th>Spearman ρ across<br>nine languages</th><th>Exact order test<br>BH q</th></tr></thead><tbody>
+<tr><td>Google Translate</td><td>+2.58 (1.87 to 3.29)</td><td>.900</td><td>.0041</td></tr>
+<tr><td>Claude Haiku 5.5</td><td>+1.24 (0.79 to 1.69)</td><td>.915</td><td>.0041</td></tr>
+<tr><td>GPT-6.1 Terra</td><td>+8.10 (7.14 to 9.06)</td><td>.800</td><td>.0138</td></tr>
+<tr><td>50:50 Claude Haiku 5.5 and GPT-6.1 Terra</td><td>+4.67 (4.11 to 5.23)</td><td>.867</td><td>.0060</td></tr>
+</tbody></table>
+<p>The slope fits a straight line through nine equally weighted flag rates with rank positions 1–9. It estimates an average change per position on this specific scale. The rank correlation measures how consistently the rates increase and uses only their ordering. Claude Haiku 5.5 can therefore have the smallest slope and the highest rank correlation. All four slope tests had BH q ≤ 1.4 × 10⁻⁷ for the fixed collections.</p>
+<p>GPT-6.1 Terra’s slope exceeded Google Translate’s by <strong>5.52 points per step</strong> (95% CI 4.46 to 6.58) and Claude Haiku 5.5’s by <strong>6.86</strong> (5.87 to 7.85). A separate test treating languages as nine categories asked whether the gaps between translators could be constant. The departures from that additive model had a root-mean-square size of 9.52 percentage points. None of 49,999 document-level multiplier draws reached the observed statistic (Monte Carlo p = .000020).</p>
+<p>Enumerating all 362,880 assignments of the nine rank positions provides a second perspective. Each method’s flag rate had a positive association with the proposed order. For the <em>difference</em> between methods, none of the four rank-correlation tests passed BH at .05 (GPT-6.1 Terra minus Claude Haiku 5.5, q = .055; minus Google Translate, q = .073). The observed gaps vary substantially, but their rise is uneven.</p>
+<p class="files"><a href="trend_slopes.csv">Slopes, intervals, raw p-values and adjusted tests</a> · <a href="trend_interaction.csv">Categorical interaction test</a></p>
+</section>
+<section>
+<h2>Where along the order does the increase occur?</h2>
+<figure><a href="group_flag_rates.pdf"><img src="group_flag_rates.png" alt="Observed flag rates and flagged/scored counts for native originals and for each of three translators in four language groups."></a><figcaption>Figure 2. Each dot shows the average of the language-specific flag rates in its group. Each fraction counts abstracts labelled Mixed or AI out of all matched abstracts scored in that group. For example, GPT-6.1 Terra had 175 flags across 299 East Asian abstracts. <a href="group_flag_rates.pdf">Vector figure</a> · <a href="combined_flag_rates.pdf">Figures 1 and 2 combined</a>.</figcaption></figure>
+<p>To test the proposed sharper increase, we formed three groups in order. The first comprises French, Italian, Spanish and German. The middle averages Russian and Arabic. The last averages Chinese, Japanese and Korean. The first step is the middle rate minus the first rate. The second is the last rate minus the middle rate. The last column directly tests whether those two increases differ.</p>
+<table><thead><tr><th>Translator</th><th>First step<br>points</th><th>Second step<br>points</th><th>Second minus first<br>points (95% CI)</th><th>BH q</th></tr></thead><tbody>
+<tr><td>Google Translate</td><td>+12.1</td><td>+2.1</td><td>−10.0 (−21.5 to 1.4)</td><td>.129</td></tr>
+<tr><td>Claude Haiku 5.5</td><td>+1.3</td><td>+7.8</td><td>+6.6 (1.7 to 11.4)</td><td>.014</td></tr>
+<tr><td>GPT-6.1 Terra</td><td>+32.2</td><td>+21.2</td><td>−11.0 (−25.7 to 3.7)</td><td>.183</td></tr>
+</tbody></table>
+<p><strong>Only Claude Haiku 5.5 showed evidence that the second step was larger.</strong> Both steps for GPT-6.1 Terra were substantial, with the larger point estimate at the first step. For Google Translate, the second step was small relative to its uncertainty. Between adjacent individual languages, the series also reverses direction. For GPT-6.1 Terra it goes from 47.4% in Russian to 27.3% in Arabic, then from 70.7% in Chinese to 58.0% in Japanese and 47.0% in Korean.</p>
+<p>Two broader definitions gave the same direction for all three methods. Comparing Arabic plus the three East Asian languages with the five European languages produced gaps of +11.8, +7.1 and +37.2 points for Google Translate, Claude Haiku 5.5 and GPT-6.1 Terra, respectively. Comparing Russian, Arabic and East Asia with the first four European languages gave +13.4, +6.0 and +45.0 points. Each group average gives equal weight to its constituent languages.</p>
+<p class="files"><a href="group_steps.csv">Adjacent steps and tests of a larger second step</a> · <a href="group_contrasts.csv">Alternative group definitions and interaction tests</a></p>
+</section>
+<section>
+<h2>Google Translate versus an equal mixture of the two LLMs</h2>
+<p>The mixture answers a specific question. If each translation used Claude Haiku 5.5 or GPT-6.1 Terra with equal probability, how often would it draw a flag? For each paper, we averaged the two LLM flag indicators and subtracted the Google Translate indicator. All three observations on a paper stay paired. The estimate weights papers equally in the overall row.</p>
+<table><thead><tr><th>Original language</th><th>Papers</th><th>Google Translate</th><th>50:50 Claude Haiku 5.5<br>and GPT-6.1 Terra</th><th>Mixture − Google Translate<br>percentage points</th><th>BH q</th></tr></thead><tbody>
+<tr><td>French</td><td>99</td><td>0.0%</td><td>2.0%</td><td>+2.0</td><td>.527</td></tr>
+<tr><td>Italian</td><td>100</td><td>2.0%</td><td>2.5%</td><td>+0.5</td><td>1.000</td></tr>
+<tr><td>Spanish</td><td>86</td><td>2.3%</td><td>1.2%</td><td>−1.2</td><td>.961</td></tr>
+<tr><td>German</td><td>100</td><td>11.0%</td><td>5.0%</td><td>−6.0</td><td>.087</td></tr>
+<tr><td>Russian</td><td>95</td><td>14.7%</td><td>24.2%</td><td>+9.5</td><td>.070</td></tr>
+<tr><td>Arabic</td><td>99</td><td>17.2%</td><td>14.6%</td><td>−2.5</td><td>.592</td></tr>
+<tr><td>Chinese</td><td>99</td><td>18.2%</td><td>42.4%</td><td>+24.2</td><td>&lt;.001</td></tr>
+<tr><td>Japanese</td><td>100</td><td>21.0%</td><td>34.5%</td><td>+13.5</td><td>.0045</td></tr>
+<tr><td>Korean</td><td>100</td><td>15.0%</td><td>25.0%</td><td>+10.0</td><td>.041</td></tr>
+<tr><td><strong>All nine</strong></td><td>878</td><td>11.4%</td><td>17.0%</td><td>+5.6</td><td>&lt;.001</td></tr>
+</tbody></table>
+<p>The overall mixture difference was <strong>+5.64 points</strong> (95% CI 3.41 to 7.86, q = 2.55 × 10⁻⁶). The separate comparisons point in opposite directions. GPT-6.1 Terra exceeded Google Translate by 19.02 points (16.07 to 21.97), while Claude Haiku 5.5 was 7.74 points lower (5.56 to 9.93 lower). Within a source language, GPT-6.1 Terra exceeded Google Translate by 52.5 points in Chinese, 37.0 in Japanese, 32.0 in Korean and 32.6 in Russian (each q &lt; .001).</p>
+<p>The mix matters. With the observed rates, the two-model mixture has the same flag rate as Google Translate when GPT-6.1 Terra handles about <strong>29% of translations</strong>. This follows from (100 − 32)/(267 − 32), using matched flag counts for Google Translate, Claude Haiku 5.5 and GPT-6.1 Terra. An application using another mix, or other LLMs, has a different target rate.</p>
+<h3>Changing the detector threshold changes the finding</h3>
+<p>For an outright <strong>AI</strong> verdict, Google Translate had 17/878, Claude Haiku 5.5 had 4/878 and GPT-6.1 Terra had 1/878. The equal mixture averaged 0.28%, compared with 1.94% for Google Translate (difference −1.65 points, 95% CI −2.54 to −0.76, q = .0061). Of the 267 flags on GPT-6.1 Terra output, 266 were Mixed. These small AI-only counts limit language-specific conclusions about that endpoint.</p>
+<p class="files"><a href="method_conditional_contrasts.csv">All per-language and pooled translator contrasts, both endpoints</a></p>
+</section>
+<section>
+<h2>How far do these results extend?</h2>
+<h3>Missing verdicts and influential languages</h3>
+<p>English verdicts were available for 882 Google Translate, 885 Claude Haiku 5.5 and 881 GPT-6.1 Terra versions. On the full 900 source papers, we let each missing verdict vary independently from Human to flagged and assigned it to whichever outcome most weakened or strengthened each contrast. Even under these extremes, the GPT-6.1 Terra slope exceeds the Google Translate slope by 4.95–6.02 percentage points per rank. The East Asian–European gap stays larger for GPT-6.1 Terra by 29.53–36.53 points. These are bounds for this collection under all possible missing outcomes.</p>
+<p>Removing one language at a time, while retaining the original rank positions, gave slope ranges of +2.43 to +3.29 for Google Translate, +0.91 to +1.83 for Claude Haiku 5.5, and +7.11 to +9.76 for GPT-6.1 Terra. The trend survives every individual omission. The much sparser AI-only endpoint had all three full-cohort slope bounds spanning zero. <a href="sensitivity_bounds.csv">All bounds and leave-one-language-out results</a>.</p>
+<h3>Two levels of uncertainty</h3>
+<p>The main intervals and tests describe variation among abstracts from these fixed language collections. The whole-language sensitivity analyses instead move complete language profiles. For East Asia versus Europe, only 56 allocations of three labels among eight language profiles are possible. After correction across 24 comparisons, the whole-language q-value was .057 for the GPT-6.1 Terra versus Google Translate difference in group gaps, compared with q &lt; .001 in the fixed-language analysis. Such permutations assume hypothetical exchangeability among language profiles. The study chose its languages and tested patterns already visible in the data.</p>
+<p>Language and source are closely linked. In the nine saved corpora, every exact journal label occurs in a single language, and four languages each draw all 100 abstracts from one journal. The analysis treats papers as independent within each language. Shared journals or authors can reduce effective sample size. For a distance claim, a follow-up could prespecify an external distance measure, match journals by field and period, and test it on new papers and languages. All outputs scored here were English.</p>
+<h3>Statistical procedures and reproducibility</h3>
+<ul>
+<li>Within-language estimates use binary paper outcomes. For continuous contrasts of means, variability comes from paired paper differences within each language. Variance estimates combine the strata with the squared analysis weights and use a Welch–Satterthwaite reference distribution. Group files also give 9,999 stratified paired-bootstrap intervals. The categorical interaction uses one random sign per paper’s centered triplet on the additive probability scale.</li>
+<li>The three real-translator pairs use two-sided exact McNemar tests on discordant papers. For the two-LLM average we test the mean of the paired differences. Sparse strata use conservative sign bounds and uncertainty bounds based on the probability of discordance. Test and interval types are identified per row in the method table.</li>
+<li>Benjamini–Hochberg correction covers 40 translator comparisons per endpoint, four ordered profiles and four slope contrasts in separate families, 24 group contrasts, and nine adjacent-step tests. The language-level sensitivity tests have their own families. Intervals are pointwise 95%. A q-value is the adjusted p-value within its listed family. <a href="https://doi.org/10.1111/j.2517-6161.1995.tb02031.x">Benjamini &amp; Hochberg</a>.</li>
+</ul>
+<p class="files">Run the four scripts with the project Python environment from the repository root. They read the stored translations and scores and write the tables and plots in this directory. <a href="../../../../../scripts/direct_method_contrasts.py">Translator comparisons</a> · <a href="../../../../../scripts/direct_ordered_trend.py">Ordered trends and interaction</a> · <a href="../../../../../scripts/direct_group_effects.py">Language groups and steps</a> · <a href="../../../../../scripts/direct_flag_sensitivity.py">Sensitivity bounds</a>.</p>
+</section>
+</main></body></html>

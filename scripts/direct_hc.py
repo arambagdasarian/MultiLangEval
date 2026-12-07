@@ -296,8 +296,29 @@ def fingerprints(data, selected):
 
 
 def plot(scores, words):
+    # Both the in-memory results and the saved CSVs can be used to redraw the figure.
+    method_columns = {"left": METHOD_NAMES, "right": METHOD_NAMES}
+    scores = scores.replace(method_columns).set_index(["left", "right", "language"]).sort_index()
+    words = words.replace(method_columns).set_index(["left", "right"]).sort_index()
     languages = list(LANGUAGE_CODES)
-    colors = {"Terra": "#5c4392", "Haiku": "#a75012"}
+    language_labels = [LANGUAGE_NAMES[code] for code in languages]
+    pairs = [(METHOD_NAMES[a], METHOD_NAMES[b]) for a, b in CONTRASTS]
+
+    # Choose words separately for each pair using the same rule as the original figure.
+    matrices = []
+    selections = []
+    for pair in pairs:
+        pair_words = words.xs(pair)
+        differences = pair_words.pivot(index="language", columns="word", values="difference_pp")
+        eligible = differences.loc[languages].dropna(axis=1)
+        ranked = eligible.mean().sort_values(kind="stable")
+        columns = [*ranked.index[:4], *ranked.index[-4:]]
+        matrices.append(eligible[columns])
+        selected = pair_words.pivot(index="language", columns="word", values="hc_selected")
+        selections.append(selected.loc[languages, columns])
+
+    bound = max(1.0, *(matrix.abs().to_numpy().max() for matrix in matrices))
+    norm = TwoSlopeNorm(vmin=-bound, vcenter=0, vmax=bound)
     plt.rcParams.update(
         {
             "font.family": "DejaVu Sans",
@@ -307,103 +328,94 @@ def plot(scores, words):
             "axes.spines.right": False,
         }
     )
-    fig, (ax, heat) = plt.subplots(
-        1, 2, figsize=(12.2, 6.5), gridspec_kw={"width_ratios": [1.15, 1]}
-    )
-    fig.subplots_adjust(left=0.105, right=0.955, top=0.80, bottom=0.30, wspace=0.25)
-    y = np.arange(len(languages))
-    ax.axvline(0, color="#999999", lw=0.9, ls="--")
-    for method, offset in [("Terra", -0.13), ("Haiku", 0.13)]:
-        subset = (
-            scores[scores.left.eq(method) & scores.right.eq("Google")]
-            .set_index("language")
-            .loc[languages]
-        )
-        mean = subset.mean_difference.to_numpy()
-        error = np.vstack([mean - subset.ci_low.to_numpy(), subset.ci_high.to_numpy() - mean])
-        ax.errorbar(
-            mean,
-            y + offset,
-            xerr=error,
-            fmt="o" if method == "Terra" else "s",
-            color=colors[method],
-            label=METHOD_NAMES[method],
-            ms=5,
-            capsize=2.0,
-            lw=1.3,
-        )
-    ax.set(
-        yticks=y,
-        yticklabels=[LANGUAGE_NAMES[code] for code in languages],
-        xlabel=f"Mean paired Higher Criticism score difference\nfrom {METHOD_NAMES['Google']}",
-        ylim=(len(y) - 0.5, -0.5),
-    )
-    ax.xaxis.grid(True, alpha=0.16)
-    ax.set_axisbelow(True)
-    ax.legend(frameon=False, ncol=2, loc="upper left", bbox_to_anchor=(0, -0.26), borderaxespad=0)
-    ax.set_title(
-        "A   English word-frequency score", loc="left", fontsize=12, fontweight="bold", pad=14
-    )
-
-    comparison = words[words.left.eq("Terra") & words.right.eq("Google")]
-    matrix = comparison.pivot(index="language", columns="word", values="difference_pp").loc[
-        languages
-    ]
-    complete = matrix.dropna(axis=1)
-    rank = complete.mean(axis=0).sort_values()
-    chosen = [*rank.index[:4], *rank.index[-4:]]
-    matrix = complete[chosen]
-    values = matrix.to_numpy()
-    bound = max(1.0, np.abs(values).max())
-    image = heat.imshow(values, cmap="BrBG", norm=TwoSlopeNorm(0, -bound, bound), aspect="auto")
-    for (row, col), value in np.ndenumerate(values):
-        heat.text(
-            col,
-            row,
-            f"{value:+.0f}" if abs(value) >= 0.5 else "0",
-            fontsize=8,
-            ha="center",
-            va="center",
-            color="white" if abs(value) / bound > 0.68 else "#222222",
-        )
-    heat.set(xticks=range(len(chosen)), xticklabels=chosen, yticks=y, yticklabels=[])
-    heat.tick_params(axis="y", length=0)
-    plt.setp(heat.get_xticklabels(), rotation=32, ha="right", rotation_mode="anchor")
-    heat.set_title(
-        "B   Word use in translated abstracts", loc="left", fontsize=12, fontweight="bold", pad=14
-    )
-    bar = fig.colorbar(
-        image, cax=heat.inset_axes([0.03, -0.30, 0.94, 0.04]), orientation="horizontal"
-    )
-    bar.set_label(
-        f"{METHOD_NAMES['Terra']} − {METHOD_NAMES['Google']}\n"
-        "Share of abstracts containing the word (percentage points)",
-        fontsize=9,
-    )
+    fig, axes = plt.subplots(2, 3, figsize=(13.4, 7.4))
+    fig.subplots_adjust(left=0.081, right=0.984, top=0.797, bottom=0.167, wspace=0.12, hspace=0.55)
     fig.suptitle(
-        "Lexical differences between translations of the same abstracts",
+        "Higher Criticism scores and English word use across translators",
+        x=0.081,
+        y=0.982,
+        ha="left",
         fontsize=17,
         fontweight="bold",
-        x=0.105,
-        ha="left",
-        y=0.965,
     )
     fig.text(
-        0.105,
-        0.865,
-        "English translations of matched abstracts, grouped by their original language.",
+        0.081,
+        0.906,
+        "878 matched abstracts. Positive values mean a higher score or more frequent word use for the first translator named.",
         fontsize=10,
     )
     fig.text(
-        0.105,
-        0.035,
-        "Bars show pointwise 95% document-bootstrap intervals. Heatmap words have the four largest mean increases or decreases among terms eligible in all nine languages.",
-        fontsize=8.5,
+        0.081,
+        0.859,
+        "A   Mean paired Higher Criticism score difference",
+        fontsize=11,
+        fontweight="bold",
     )
+
+    y = np.arange(len(languages))
+    xmin = 10 * np.floor(min(0, scores.ci_low.min()) / 10)
+    xmax = 10 * np.ceil(max(0, scores.ci_high.max()) / 10)
+    for col, (pair, matrix, selection) in enumerate(zip(pairs, matrices, selections, strict=True)):
+        ax, heat = axes[:, col]
+        tab = scores.xs(pair, level=("left", "right")).loc[languages]
+        mean = tab.mean_difference.to_numpy()
+        error = np.vstack([mean - tab.ci_low.to_numpy(), tab.ci_high.to_numpy() - mean])
+        ax.axvline(0, ls="--", color="#777777", lw=1)
+        ax.errorbar(mean, y, xerr=error, fmt="o", color="#29495a", ms=4.8, capsize=2.3, lw=1.35)
+        ax.set_xlim(xmin, xmax)
+        ax.set_ylim(len(y) - 0.5, -0.5)
+        ax.set_yticks(y, language_labels if col == 0 else [])
+        ax.grid(axis="x", alpha=0.15)
+        ax.set_axisbelow(True)
+        ax.tick_params(axis="y", length=0)
+        ax.set_title(f"{pair[0]} \u2212 {pair[1]}", fontsize=11, pad=7)
+
+        values = matrix.to_numpy()
+        image = heat.imshow(values, cmap="BrBG", norm=norm, aspect="auto", interpolation="nearest")
+        for (row, j), value in np.ndenumerate(values):
+            label = f"{value:+.0f}" if abs(value) >= 0.5 else "0"
+            if selection.iat[row, j]:
+                label += "*"
+            heat.text(
+                j,
+                row,
+                label,
+                ha="center",
+                va="center",
+                fontsize=8,
+                color="white" if abs(value) / bound > 0.67 else "#212121",
+            )
+        heat.set_xticks(range(len(matrix.columns)), matrix.columns)
+        heat.set_yticks(y, language_labels if col == 0 else [])
+        heat.tick_params(axis="both", length=0)
+        plt.setp(heat.get_xticklabels(), rotation=30, ha="right", rotation_mode="anchor")
+        for spine in heat.spines.values():
+            spine.set_visible(False)
+
+    row_y = axes[1, 0].get_position().y1
+    fig.text(0.081, row_y + 0.023, "B   Difference in word use", fontsize=11, fontweight="bold")
+    fig.text(
+        0.28,
+        row_y + 0.023,
+        "Four largest mean decreases and four largest increases per pair among tokens eligible in all nine languages.",
+        fontsize=9,
+        color="#394549",
+    )
+    bar = fig.colorbar(
+        image, cax=fig.add_axes([0.085, 0.053, 0.36, 0.015]), orientation="horizontal"
+    )
+    bar.set_label("Difference in abstracts containing the word (percentage points)", fontsize=9)
+    bar.ax.tick_params(labelsize=8, length=2)
+    fig.text(
+        0.49, 0.056, "* Word selected by Higher Criticism for this language and pair.", fontsize=9
+    )
+    fig.text(0.49, 0.028, "Score bars show pointwise 95% paired-bootstrap intervals.", fontsize=9)
     dest = OUT / "figures"
     dest.mkdir(parents=True, exist_ok=True)
-    for ext in ["png", "pdf"]:
-        fig.savefig(dest / f"hc_fingerprints.{ext}", dpi=300, bbox_inches="tight")
+    for ext in ("png", "pdf"):
+        fig.savefig(
+            dest / f"hc_fingerprints.{ext}", dpi=300, bbox_inches="tight", facecolor="white"
+        )
     plt.close(fig)
 
 
